@@ -65,7 +65,7 @@ def citacao(p):
 
 def data(p):
     return f'''<div class="card" style="background:#F6F4EF;color:#0B1E3F">
-<div style="background:#0754c6;color:#fff;padding:56px 96px">{header("Neste dia","background:#FFC72C;color:#0B1E3F")}</div>
+<div style="background:#0754c6;color:#fff;padding:56px 96px">{header(e(p.get("etiqueta","Neste dia")),"background:#FFC72C;color:#0B1E3F")}</div>
 <div class="col" style="flex-grow:1;padding:72px 96px 64px;justify-content:space-between">
 <div><div style="font-weight:900;font-size:128px;line-height:.95;letter-spacing:-3px;color:#0754c6;text-transform:uppercase">{e(p["dia"])}</div>
 <div style="font-weight:900;font-size:120px;line-height:1">{e(p["ano"])}</div></div>
