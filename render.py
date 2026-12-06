@@ -75,7 +75,7 @@ def artigo(p):
     if img and not str(img).startswith(("http", "data:")):
         img = "data:image/" + Path(img).suffix.lstrip(".").replace("jpg", "jpeg") + ";base64," + base64.b64encode(Path(img).read_bytes()).decode()
     top = (f'<img src="{e(img)}" style="width:100%;height:100%;object-fit:cover">' if img else
-           '<div style="width:100%;height:100%;background:#0754c6"></div>')
+           f'<div style="width:100%;height:100%;background:#0754c6;position:relative;overflow:hidden"><div style="position:absolute;right:80px;bottom:-60px;opacity:.95">{mark(560)}</div></div>')
     return f'''<div class="card" style="background:#fff;color:#0B1E3F"><div style="height:600px;position:relative;overflow:hidden">{top}
 <div style="position:absolute;left:96px;top:56px;display:flex;align-items:center;gap:14px;background:#0754c6;color:#fff;padding:14px 24px">{mark(48)}<div class="name" style="font-size:28px">Bravo Cidadão</div></div></div>
 <div class="col" style="flex-grow:1;padding:56px 96px;justify-content:space-between"><div class="col" style="gap:28px">
