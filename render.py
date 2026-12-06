@@ -7,6 +7,9 @@ posts.json = lista de objetos, cada um com "tipo" e os campos do modelo:
   data:     dia (ex. "1º de maio"), ano, titulo, texto
   artigo:   secao, titulo, autor, imagem (URL ou caminho, opcional)
   noticia:  manchete, fonte, comentario
+  slide:    rotulo, titulo (opcional), texto (parágrafos separados por \n), pagina ("2/4"), tema (azul|escuro|claro)
+  fecho:    titulo, fonte, chamada, pagina
+Qualquer tipo aceita "arraste": true (capa de carrossel: mostra "Arraste →" no rodapé).
 Fontes: npm i @fontsource/archivo @fontsource/source-serif-4 (na mesma pasta).
 """
 import base64, html, json, os, sys
@@ -93,6 +96,33 @@ def noticia(p):
 <p class="serif" style="font-size:{fit(p["comentario"], [(220,36),(320,31),(999,27)])}px;line-height:1.4">{e(p["comentario"])}</p></div>
 <div class="row foot" style="border-top:2px solid rgba(255,255,255,.3)"><div>bravocidadao.com.br</div><div>@bravocidadao</div></div></div>'''
 
+TEMAS = {"azul": ("#0754c6", "#ffffff", "#FFC72C", "#ffffff"), "escuro": ("#0B1E3F", "#ffffff", "#FFC72C", "#C9D6EE"),
+         "claro": ("#F6F4EF", "#0B1E3F", "#0754c6", "#2B3A55")}
+
+def slide(p):
+    """Slide de texto do carrossel: rotulo, titulo (opcional), texto, pagina (ex. 2/4), tema azul|escuro|claro."""
+    bg, fg, acc, body = TEMAS.get(p.get("tema", "claro"), TEMAS["claro"])
+    tagst = f"border:2px solid {fg};color:{fg}"
+    tit = p.get("titulo")
+    th = f'<h1 style="font-size:{fit(tit, [(60,62),(100,52),(999,44)])}px;line-height:1.1;color:{fg}">{e(tit)}</h1>' if tit else ""
+    fs = fit(p["texto"], [(300, 40), (450, 36), (600, 32), (800, 29), (9999, 26)])
+    paras = "".join(f'<p class="serif" style="font-size:{fs}px;line-height:1.45;color:{body};margin:0">{e(x)}</p>' for x in str(p["texto"]).split("\n") if x.strip())
+    line = "rgba(255,255,255,.35)" if p.get("tema", "claro") != "claro" else acc
+    return f'''<div class="card pad" style="background:{bg};color:{fg}">{header(e(p.get("pagina","")), tagst)}
+<div class="col" style="gap:34px"><div class="label" style="font-size:26px;color:{acc}">{e(p.get("rotulo",""))}</div>{th}
+<div class="col" style="gap:24px">{paras}</div></div>
+<div class="row foot" style="border-top:2px solid {line};color:{fg}"><div>bravocidadao.com.br</div><div>@bravocidadao</div></div></div>'''
+
+def fecho(p):
+    """Último slide: fonte do conteúdo e chamada para seguir / ler no site."""
+    return f'''<div class="card pad" style="background:#0754c6;color:#fff">{header(e(p.get("pagina","")), "border:2px solid #fff")}
+<div class="col" style="gap:40px">{mark(220, True)}
+<h1 style="font-family:Archivo;font-weight:900;font-size:76px;line-height:1;text-transform:uppercase;color:#fff">{e(p.get("titulo","Siga o Bravo Cidadão"))}</h1>
+<div class="col" style="gap:12px"><div class="label" style="font-size:24px;color:#FFC72C">Fonte</div>
+<p class="serif" style="font-size:30px;line-height:1.4;color:#fff;margin:0">{e(p.get("fonte",""))}</p></div>
+<div style="background:#FFC72C;color:#0B1E3F;font-weight:900;font-size:38px;padding:22px 30px;align-self:flex-start">{e(p.get("chamada","Leia mais em bravocidadao.com.br"))}</div></div>
+<div class="row foot" style="border-top:2px solid rgba(255,255,255,.35)"><div>bravocidadao.com.br</div><div>@bravocidadao</div></div></div>'''
+
 CSS = """*{box-sizing:border-box}body{margin:0;font-family:Archivo,sans-serif}h1,p{margin:0;font-weight:900}
 p{font-weight:inherit}.card{width:1080px;height:1350px;display:flex;flex-direction:column;overflow:hidden}
 .pad{padding:88px 96px;justify-content:space-between}.col{display:flex;flex-direction:column}
@@ -103,7 +133,7 @@ p{font-weight:inherit}.card{width:1080px;height:1350px;display:flex;flex-directi
 .foot{padding-top:30px;font-size:26px;font-weight:700}.serif{font-family:'Source Serif 4',serif;font-weight:400}
 .serif-i{font-family:'Source Serif 4',serif;font-style:italic;font-weight:500}"""
 
-TIPOS = {"citacao": citacao, "data": data, "artigo": artigo, "noticia": noticia}
+TIPOS = {"citacao": citacao, "data": data, "artigo": artigo, "noticia": noticia, "slide": slide, "fecho": fecho}
 
 def main(src, out):
     posts = json.loads(Path(src).read_text(encoding="utf-8"))
@@ -114,6 +144,9 @@ def main(src, out):
         pg = b.new_page(viewport={"width": 1080, "height": 1350})
         for i, p in enumerate(posts, 1):
             body = TIPOS[p["tipo"]](p)
+            if p.get("arraste"):  # capa de carrossel: troca o @ do rodapé por "Arraste →"
+                k = body.rfind("@bravocidadao</div>")
+                if k >= 0: body = body[:k] + "Arraste →</div>" + body[k + len("@bravocidadao</div>"):]
             pg.set_content(f"<!doctype html><html lang='pt-BR'><head><meta charset='utf-8'><style>{FONTS}{CSS}</style></head><body>{body}</body></html>")
             pg.evaluate("document.fonts.ready")
             pg.wait_for_timeout(300)
