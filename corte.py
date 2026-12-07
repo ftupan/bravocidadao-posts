@@ -9,6 +9,8 @@ corte.json = {
   "credito": "Imagens: Canal do Fraiberg",
   "legendas": [{"s": 0.0, "e": 2.4, "t": "texto falado"}, ...]  # tempos RELATIVOS ao início do corte
 }
+Para emendar trechos, troque video/inicio/fim por "trechos": [{"video": ..., "inicio": ..., "fim": ...}, ...]
+(as legendas contam a partir do início do primeiro trecho, somando as durações).
 As legendas ficam queimadas abaixo do vídeo, em letras grandes (use "destaque": true na frase-chave para pintá-la de amarelo). Confira cada uma contra o áudio:
 nunca publique fala que não foi dita.
 Área segura do Instagram respeitada (topo ~200 px e base ~350 px livres de texto importante).
@@ -64,6 +66,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def main(src, dst):
     p = json.loads(Path(src).read_text(encoding="utf-8"))
     tmp = Path(tempfile.mkdtemp(prefix="corte-"))
+    if p.get("trechos"):  # vários trechos (do mesmo vídeo ou de vídeos diferentes) emendados em sequência
+        parts = []
+        for i, t in enumerate(p["trechos"]):
+            f = tmp / f"t{i}.mp4"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t["inicio"]), "-t", f"{t['fim'] - t['inicio']:.3f}", "-i", t["video"],
+                            "-vf", "scale=640:-2,setsar=1,fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
+                            "-c:a", "aac", "-ar", "44100", "-ac", "2", str(f)], check=True)
+            parts.append(f)
+        (tmp / "lista.txt").write_text("".join(f"file '{x}'\n" for x in parts))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "lista.txt"), "-c", "copy", str(tmp / "junto.mp4")], check=True)
+        p["video"] = str(tmp / "junto.mp4"); p["inicio"] = 0.0; p["fim"] = sum(t["fim"] - t["inicio"] for t in p["trechos"])
     info = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                                       "-of", "json", p["video"]], capture_output=True, check=True).stdout)["streams"][0]
     vh = round(W * info["height"] / info["width"] / 2) * 2
