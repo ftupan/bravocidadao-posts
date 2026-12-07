@@ -1,0 +1,102 @@
+{
+ "trechos": [
+  {
+   "video": "fraiberg/floripa2.mp4",
+   "inicio": 324.8,
+   "fim": 334.7
+  },
+  {
+   "video": "fraiberg/floripa3.mp4",
+   "inicio": 8.3,
+   "fim": 40.9
+  }
+ ],
+ "etiqueta": "Florianópolis · 10/11/1989",
+ "titulo": "Brizola: quem apoiou a ditadura devia pedir perdão ao povo",
+ "credito": "Imagens: Canal do Fraiberg",
+ "legendas": [
+  {
+   "s": 0.3,
+   "e": 2.6,
+   "t": "Se ao menos tivessem se arrependido,",
+   "destaque": true
+  },
+  {
+   "s": 4.1,
+   "e": 7.2,
+   "t": "porque o ser humano tem sempre"
+  },
+  {
+   "s": 7.2,
+   "e": 9.6,
+   "t": "o direito de mudar, de se arrepender."
+  },
+  {
+   "s": 10.41,
+   "e": 13.59,
+   "t": "Esses candidatos, por um mínimo de"
+  },
+  {
+   "s": 13.59,
+   "e": 14.47,
+   "t": "coerência,"
+  },
+  {
+   "s": 15.07,
+   "e": 18.39,
+   "t": "deviam andar há muito tempo na"
+  },
+  {
+   "s": 18.39,
+   "e": 20.79,
+   "t": "televisão, com as mãos assim,"
+  },
+  {
+   "s": 21.33,
+   "e": 24.93,
+   "t": "pedindo perdão ao povo brasileiro,",
+   "destaque": true
+  },
+  {
+   "s": 24.93,
+   "e": 26.49,
+   "t": "pelo que fizeram, pela"
+  },
+  {
+   "s": 26.49,
+   "e": 28.55,
+   "t": "cumplicidade que tiveram com a"
+  },
+  {
+   "s": 28.55,
+   "e": 29.01,
+   "t": "ditadura.",
+   "destaque": true
+  },
+  {
+   "s": 29.51,
+   "e": 32.29,
+   "t": "E depois volta a ser o que era"
+  },
+  {
+   "s": 32.29,
+   "e": 32.95,
+   "t": "novamente."
+  },
+  {
+   "s": 33.45,
+   "e": 37.62,
+   "t": "Não precisamos citar nomes."
+  },
+  {
+   "s": 38.46,
+   "e": 41.12,
+   "t": "Você sabe ao que eu estou me"
+  },
+  {
+   "s": 41.12,
+   "e": 41.8,
+   "t": "referindo."
+  }
+ ]
+}
