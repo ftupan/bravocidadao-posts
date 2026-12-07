@@ -1,0 +1,69 @@
+{
+ "video": "fraiberg/floripa3.mp4",
+ "inicio": 128.0,
+ "fim": 161.0,
+ "etiqueta": "Florianópolis · 10/11/1989",
+ "titulo": "Brizola: um modelo econômico a serviço da especulação",
+ "credito": "Imagens: Canal do Fraiberg",
+ "legendas": [
+  {
+   "s": 0.67,
+   "e": 4.01,
+   "t": "… com este modelo econômico é o"
+  },
+  {
+   "s": 4.01,
+   "e": 6.95,
+   "t": "grande capital nacional e",
+   "destaque": true
+  },
+  {
+   "s": 6.95,
+   "e": 10.13,
+   "t": "estrangeiro, que especula, que"
+  },
+  {
+   "s": 10.13,
+   "e": 13.17,
+   "t": "joga na roleta da especulação, com",
+   "destaque": true
+  },
+  {
+   "s": 13.17,
+   "e": 14.17,
+   "t": "esses juros,"
+  },
+  {
+   "s": 14.91,
+   "e": 15.73,
+   "t": "com, enfim,"
+  },
+  {
+   "s": 16.57,
+   "e": 20.39,
+   "t": "essas jogadas de desvalorização da"
+  },
+  {
+   "s": 20.39,
+   "e": 24.89,
+   "t": "moeda, abandonando praticamente a"
+  },
+  {
+   "s": 24.89,
+   "e": 26.11,
+   "t": "produção brasileira.",
+   "destaque": true
+  },
+  {
+   "s": 26.11,
+   "e": 29.79,
+   "t": "Qual é aquele que tem mais"
+  },
+  {
+   "s": 29.79,
+   "e": 32.6,
+   "t": "experiência acumulada?",
+   "destaque": true
+  }
+ ]
+}
