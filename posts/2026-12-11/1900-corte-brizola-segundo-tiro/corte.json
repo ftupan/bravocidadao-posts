@@ -1,0 +1,52 @@
+{
+ "video": "fraiberg/forquilhinha2.mp4",
+ "inicio": 134.89999999999998,
+ "fim": 160.79999999999998,
+ "etiqueta": "Forquilhinha (SC) · 22/11/1997",
+ "titulo": "Brizola conta a Legalidade: \"o segundo vai ser nosso\"",
+ "credito": "Imagens: Canal do Fraiberg",
+ "legendas": [
+  {
+   "s": 0.54,
+   "e": 3.44,
+   "t": "… já tivemos confirmações por"
+  },
+  {
+   "s": 3.44,
+   "e": 4.9,
+   "t": "outro conselho do exército daquela"
+  },
+  {
+   "s": 4.9,
+   "e": 5.44,
+   "t": "ordem."
+  },
+  {
+   "s": 6.02,
+   "e": 8.62,
+   "t": "E denunciamos a ordem para o povo."
+  },
+  {
+   "s": 12.57,
+   "e": 13.95,
+   "t": "Ele estava falando pela última"
+  },
+  {
+   "s": 13.95,
+   "e": 14.41,
+   "t": "vez."
+  },
+  {
+   "s": 21.35,
+   "e": 23.69,
+   "t": "Nós não vamos dar o primeiro tiro,",
+   "destaque": true
+  },
+  {
+   "s": 23.69,
+   "e": 24.91,
+   "t": "mas no segundo vai ser nosso.",
+   "destaque": true
+  }
+ ]
+}

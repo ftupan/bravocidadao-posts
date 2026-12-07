@@ -18,3 +18,19 @@ def chunks(jsonf, ini, fim, fix={}, maxc=26):
     return out
 if __name__ == "__main__":
     print(json.dumps(chunks(sys.argv[1], float(sys.argv[2]), float(sys.argv[3])), ensure_ascii=False, indent=0))
+
+def chunks_seguro(jsonf, ini, fim, fix={}, maxc=34, pmin_palavra=0.3, pmin_bloco=0.62):
+    """Como chunks(), mas troca palavras incertas por '…' e descarta blocos com confiança média baixa."""
+    import statistics as st
+    d = json.load(open(jsonf))
+    for s in d:
+        for w in s['words']:
+            if w['p'] < pmin_palavra: w['w'] = ' …'
+    tmp = jsonf + '.seg.json'; json.dump(d, open(tmp, 'w'), ensure_ascii=False)
+    out = chunks(tmp, ini, fim, fix, maxc)
+    ws = [w for s in d for w in s['words']]
+    bons = []
+    for c in out:
+        ps = [w['p'] for w in ws if w['s'] >= ini + c['s'] - 0.05 and w['e'] <= ini + c['e'] + 0.05]
+        if ps and st.mean(ps) >= pmin_bloco and c['t'].replace('…', '').strip(): bons.append(c)
+    return bons

@@ -1,0 +1,52 @@
+{
+ "video": "fraiberg/forquilhinha2.mp4",
+ "inicio": 258.7,
+ "fim": 289.8,
+ "etiqueta": "Forquilhinha (SC) · 22/11/1997",
+ "titulo": "Brizola: \"Eu, por mim, não parava. Ia parar em Brasília\"",
+ "credito": "Imagens: Canal do Fraiberg",
+ "legendas": [
+  {
+   "s": 0.4,
+   "e": 2.52,
+   "t": "… foi um momento."
+  },
+  {
+   "s": 3.48,
+   "e": 5.04,
+   "t": "Uma espécie de relâmpago."
+  },
+  {
+   "s": 7.52,
+   "e": 9.14,
+   "t": "Que dele participei."
+  },
+  {
+   "s": 11.38,
+   "e": 13.14,
+   "t": "Eu por mim não parava."
+  },
+  {
+   "s": 13.52,
+   "e": 14.66,
+   "t": "Eu ia parar em Brasília.",
+   "destaque": true
+  },
+  {
+   "s": 15.74,
+   "e": 17.16,
+   "t": "E era muito melhor."
+  },
+  {
+   "s": 20.08,
+   "e": 22.4,
+   "t": "Mas o Jango … achou que não devia."
+  },
+  {
+   "s": 28.86,
+   "e": 30.24,
+   "t": "Ele é que tinha que tomar decisão.",
+   "destaque": true
+  }
+ ]
+}
