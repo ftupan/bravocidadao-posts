@@ -6,6 +6,8 @@ posts.json = lista de objetos, cada um com "tipo" e os campos do modelo:
   citacao:  texto, autor
   data:     dia (ex. "1º de maio"), ano, titulo, texto
   artigo:   secao, titulo, autor, imagem (URL ou caminho, opcional)
+  memoria:  titulo, imagem (caminho/URL), data, credito, ajuste (contain|cover), serie (default "Memória de Criciúma") — capa com foto de arquivo
+  foto:     imagem, legenda, credito, rotulo, pagina, ajuste (contain padrão | cover) — slide interno com foto
   noticia:  manchete, fonte, comentario
   slide:    rotulo, titulo (opcional), texto (parágrafos separados por \n), pagina ("2/4"), tema (azul|escuro|claro)
   fecho:    titulo, fonte, chamada, pagina
@@ -87,6 +89,37 @@ def artigo(p):
 <div style="font-weight:500;font-size:28px;color:#4A5A75">Por {e(p.get("autor","Redação"))}</div></div>
 <div class="row" style="background:#0754c6;color:#fff;padding:28px 36px;font-size:28px;font-weight:700"><div>Leia no link da bio</div><div>@bravocidadao</div></div></div></div>'''
 
+def _img(img):
+    if img and not str(img).startswith(("http", "data:")):
+        img = "data:image/" + Path(img).suffix.lstrip(".").lower().replace("jpg", "jpeg") + ";base64," + base64.b64encode(Path(img).read_bytes()).decode()
+    return img
+
+def memoria(p):
+    """Capa da série Memória de Criciúma/SC: foto de arquivo + título."""
+    img = _img(p.get("imagem"))
+    fit_ = p.get("ajuste", "contain")
+    top = ((f'<img src="{e(img)}" style="position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.45)">' if fit_ == "contain" else '') +
+           f'<img src="{e(img)}" style="position:relative;width:100%;height:100%;object-fit:{fit_}">' if img else
+           f'<div style="width:100%;height:100%;background:#0B1E3F;position:relative;overflow:hidden"><div style="position:absolute;right:80px;bottom:-60px;opacity:.9">{mark(560)}</div></div>')
+    cred = p.get("credito", "")
+    return f'''<div class="card" style="background:#F6F4EF;color:#0B1E3F"><div style="height:{p.get("altura_foto",700)}px;position:relative;overflow:hidden;background:#0B1E3F">{top}
+<div style="position:absolute;left:96px;top:56px;display:flex;align-items:center;gap:14px;background:#0754c6;color:#fff;padding:14px 24px">{mark(48)}<div class="name" style="font-size:28px">Bravo Cidadão</div></div>
+{f'<div style="position:absolute;right:0;bottom:0;background:rgba(11,30,63,.82);color:#fff;font-size:20px;font-weight:500;padding:10px 20px">{e(cred)}</div>' if cred else ''}</div>
+<div class="col" style="flex-grow:1;padding:48px 96px 56px;justify-content:space-between"><div class="col" style="gap:24px">
+<div style="display:flex;gap:16px;align-items:center"><div class="label" style="background:#FFC72C;padding:10px 20px">{e(p.get("serie","Memória de Criciúma"))}</div><div class="label" style="color:#0754c6">{e(p.get("data",""))}</div></div>
+<h1 style="font-size:{fit(p["titulo"], [(60,62),(100,52),(999,44)])}px;line-height:1.08;letter-spacing:-1px">{e(p["titulo"])}</h1></div>
+<div class="row foot" style="border-top:3px solid #0754c6;color:#0754c6"><div>bravocidadao.com.br</div><div>@bravocidadao</div></div></div></div>'''
+
+def foto(p):
+    """Slide interno com foto de arquivo, legenda e crédito."""
+    img = _img(p["imagem"])
+    return f'''<div class="card" style="background:#0B1E3F;color:#fff"><div style="height:{p.get("altura_foto",860)}px;overflow:hidden;position:relative;background:#0B1E3F">{f'<img src="{e(img)}" style="position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.45)">' if p.get("ajuste","contain")=="contain" else ''}<img src="{e(img)}" style="position:relative;width:100%;height:100%;object-fit:{p.get("ajuste","contain")}"></div>
+<div class="col" style="flex-grow:1;padding:40px 96px 48px;justify-content:space-between"><div class="col" style="gap:14px">
+<div class="label" style="color:#FFC72C">{e(p.get("rotulo",""))}</div>
+<p class="serif" style="font-size:{fit(p.get("legenda",""), [(120,34),(220,30),(999,26)])}px;line-height:1.35">{e(p.get("legenda",""))}</p>
+<div style="font-size:20px;color:#9DB8E8">{e(p.get("credito",""))}</div></div>
+<div class="row foot" style="border-top:2px solid rgba(255,255,255,.3)"><div>{e(str(p.get("pagina","")))}</div><div>@bravocidadao</div></div></div></div>'''
+
 def noticia(p):
     return f'''<div class="card pad" style="background:#0B1E3F;color:#fff">{header("Análise do dia","background:#FFC72C;color:#0B1E3F")}
 <div class="col" style="gap:24px"><div class="label" style="color:#9DB8E8">A notícia</div>
@@ -133,7 +166,7 @@ p{font-weight:inherit}.card{width:1080px;height:1350px;display:flex;flex-directi
 .foot{padding-top:30px;font-size:26px;font-weight:700}.serif{font-family:'Source Serif 4',serif;font-weight:400}
 .serif-i{font-family:'Source Serif 4',serif;font-style:italic;font-weight:500}"""
 
-TIPOS = {"citacao": citacao, "data": data, "artigo": artigo, "noticia": noticia, "slide": slide, "fecho": fecho}
+TIPOS = {"memoria": memoria, "foto": foto, "citacao": citacao, "data": data, "artigo": artigo, "noticia": noticia, "slide": slide, "fecho": fecho}
 
 def main(src, out):
     posts = json.loads(Path(src).read_text(encoding="utf-8"))
