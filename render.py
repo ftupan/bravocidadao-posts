@@ -6,6 +6,8 @@ posts.json = lista de objetos, cada um com "tipo" e os campos do modelo:
   citacao:  texto, autor
   data:     dia (ex. "1º de maio"), ano, titulo, texto
   artigo:   secao, titulo, autor, imagem (URL ou caminho, opcional)
+  numeros:  rotulo, titulo (manchete com o número), texto, itens [{valor, destaque}] — capa da série Bravo em Números (mini-gráfico)
+  barras:   rotulo, titulo, subtitulo, itens [{nome, valor, destaque?, referencia?}], formato (reais|pct|dec1|int), fonte, pagina
   memoria:  titulo, imagem (caminho/URL), data, credito, ajuste (contain|cover), serie (default "Memória de Criciúma") — capa com foto de arquivo
   foto:     imagem, legenda, credito, rotulo, pagina, ajuste (contain padrão | cover) — slide interno com foto
   noticia:  manchete, fonte, comentario
@@ -47,7 +49,7 @@ def header(tag, tag_style):
             f'<div class="slogan">A opinião trabalhista</div></div></div><div class="tag" style="{tag_style}">{tag}</div></div>')
 
 FOOT = '<div class="row foot"><div>bravocidadao.com.br</div><div>@bravocidadao</div></div>'
-e = lambda s: html.escape(str(s or ""))
+e = lambda s: html.escape(str(s or "")).replace("R$ ", "R$\u00a0")
 
 def fit(text, sizes):
     """Escolhe um tamanho de fonte menor para textos longos."""
@@ -120,6 +122,45 @@ def foto(p):
 <div style="font-size:20px;color:#9DB8E8">{e(p.get("credito",""))}</div></div>
 <div class="row foot" style="border-top:2px solid rgba(255,255,255,.3)"><div>{e(str(p.get("pagina","")))}</div><div>@bravocidadao</div></div></div></div>'''
 
+
+def _fmt(v, formato):
+    if formato == "reais": return "R$\u00a0" + f"{v:,.0f}".replace(",", ".")
+    if formato == "pct": return f"{v:.1f}%".replace(".", ",")
+    if formato == "dec1": return f"{v:.1f}".replace(".", ",")
+    return f"{v:,.0f}".replace(",", ".")
+
+def numeros(p):
+    """Capa da série Bravo em Números: manchete com o número, texto curto e mini-gráfico de barras."""
+    vals = [float(x["valor"]) for x in p.get("itens", [])][:16]
+    mx = max(vals) if vals else 1
+    bars = "".join(f'<div style="flex:1;height:{max(6, v / mx * 260):.0f}px;background:{"#FFC72C" if x.get("destaque") else "rgba(255,255,255,.35)"}"></div>'
+                   for v, x in zip(vals, p.get("itens", [])[:16]))
+    return f'''<div class="card pad" style="background:#0B1E3F;color:#fff">{header("Bravo em Números","background:#FFC72C;color:#0B1E3F")}
+<div class="col" style="gap:30px"><div class="label" style="color:#9DB8E8">{e(p.get("rotulo",""))}</div>
+<h1 style="font-size:{fit(p["titulo"], [(70,66),(110,56),(999,48)])}px;line-height:1.06;letter-spacing:-1px">{e(p["titulo"])}</h1>
+<p class="serif" style="font-size:{fit(p.get("texto",""), [(180,34),(280,30),(999,27)])}px;line-height:1.4;color:#C9D6EE">{e(p.get("texto",""))}</p></div>
+<div style="display:flex;align-items:flex-end;gap:14px;height:270px;border-bottom:3px solid rgba(255,255,255,.4)">{bars}</div>
+<div class="row foot" style="border-top:2px solid rgba(255,255,255,.3)"><div>bravocidadao.com.br</div><div>@bravocidadao</div></div></div>'''
+
+def barras(p):
+    """Ranking em barras horizontais. itens: [{nome, valor, destaque?, referencia?}]; formato: reais|pct|dec1|int."""
+    its = p["itens"]; mx = max(float(x["valor"]) for x in its); fm = p.get("formato", "reais")
+    n = len(its); fs = 30 if n <= 8 else 26 if n <= 11 else 23; gap = 22 if n <= 8 else 14 if n <= 11 else 9
+    rows = ""
+    for x in its:
+        v = float(x["valor"]); cor = "#FFC72C" if x.get("destaque") else "#0B1E3F" if x.get("referencia") else "#0754c6"
+        nome = f'<b>{e(x["nome"])}</b>' if x.get("destaque") or x.get("referencia") else e(x["nome"])
+        rows += (f'<div class="col" style="gap:6px"><div class="row" style="font-size:{fs}px;font-weight:500;color:#0B1E3F"><div>{nome}</div>'
+                 f'<div style="font-weight:900">{e(_fmt(v, fm))}</div></div><div style="height:{12 if n<=11 else 9}px;background:#E4E0D6">'
+                 f'<div style="height:100%;width:{v / mx * 100:.1f}%;background:{cor}"></div></div></div>')
+    return f'''<div class="card pad" style="background:#F6F4EF;color:#0B1E3F">{header(e(p.get("pagina","")),"border:2px solid #0B1E3F;color:#0B1E3F")}
+<div class="col" style="gap:14px"><div class="label" style="color:#0754c6">{e(p.get("rotulo",""))}</div>
+<h1 style="font-size:{fit(p.get("titulo",""), [(40,58),(70,48),(999,42)])}px;line-height:1.05">{e(p.get("titulo",""))}</h1>
+<div style="font-size:24px;font-weight:500;color:#4A5A75">{e(p.get("subtitulo",""))}</div></div>
+<div class="col" style="gap:{gap}px">{rows}</div>
+<div style="font-size:20px;color:#4A5A75;line-height:1.35">{e(p.get("fonte",""))}</div>
+<div class="row foot" style="border-top:3px solid #0754c6;color:#0754c6;padding-top:22px"><div>bravocidadao.com.br</div><div>@bravocidadao</div></div></div>'''
+
 def noticia(p):
     return f'''<div class="card pad" style="background:#0B1E3F;color:#fff">{header("Análise do dia","background:#FFC72C;color:#0B1E3F")}
 <div class="col" style="gap:24px"><div class="label" style="color:#9DB8E8">A notícia</div>
@@ -166,7 +207,7 @@ p{font-weight:inherit}.card{width:1080px;height:1350px;display:flex;flex-directi
 .foot{padding-top:30px;font-size:26px;font-weight:700}.serif{font-family:'Source Serif 4',serif;font-weight:400}
 .serif-i{font-family:'Source Serif 4',serif;font-style:italic;font-weight:500}"""
 
-TIPOS = {"memoria": memoria, "foto": foto, "citacao": citacao, "data": data, "artigo": artigo, "noticia": noticia, "slide": slide, "fecho": fecho}
+TIPOS = {"numeros": numeros, "barras": barras, "memoria": memoria, "foto": foto, "citacao": citacao, "data": data, "artigo": artigo, "noticia": noticia, "slide": slide, "fecho": fecho}
 
 def main(src, out):
     posts = json.loads(Path(src).read_text(encoding="utf-8"))
