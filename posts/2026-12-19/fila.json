@@ -1,6 +1,6 @@
 {
  "data": "2026-12-19",
- "atualizado": "2026-12-19T06:56:07-03:00",
+ "atualizado": "2026-12-19T06:57:48-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -380,6 +380,86 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "17:30",
+   "serie": "memoria",
+   "assunto": "Memória de Criciúma: eleição do Sindicato dos Mineiros, 15/12/1957",
+   "status": "agendado",
+   "buffer_id": "6b26551b4d1fecd24a9fbd1b",
+   "site_post_id": 971,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-19T17:30:00-03:00",
+    "text": "15 de dezembro de 1957: 1.075 mineiros de Criciúma foram às urnas escolher a direção do seu sindicato. E as três chapas eram do PTB.\n\n\"O Parente era do PTB, a turma deles toda era do PTB, a minha turma era do PTB\", lembrou Zelindro Serafim, da chapa derrotada.\n\nA campanha teve disputa dura: acusações de apoio do partido a um dos lados e uma organização feita mina por mina. Venceu Antonio José Parente, eletricista da CBCA, em 7 das 11 urnas. Semanas depois, os sindicatos da região montavam juntos a pauta salarial que levaria às greves de 1958 e 1959.\n\nEntre os mineiros, a política se fazia dentro do trabalhismo. ⛏️\n\nArraste para o lado 👉 e leia a história completa no link da bio.\n\n📚 Fontes: Gustavo Perez Lemos, \"Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964\" (UFSC, 2008).\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #trabalhismo #PTB #Mineiros #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/01-memoria.png",
+       "metadata": {
+        "altText": "Capa da série Memória de Criciúma: foto em preto e branco de um ônibus Chevrolet 'Marta Rocha' com a placa Criciúma, 1957, e o título 15 de dezembro de 1957: os mineiros de Criciúma vão às urnas."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O contexto: em 1957 o sindicato estava sem diretoria eleita; anistiou sócios eliminados em 27 de outubro e marcou a eleição para 15 de dezembro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, Três chapas, um só partido: João Garrafa, Antonio José Parente e Manoel Quintino; todos do PTB, segundo Zelindro Serafim."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, A campanha: acusação de apoio do presidente do PTB a Parente e o relato de Rubens Garcia da Silva sobre a organização mina por mina."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, O resultado: 1.075 de 1.562 associados votaram; a chapa 2 venceu em 7 das 11 urnas."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, O que veio depois: pauta salarial conjunta de Criciúma, Lauro Müller e Urussanga em 1958 e as greves de 1958 e 1959."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Memória operária. Fonte: Gustavo Perez Lemos (UFSC, 2008). Foto: Acervo Fototeca Viva Criciúma / Fundação Cultural de Criciúma."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
