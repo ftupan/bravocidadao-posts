@@ -1,6 +1,6 @@
 {
  "data": "2026-12-19",
- "atualizado": "2026-12-19T06:48:58-03:00",
+ "atualizado": "2026-12-19T06:54:39-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -30,6 +30,86 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "09:00",
+   "serie": "conteudo",
+   "assunto": "Citação: Doutel de Andrade cassado, discurso de 17/10/1966",
+   "status": "agendado",
+   "buffer_id": "6b26545cb69b913abbb8de67",
+   "site_post_id": 967,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-19T09:00:00-03:00",
+    "text": "\"Derrubar tribuna é função de tiranos; preservá-la é função de democratas.\"\n\nEm 13 de outubro de 1966, a ditadura cassou o deputado Doutel de Andrade pelo AI-2. Quatro dias depois, ele subiu à tribuna da Câmara e falou \"na plenitude do exercício deste mandato\".\n\nCarioca de nascimento e catarinense de coração, Doutel estruturou o PTB em Santa Catarina e foi vice-governador do estado. Naquele discurso, cobrou do golpe as provas que nunca vieram e avisou: só sairia da Casa do povo \"morto\" ou \"arrastado\".\n\nO discurso não está nos Anais: foi recuperado do áudio da sessão pelo Centro de Memória Trabalhista do PDT.\n\nArraste para o lado 👉\n\nTexto completo no site. Leia no link da bio.\n\n📚 Fontes: Doutel de Andrade, discurso na Câmara dos Deputados, 17/10/1966 (Grandes Discursos Trabalhistas, CMT/PDT) e Memórias Trabalhistas: Doutel de Andrade (FLB-AP).\n\n#trabalhismo #PDT #PTB #DoutelDeAndrade #SantaCatarina #Democracia #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/01-citacao.png",
+       "metadata": {
+        "altText": "Capa: citação de Doutel de Andrade, 'Derrubar tribuna, senhor presidente, é função de tiranos; preservá-la, senhor presidente, é função de democratas', Câmara dos Deputados, 17 de outubro de 1966."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, Quem foi: Doutel de Andrade nasceu no Rio em 1920, estruturou o PTB em Santa Catarina e foi eleito vice-governador em 1960 na chapa de Celso Ramos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, O contexto: cassado pelo AI-2 em 13 de outubro de 1966, discursou na Câmara quatro dias depois; o discurso foi recuperado do áudio da sessão."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: trecho sobre as três bandeiras do golpe e a cobrança de provas que nunca foram apresentadas."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: trecho final do discurso, 'só morto, só arrastado, senhor presidente, dela eu me ausentarei'."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, O legado: signatário da Carta de Lisboa em 1979, voltou à Câmara em 1989 e morreu em 1991."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: A tribuna é do povo. Fontes: discurso de 17/10/1966 (CMT/PDT) e Memórias Trabalhistas (FLB-AP). Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
