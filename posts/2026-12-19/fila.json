@@ -1,6 +1,6 @@
 {
  "data": "2026-12-19",
- "atualizado": "2026-12-19T06:59:49-03:00",
+ "atualizado": "2026-12-19T07:01:15-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -526,6 +526,86 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "20:00",
+   "serie": "conteudo",
+   "assunto": "Indicação de leitura: Memórias Trabalhistas, Abdias Nascimento (FLB-AP)",
+   "status": "pronto",
+   "buffer_id": null,
+   "site_post_id": 976,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-19T20:00:00-03:00",
+    "text": "Em 1945, um partido brasileiro criou pela primeira vez um setorial negro. Foi o PTB, e quem o fundou foi Abdias Nascimento.\n\nNossa indicação de leitura deste sábado é o volume \"Memórias Trabalhistas: Abdias Nascimento\", da Fundação Leonel Brizola–Alberto Pasqualini.\n\nNeto de mulheres escravizadas, criador do Teatro Experimental do Negro, exilado pelo AI-5, fundador da Secretaria do Movimento Negro do PDT, deputado, secretário no governo Brizola e senador. Uma vida inteira ligando justiça social e combate ao racismo. ✊🏾\n\nArraste para o lado 👉\n\nO resumo está no site: leia no link da bio. O livro completo está no acervo digital da FLB-AP.\n\n📚 Fontes: Memórias Trabalhistas: Abdias Nascimento (FLB-AP, 2019).\n\n#AbdiasNascimento #trabalhismo #PDT #PTB #Antirracismo #IndicaçãoDeLeitura #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/01-artigo.png",
+       "metadata": {
+        "altText": "Capa Indicação de leitura: Abdias Nascimento, o trabalhista que levou a luta antirracista para dentro do partido. FLB-AP, coleção Memórias Trabalhistas (2019)."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, Quem foi: nascido em Franca (SP) em 1914, filho de doceira e sapateiro, neto de avós escravizadas; morreu no Rio em 2011, aos 97 anos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, No PTB de Vargas: fundou o Teatro Experimental do Negro em 1944 e o Diretório Negro do PTB em 1945, o primeiro setorial negro de um partido no Brasil."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, Exílio e PDT: exilado pelo AI-5 por 13 anos; criou a Secretaria do Movimento Negro do PDT; deputado federal, secretário estadual no governo Brizola e senador."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: trecho da entrevista de Abdias ao jornal Espaço Democrático, 1989, sobre o lugar subalterno imposto ao negro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, Por que ler: o livro reúne textos, entrevista, discurso de Brizola, linha do tempo, obras de arte e o projeto de lei da Consciência Negra."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Leitura de fim de semana. Fonte: Memórias Trabalhistas: Abdias Nascimento (FLB-AP, 2019). Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
