@@ -1,720 +1,720 @@
 {
- "data": "2026-12-19",
- "atualizado": "2026-12-19T11:53:30-03:00",
- "posts": [
-  {
-   "hora": "08:00",
-   "serie": "reel-corte",
-   "assunto": "Darcy: Jango foi derrubado por suas qualidades",
-   "status": "agendado",
-   "buffer_id": "6b2652e826775268ff40c41e",
-   "site_post_id": null,
-   "obs": "corte darcy88-jango-derrubado (Roda Viva, TV Cultura, 1988)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T08:00:00-03:00",
-    "text": "\"O governo do Jango não caiu por seus defeitos. Ele foi derrubado por suas qualidades.\"\n\nDarcy Ribeiro, chefe da Casa Civil de João Goulart, no Roda Viva de 1988. Para ele, as bandeiras que derrubaram Jango em 1964, como a reforma agrária e o controle do capital estrangeiro, continuavam atuais: as reformas de base.\n\nVocê concorda?\n\n📺 Fonte: Roda Viva, TV Cultura, 1988\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #Jango #ReformasDeBase",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-0800-darcy88-jango-derrubado.mp4",
-       "metadata": {
-        "title": "Darcy: Jango foi derrubado por suas qualidades",
-        "thumbnailOffset": 1500
-       }
+  "data": "2026-12-19",
+  "atualizado": "2026-12-19T16:52:00-03:00",
+  "posts": [
+    {
+      "hora": "08:00",
+      "serie": "reel-corte",
+      "assunto": "Darcy: Jango foi derrubado por suas qualidades",
+      "status": "agendado",
+      "buffer_id": "6b2652e826775268ff40c41e",
+      "site_post_id": null,
+      "obs": "corte darcy88-jango-derrubado (Roda Viva, TV Cultura, 1988)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T08:00:00-03:00",
+        "text": "\"O governo do Jango não caiu por seus defeitos. Ele foi derrubado por suas qualidades.\"\n\nDarcy Ribeiro, chefe da Casa Civil de João Goulart, no Roda Viva de 1988. Para ele, as bandeiras que derrubaram Jango em 1964, como a reforma agrária e o controle do capital estrangeiro, continuavam atuais: as reformas de base.\n\nVocê concorda?\n\n📺 Fonte: Roda Viva, TV Cultura, 1988\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #Jango #ReformasDeBase",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-0800-darcy88-jango-derrubado.mp4",
+              "metadata": {
+                "title": "Darcy: Jango foi derrubado por suas qualidades",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
       }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
+    },
+    {
+      "hora": "09:00",
+      "serie": "conteudo",
+      "assunto": "Citação: Doutel de Andrade cassado, discurso de 17/10/1966",
+      "status": "agendado",
+      "buffer_id": "6b26545cb69b913abbb8de67",
+      "site_post_id": 967,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T09:00:00-03:00",
+        "text": "\"Derrubar tribuna é função de tiranos; preservá-la é função de democratas.\"\n\nEm 13 de outubro de 1966, a ditadura cassou o deputado Doutel de Andrade pelo AI-2. Quatro dias depois, ele subiu à tribuna da Câmara e falou \"na plenitude do exercício deste mandato\".\n\nCarioca de nascimento e catarinense de coração, Doutel estruturou o PTB em Santa Catarina e foi vice-governador do estado. Naquele discurso, cobrou do golpe as provas que nunca vieram e avisou: só sairia da Casa do povo \"morto\" ou \"arrastado\".\n\nO discurso não está nos Anais: foi recuperado do áudio da sessão pelo Centro de Memória Trabalhista do PDT.\n\nArraste para o lado 👉\n\nTexto completo no site. Leia no link da bio.\n\n📚 Fontes: Doutel de Andrade, discurso na Câmara dos Deputados, 17/10/1966 (Grandes Discursos Trabalhistas, CMT/PDT) e Memórias Trabalhistas: Doutel de Andrade (FLB-AP).\n\n#trabalhismo #PDT #PTB #DoutelDeAndrade #SantaCatarina #Democracia #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/01-citacao.png",
+              "metadata": {
+                "altText": "Capa: citação de Doutel de Andrade, 'Derrubar tribuna, senhor presidente, é função de tiranos; preservá-la, senhor presidente, é função de democratas', Câmara dos Deputados, 17 de outubro de 1966."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, Quem foi: Doutel de Andrade nasceu no Rio em 1920, estruturou o PTB em Santa Catarina e foi eleito vice-governador em 1960 na chapa de Celso Ramos."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, O contexto: cassado pelo AI-2 em 13 de outubro de 1966, discursou na Câmara quatro dias depois; o discurso foi recuperado do áudio da sessão."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4: trecho sobre as três bandeiras do golpe e a cobrança de provas que nunca foram apresentadas."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5: trecho final do discurso, 'só morto, só arrastado, senhor presidente, dela eu me ausentarei'."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/06-slide.png",
+              "metadata": {
+                "altText": "Slide 6, O legado: signatário da Carta de Lisboa em 1979, voltou à Câmara em 1989 e morreu em 1991."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/07-fecho.png",
+              "metadata": {
+                "altText": "Fecho: A tribuna é do povo. Fontes: discurso de 17/10/1966 (CMT/PDT) e Memórias Trabalhistas (FLB-AP). Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "10:00",
+      "serie": "reel-corte",
+      "assunto": "Darcy: somos uma nova Roma",
+      "status": "agendado",
+      "buffer_id": "6b26530187352906be14cf5b",
+      "site_post_id": null,
+      "obs": "corte darcy95-nova-roma (Roda Viva, TV Cultura, 1995)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T10:00:00-03:00",
+        "text": "\"O que nós somos mesmo é uma nova Roma.\"\n\nDarcy Ribeiro, no Roda Viva de 1995, ao lançar O Povo Brasileiro: fundir heranças índia, negra e europeia num gênero humano novo é a aventura brasileira. Uma Roma tropical, lavada em sangue índio e negro.\n\n📺 Fonte: Roda Viva, TV Cultura, 1995\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #OPovoBrasileiro #Brasil",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1000-darcy95-nova-roma.mp4",
+              "metadata": {
+                "title": "Darcy: somos uma nova Roma",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "11:00",
+      "serie": "reel-corte",
+      "assunto": "Darcy: quem comeu e quem não comeu",
+      "status": "agendado",
+      "buffer_id": "6b2653024d1fecd24a9ef939",
+      "site_post_id": null,
+      "obs": "corte darcy88-quem-comeu (Roda Viva, TV Cultura, 1988)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T11:00:00-03:00",
+        "text": "\"A raça agora não é preto ou branco, não. É quem comeu e quem não comeu.\"\n\nNo Roda Viva de 1988, Darcy Ribeiro compara: no governo Jango o salário mínimo valia 123 dólares; em 1988, 35. E conta o choque de ver a fome estampada no rosto do povo ao voltar do exílio.\n\n📺 Fonte: Roda Viva, TV Cultura, 1988\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #SalárioMínimo #Fome",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1100-darcy88-quem-comeu.mp4",
+              "metadata": {
+                "title": "Darcy: quem comeu e quem não comeu",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "12:30",
+      "serie": "conteudo",
+      "assunto": "Notícia: Orçamento de 2027 aprovado (emendas x cortes em benefícios)",
+      "status": "agendado",
+      "buffer_id": "6b2654b5b69b913abbb8ec58",
+      "site_post_id": 969,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T12:30:00-03:00",
+        "text": "R$ 68,7 bilhões para emendas. R$ 16 bilhões a menos em benefícios. Esse é o Orçamento de 2027.\n\nO Congresso aprovou as contas do ano que vem na quinta (17), segundo a Agência Câmara e a Jovem Pan. Há avanços: educação (R$ 213,6 bi) e saúde (R$ 282,7 bi) ficam acima do piso, e o Bolsa Família ganhou reforço para o reajuste.\n\nMas o limite de crescimento das despesas caiu de 2,5% para 1,8% acima da inflação, o refinanciamento da dívida segue em R$ 2,2 trilhões e a tesoura passou pela Previdência e pela assistência, em nome do combate a fraudes.\n\nArraste para o lado 👉\n\nNum orçamento apertado, por que o ajuste começa por quem tem menos? Leia a análise completa no link da bio.\n\n📚 Fontes: Agência Câmara de Notícias e Jovem Pan (17/12/2026).\n\n#Orçamento2027 #trabalhismo #PDT #Previdência #EconomiaPolítica #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/01-noticia.png",
+              "metadata": {
+                "altText": "Capa: Orçamento de 2027, R$ 68,7 bi em emendas e R$ 16 bi a menos em benefícios. Fonte: Agência Câmara e Jovem Pan, 17/12/2026."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, O fato: R$ 7,5 trilhões em despesas, R$ 2,2 trilhões para refinanciar a dívida, meta de superávit de R$ 73,2 bilhões e salário mínimo de R$ 1.741 nas contas."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, Emendas e cortes: R$ 68,7 bilhões em emendas; corte de R$ 16 bilhões em benefícios previdenciários e assistenciais e de R$ 15,5 bilhões em discricionárias."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, O que avança: educação R$ 213,6 bi, saúde R$ 282,7 bi, habitação R$ 51,2 bi, investimentos das estatais R$ 209,6 bi e reforço do Bolsa Família."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, A leitura trabalhista: limite de crescimento das despesas cai para 1,8%; cortar benefícios antes de achar a fraude pode virar fila no INSS."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/06-fecho.png",
+              "metadata": {
+                "altText": "Fecho: Quem paga o ajuste? Fontes: Agência Câmara e Jovem Pan, 17/12/2026. Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "13:30",
+      "serie": "reel-corte",
+      "assunto": "Darcy: o Brasil, moinho de gastar gente",
+      "status": "agendado",
+      "buffer_id": "6b265303a35e6e409db58d6e",
+      "site_post_id": null,
+      "obs": "corte darcy95-moinho-de-gente (Roda Viva, TV Cultura, 1995)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T13:30:00-03:00",
+        "text": "\"O Brasil sempre foi moinho de gastar gente.\"\n\nNo Roda Viva de 1995, Darcy Ribeiro lembra os milhões de indígenas e de africanos escravizados consumidos para adoçar a boca do europeu e tirar ouro de Minas. A classe dominante sempre se deu bem; o povo ficou com a fome.\n\n📺 Fonte: Roda Viva, TV Cultura, 1995\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #OPovoBrasileiro #Desigualdade",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1330-darcy95-moinho-de-gente.mp4",
+              "metadata": {
+                "title": "Darcy: o Brasil, moinho de gastar gente",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "14:30",
+      "serie": "reel-corte",
+      "assunto": "Darcy: pleno emprego, barriga cheia e escola",
+      "status": "agendado",
+      "buffer_id": "6b26530487352906be14cf5d",
+      "site_post_id": null,
+      "obs": "corte darcy88-pequena-utopia (Roda Viva, TV Cultura, 1988)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T14:30:00-03:00",
+        "text": "Pleno emprego, barriga cheia e escola pra criança.\n\nA \"pequena utopia\" de Darcy Ribeiro, no encerramento do Roda Viva de 1988: não há lugar melhor para fazer um país do que o Brasil, mas há uma classe dominante \"ranzinza, azeda, medíocre, cobiçosa\" que não deixa o país ir pra frente.\n\n📺 Fonte: Roda Viva, TV Cultura, 1988\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #EducaçãoPública",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1430-darcy88-pequena-utopia.mp4",
+              "metadata": {
+                "title": "Darcy: pleno emprego, barriga cheia e escola",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "15:30",
+      "serie": "reel-corte",
+      "assunto": "Darcy: economizar com criança sai mais caro",
+      "status": "agendado",
+      "buffer_id": "6b26530526775268ff40c6ec",
+      "site_post_id": null,
+      "obs": "corte darcy95-criancas (Roda Viva, TV Cultura, 1995)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T15:30:00-03:00",
+        "text": "\"Fazer economia com criança vai ficar mais caro.\"\n\nDarcy Ribeiro, no Roda Viva de 1995, reage à retirada de milhares de crianças do Rio da escola de dia completo dos CIEPs, \"por economia\". O preço, diz ele, vem depois: na prisão e na polícia.\n\n📺 Fonte: Roda Viva, TV Cultura, 1995\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #CIEP #EducaçãoPública",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1530-darcy95-criancas.mp4",
+              "metadata": {
+                "title": "Darcy: economizar com criança sai mais caro",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "16:30",
+      "serie": "reel-corte",
+      "assunto": "Darcy: um país nunca organizado para o seu povo",
+      "status": "agendado",
+      "buffer_id": "6b265306a35e6e409db58d6f",
+      "site_post_id": null,
+      "obs": "corte darcy91-proletariado-externo (Roda Viva, TV Cultura, 1991)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T16:30:00-03:00",
+        "text": "\"Esse país não está organizado para o seu povo.\"\n\nNo Roda Viva de 1991, Darcy Ribeiro explica o Brasil como \"proletariado externo\": açúcar para o europeu, ouro para o europeu, café para a sobremesa do europeu. E soja para engordar porco no Japão, enquanto cai a produção de feijão.\n\n📺 Fonte: Roda Viva, TV Cultura, 1991\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #Soberania #Agricultura",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1630-darcy91-proletariado-externo.mp4",
+              "metadata": {
+                "title": "Darcy: um país nunca organizado para o seu povo",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "17:30",
+      "serie": "memoria",
+      "assunto": "Memória de Criciúma: eleição do Sindicato dos Mineiros, 15/12/1957",
+      "status": "agendado",
+      "buffer_id": "6b26551b4d1fecd24a9fbd1b",
+      "site_post_id": 971,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T17:30:00-03:00",
+        "text": "15 de dezembro de 1957: 1.075 mineiros de Criciúma foram às urnas escolher a direção do seu sindicato. E as três chapas eram do PTB.\n\n\"O Parente era do PTB, a turma deles toda era do PTB, a minha turma era do PTB\", lembrou Zelindro Serafim, da chapa derrotada.\n\nA campanha teve disputa dura: acusações de apoio do partido a um dos lados e uma organização feita mina por mina. Venceu Antonio José Parente, eletricista da CBCA, em 7 das 11 urnas. Semanas depois, os sindicatos da região montavam juntos a pauta salarial que levaria às greves de 1958 e 1959.\n\nEntre os mineiros, a política se fazia dentro do trabalhismo. ⛏️\n\nArraste para o lado 👉 e leia a história completa no link da bio.\n\n📚 Fontes: Gustavo Perez Lemos, \"Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964\" (UFSC, 2008).\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #trabalhismo #PTB #Mineiros #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/01-memoria.png",
+              "metadata": {
+                "altText": "Capa da série Memória de Criciúma: foto em preto e branco de um ônibus Chevrolet 'Marta Rocha' com a placa Criciúma, 1957, e o título 15 de dezembro de 1957: os mineiros de Criciúma vão às urnas."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, O contexto: em 1957 o sindicato estava sem diretoria eleita; anistiou sócios eliminados em 27 de outubro e marcou a eleição para 15 de dezembro."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, Três chapas, um só partido: João Garrafa, Antonio José Parente e Manoel Quintino; todos do PTB, segundo Zelindro Serafim."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, A campanha: acusação de apoio do presidente do PTB a Parente e o relato de Rubens Garcia da Silva sobre a organização mina por mina."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, O resultado: 1.075 de 1.562 associados votaram; a chapa 2 venceu em 7 das 11 urnas."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/06-slide.png",
+              "metadata": {
+                "altText": "Slide 6, O que veio depois: pauta salarial conjunta de Criciúma, Lauro Müller e Urussanga em 1958 e as greves de 1958 e 1959."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/07-fecho.png",
+              "metadata": {
+                "altText": "Fecho: Memória operária. Fonte: Gustavo Perez Lemos (UFSC, 2008). Foto: Acervo Fototeca Viva Criciúma / Fundação Cultural de Criciúma."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "18:15",
+      "serie": "reel-corte",
+      "assunto": "Celso Furtado: criatividade é ruptura",
+      "status": "agendado",
+      "buffer_id": "6b269a4a7424fca923e5f6a6",
+      "site_post_id": null,
+      "obs": "corte furtado87-criatividade-ruptura (Roda Viva, TV Cultura, 1987)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T18:15:00-03:00",
+        "text": "\"Porque a criatividade é ruptura. É saber romper.\"\n\nCelso Furtado, então ministro da Cultura, no Roda Viva de 1987: só interessa guardar o passado se ele alimenta o futuro. E é natural que a juventude puxe essa ruptura, porque tem menos compromisso com o que já existe.\n\n📺 Fonte: Roda Viva, TV Cultura, 9 de fevereiro de 1987\n#CelsoFurtado #RodaViva #cultura #trabalhismo #BravoCidadao #juventude",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1815-furtado87-criatividade-ruptura.mp4",
+              "metadata": {
+                "title": "Celso Furtado: criatividade é ruptura",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "19:00",
+      "serie": "reel-corte",
+      "assunto": "Darcy: a escola pública brasileira é desonesta",
+      "status": "agendado",
+      "buffer_id": "6b269a4b71b6616dbb00c1c8",
+      "site_post_id": null,
+      "obs": "corte darcy91-escola-desonesta (Roda Viva, TV Cultura, 1991)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T19:00:00-03:00",
+        "text": "\"A escola brasileira pública é intrinsecamente desonesta.\"\n\nDarcy Ribeiro, no Roda Viva de 1991: a escola é feita para o aluno de classe média e larga o menino pobre na vala comum. A \"teoria tarada\", diz ele, é culpar a criança pobre pelo próprio fracasso.\n\n📺 Fonte: Roda Viva, TV Cultura, 1991\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #EducaçãoPública #CIEP",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1900-darcy91-escola-desonesta.mp4",
+              "metadata": {
+                "title": "Darcy: a escola pública brasileira é desonesta",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "20:00",
+      "serie": "conteudo",
+      "assunto": "Indicação de leitura: Memórias Trabalhistas, Abdias Nascimento (FLB-AP)",
+      "status": "agendado",
+      "buffer_id": "6b269a673f69accb1ccf23a4",
+      "site_post_id": 976,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T20:00:00-03:00",
+        "text": "Em 1945, um partido brasileiro criou pela primeira vez um setorial negro. Foi o PTB, e quem o fundou foi Abdias Nascimento.\n\nNossa indicação de leitura deste sábado é o volume \"Memórias Trabalhistas: Abdias Nascimento\", da Fundação Leonel Brizola–Alberto Pasqualini.\n\nNeto de mulheres escravizadas, criador do Teatro Experimental do Negro, exilado pelo AI-5, fundador da Secretaria do Movimento Negro do PDT, deputado, secretário no governo Brizola e senador. Uma vida inteira ligando justiça social e combate ao racismo. ✊🏾\n\nArraste para o lado 👉\n\nO resumo está no site: leia no link da bio. O livro completo está no acervo digital da FLB-AP.\n\n📚 Fontes: Memórias Trabalhistas: Abdias Nascimento (FLB-AP, 2019).\n\n#AbdiasNascimento #trabalhismo #PDT #PTB #Antirracismo #IndicaçãoDeLeitura #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/01-artigo.png",
+              "metadata": {
+                "altText": "Capa Indicação de leitura: Abdias Nascimento, o trabalhista que levou a luta antirracista para dentro do partido. FLB-AP, coleção Memórias Trabalhistas (2019)."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, Quem foi: nascido em Franca (SP) em 1914, filho de doceira e sapateiro, neto de avós escravizadas; morreu no Rio em 2011, aos 97 anos."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, No PTB de Vargas: fundou o Teatro Experimental do Negro em 1944 e o Diretório Negro do PTB em 1945, o primeiro setorial negro de um partido no Brasil."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, Exílio e PDT: exilado pelo AI-5 por 13 anos; criou a Secretaria do Movimento Negro do PDT; deputado federal, secretário estadual no governo Brizola e senador."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5: trecho da entrevista de Abdias ao jornal Espaço Democrático, 1989, sobre o lugar subalterno imposto ao negro."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/06-slide.png",
+              "metadata": {
+                "altText": "Slide 6, Por que ler: o livro reúne textos, entrevista, discurso de Brizola, linha do tempo, obras de arte e o projeto de lei da Consciência Negra."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/07-fecho.png",
+              "metadata": {
+                "altText": "Fecho: Leitura de fim de semana. Fonte: Memórias Trabalhistas: Abdias Nascimento (FLB-AP, 2019). Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "21:30",
+      "serie": "numeros",
+      "assunto": "Bravo em Números: transparência das prefeituras de SC (PNTP 2026)",
+      "status": "agendado",
+      "buffer_id": "6b269a683f69accb1ccf23b9",
+      "site_post_id": 974,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T21:30:00-03:00",
+        "text": "Transparência: Joinville tira 100 e Criciúma 98,3. Camboriú fica em 54,1.\n\nÉ o índice do Programa Nacional de Transparência Pública (PNTP 2026), de 0 a 100, que mede o que cada prefeitura publica no seu portal. Entre as 14 cidades de SC com mais de 100 mil habitantes, 11 ficaram acima da mediana do estado (76,2).\n\nSC supera a mediana nacional (73,4), mas fica só em 15º entre 26 estados. Na região de Criciúma, a distância vai de 98,3 (Criciúma) a 27,6 (Urussanga).\n\nAtenção: o índice mede o que está no portal, não a qualidade do gasto. Mas sem informação, o povo não fiscaliza o que é seu. 📊\n\nArraste para o lado 👉 e veja a sua cidade. Tabela completa no link da bio.\n\n📚 Fontes: Programa Nacional de Transparência Pública (PNTP), avaliações 2025 e 2026, Atricon e Tribunais de Contas; população: estimativa IBGE 2025.\n\n#BravoEmNúmeros #SantaCatarina #Criciúma #trabalhismo #BravoCidadao #Transparência #DinheiroPúblico",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/01-numeros.png",
+              "metadata": {
+                "altText": "Capa Bravo em Números: Transparência, Joinville tira 100 e Criciúma 98,3; Camboriú fica em 54,1. Mini-gráfico com os índices das 14 maiores cidades de SC."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/02-barras.png",
+              "metadata": {
+                "altText": "Gráfico de barras: índice PNTP 2026 de Joinville 100,0, Criciúma 98,3, Brusque 98,0, Jaraguá do Sul 95,3, Chapecó 92,2, Itajaí 91,6, Tubarão 89,1, Blumenau 88,4, Florianópolis 87,5, São José 83,3, Balneário Camboriú 78,2, mediana SC 76,2, mediana Brasil 73,4, Palhoça 69,1, Lages 65,0, Camboriú 54,1."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, O que isso mostra: SC tem mediana 76,2, 15ª entre 26 estados; 31 prefeituras Diamante e 43 abaixo de 50; Tubarão subiu de 66,2 para 89,1."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, Região de Criciúma: Criciúma 98,3, Treviso 97,3, Morro da Fumaça 97,3, Forquilhinha 97,2, Cocal do Sul 89,5, Orleans 82,4, Içara 81,4, Balneário Rincão 56,9, Lauro Müller 56,5, Urussanga 27,6."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, O que os dados não dizem: o índice mede o portal, não a qualidade do gasto; o selo depende dos itens essenciais; 23 prefeituras de SC não estão na base 2026."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/06-fecho.png",
+              "metadata": {
+                "altText": "Fecho: Dinheiro público à luz do dia. Fonte: PNTP, Atricon e Tribunais de Contas. Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "22:30",
+      "serie": "reel-corte",
+      "assunto": "Celso Furtado: a elite que só olha para Paris",
+      "status": "agendado",
+      "buffer_id": "6b26e04ac7a6e541bde6c573",
+      "site_post_id": null,
+      "obs": "corte furtado87-olhar-para-paris (Roda Viva, TV Cultura, 1987)",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-19T22:30:00-03:00",
+        "text": "\"O século XIX nos desligou disso e nos projetou para a Europa.\"\n\nNo Roda Viva de 1987, Celso Furtado lembra que a arte barroca do século XVIII era criação de dentro, que pertencia a todos. Depois, as elites passaram a olhar para Paris o tempo todo, e o país perdeu o contato com a própria raiz.\n\n📺 Fonte: Roda Viva, TV Cultura, 9 de fevereiro de 1987\n#CelsoFurtado #RodaViva #cultura #trabalhismo #BravoCidadao #culturabrasileira",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-2230-furtado87-olhar-para-paris.mp4",
+              "metadata": {
+                "title": "Celso Furtado: a elite que só olha para Paris",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
     }
-   }
-  },
-  {
-   "hora": "09:00",
-   "serie": "conteudo",
-   "assunto": "Citação: Doutel de Andrade cassado, discurso de 17/10/1966",
-   "status": "agendado",
-   "buffer_id": "6b26545cb69b913abbb8de67",
-   "site_post_id": 967,
-   "obs": "",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T09:00:00-03:00",
-    "text": "\"Derrubar tribuna é função de tiranos; preservá-la é função de democratas.\"\n\nEm 13 de outubro de 1966, a ditadura cassou o deputado Doutel de Andrade pelo AI-2. Quatro dias depois, ele subiu à tribuna da Câmara e falou \"na plenitude do exercício deste mandato\".\n\nCarioca de nascimento e catarinense de coração, Doutel estruturou o PTB em Santa Catarina e foi vice-governador do estado. Naquele discurso, cobrou do golpe as provas que nunca vieram e avisou: só sairia da Casa do povo \"morto\" ou \"arrastado\".\n\nO discurso não está nos Anais: foi recuperado do áudio da sessão pelo Centro de Memória Trabalhista do PDT.\n\nArraste para o lado 👉\n\nTexto completo no site. Leia no link da bio.\n\n📚 Fontes: Doutel de Andrade, discurso na Câmara dos Deputados, 17/10/1966 (Grandes Discursos Trabalhistas, CMT/PDT) e Memórias Trabalhistas: Doutel de Andrade (FLB-AP).\n\n#trabalhismo #PDT #PTB #DoutelDeAndrade #SantaCatarina #Democracia #BravoCidadao",
-    "assets": [
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/01-citacao.png",
-       "metadata": {
-        "altText": "Capa: citação de Doutel de Andrade, 'Derrubar tribuna, senhor presidente, é função de tiranos; preservá-la, senhor presidente, é função de democratas', Câmara dos Deputados, 17 de outubro de 1966."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/02-slide.png",
-       "metadata": {
-        "altText": "Slide 2, Quem foi: Doutel de Andrade nasceu no Rio em 1920, estruturou o PTB em Santa Catarina e foi eleito vice-governador em 1960 na chapa de Celso Ramos."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/03-slide.png",
-       "metadata": {
-        "altText": "Slide 3, O contexto: cassado pelo AI-2 em 13 de outubro de 1966, discursou na Câmara quatro dias depois; o discurso foi recuperado do áudio da sessão."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/04-slide.png",
-       "metadata": {
-        "altText": "Slide 4: trecho sobre as três bandeiras do golpe e a cobrança de provas que nunca foram apresentadas."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/05-slide.png",
-       "metadata": {
-        "altText": "Slide 5: trecho final do discurso, 'só morto, só arrastado, senhor presidente, dela eu me ausentarei'."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/06-slide.png",
-       "metadata": {
-        "altText": "Slide 6, O legado: signatário da Carta de Lisboa em 1979, voltou à Câmara em 1989 e morreu em 1991."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fb4eaddc4428eed6db9d90d2517010f285c9afaa/posts/2026-12-19/0900-doutel-cassacao-1966/07-fecho.png",
-       "metadata": {
-        "altText": "Fecho: A tribuna é do povo. Fontes: discurso de 17/10/1966 (CMT/PDT) e Memórias Trabalhistas (FLB-AP). Leia no link da bio."
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "post",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "10:00",
-   "serie": "reel-corte",
-   "assunto": "Darcy: somos uma nova Roma",
-   "status": "agendado",
-   "buffer_id": "6b26530187352906be14cf5b",
-   "site_post_id": null,
-   "obs": "corte darcy95-nova-roma (Roda Viva, TV Cultura, 1995)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T10:00:00-03:00",
-    "text": "\"O que nós somos mesmo é uma nova Roma.\"\n\nDarcy Ribeiro, no Roda Viva de 1995, ao lançar O Povo Brasileiro: fundir heranças índia, negra e europeia num gênero humano novo é a aventura brasileira. Uma Roma tropical, lavada em sangue índio e negro.\n\n📺 Fonte: Roda Viva, TV Cultura, 1995\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #OPovoBrasileiro #Brasil",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1000-darcy95-nova-roma.mp4",
-       "metadata": {
-        "title": "Darcy: somos uma nova Roma",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "11:00",
-   "serie": "reel-corte",
-   "assunto": "Darcy: quem comeu e quem não comeu",
-   "status": "agendado",
-   "buffer_id": "6b2653024d1fecd24a9ef939",
-   "site_post_id": null,
-   "obs": "corte darcy88-quem-comeu (Roda Viva, TV Cultura, 1988)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T11:00:00-03:00",
-    "text": "\"A raça agora não é preto ou branco, não. É quem comeu e quem não comeu.\"\n\nNo Roda Viva de 1988, Darcy Ribeiro compara: no governo Jango o salário mínimo valia 123 dólares; em 1988, 35. E conta o choque de ver a fome estampada no rosto do povo ao voltar do exílio.\n\n📺 Fonte: Roda Viva, TV Cultura, 1988\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #SalárioMínimo #Fome",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1100-darcy88-quem-comeu.mp4",
-       "metadata": {
-        "title": "Darcy: quem comeu e quem não comeu",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "12:30",
-   "serie": "conteudo",
-   "assunto": "Notícia: Orçamento de 2027 aprovado (emendas x cortes em benefícios)",
-   "status": "agendado",
-   "buffer_id": "6b2654b5b69b913abbb8ec58",
-   "site_post_id": 969,
-   "obs": "",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T12:30:00-03:00",
-    "text": "R$ 68,7 bilhões para emendas. R$ 16 bilhões a menos em benefícios. Esse é o Orçamento de 2027.\n\nO Congresso aprovou as contas do ano que vem na quinta (17), segundo a Agência Câmara e a Jovem Pan. Há avanços: educação (R$ 213,6 bi) e saúde (R$ 282,7 bi) ficam acima do piso, e o Bolsa Família ganhou reforço para o reajuste.\n\nMas o limite de crescimento das despesas caiu de 2,5% para 1,8% acima da inflação, o refinanciamento da dívida segue em R$ 2,2 trilhões e a tesoura passou pela Previdência e pela assistência, em nome do combate a fraudes.\n\nArraste para o lado 👉\n\nNum orçamento apertado, por que o ajuste começa por quem tem menos? Leia a análise completa no link da bio.\n\n📚 Fontes: Agência Câmara de Notícias e Jovem Pan (17/12/2026).\n\n#Orçamento2027 #trabalhismo #PDT #Previdência #EconomiaPolítica #BravoCidadao",
-    "assets": [
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/01-noticia.png",
-       "metadata": {
-        "altText": "Capa: Orçamento de 2027, R$ 68,7 bi em emendas e R$ 16 bi a menos em benefícios. Fonte: Agência Câmara e Jovem Pan, 17/12/2026."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/02-slide.png",
-       "metadata": {
-        "altText": "Slide 2, O fato: R$ 7,5 trilhões em despesas, R$ 2,2 trilhões para refinanciar a dívida, meta de superávit de R$ 73,2 bilhões e salário mínimo de R$ 1.741 nas contas."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/03-slide.png",
-       "metadata": {
-        "altText": "Slide 3, Emendas e cortes: R$ 68,7 bilhões em emendas; corte de R$ 16 bilhões em benefícios previdenciários e assistenciais e de R$ 15,5 bilhões em discricionárias."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/04-slide.png",
-       "metadata": {
-        "altText": "Slide 4, O que avança: educação R$ 213,6 bi, saúde R$ 282,7 bi, habitação R$ 51,2 bi, investimentos das estatais R$ 209,6 bi e reforço do Bolsa Família."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/05-slide.png",
-       "metadata": {
-        "altText": "Slide 5, A leitura trabalhista: limite de crescimento das despesas cai para 1,8%; cortar benefícios antes de achar a fraude pode virar fila no INSS."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/06-fecho.png",
-       "metadata": {
-        "altText": "Fecho: Quem paga o ajuste? Fontes: Agência Câmara e Jovem Pan, 17/12/2026. Leia no link da bio."
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "post",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "13:30",
-   "serie": "reel-corte",
-   "assunto": "Darcy: o Brasil, moinho de gastar gente",
-   "status": "agendado",
-   "buffer_id": "6b265303a35e6e409db58d6e",
-   "site_post_id": null,
-   "obs": "corte darcy95-moinho-de-gente (Roda Viva, TV Cultura, 1995)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T13:30:00-03:00",
-    "text": "\"O Brasil sempre foi moinho de gastar gente.\"\n\nNo Roda Viva de 1995, Darcy Ribeiro lembra os milhões de indígenas e de africanos escravizados consumidos para adoçar a boca do europeu e tirar ouro de Minas. A classe dominante sempre se deu bem; o povo ficou com a fome.\n\n📺 Fonte: Roda Viva, TV Cultura, 1995\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #OPovoBrasileiro #Desigualdade",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1330-darcy95-moinho-de-gente.mp4",
-       "metadata": {
-        "title": "Darcy: o Brasil, moinho de gastar gente",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "14:30",
-   "serie": "reel-corte",
-   "assunto": "Darcy: pleno emprego, barriga cheia e escola",
-   "status": "agendado",
-   "buffer_id": "6b26530487352906be14cf5d",
-   "site_post_id": null,
-   "obs": "corte darcy88-pequena-utopia (Roda Viva, TV Cultura, 1988)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T14:30:00-03:00",
-    "text": "Pleno emprego, barriga cheia e escola pra criança.\n\nA \"pequena utopia\" de Darcy Ribeiro, no encerramento do Roda Viva de 1988: não há lugar melhor para fazer um país do que o Brasil, mas há uma classe dominante \"ranzinza, azeda, medíocre, cobiçosa\" que não deixa o país ir pra frente.\n\n📺 Fonte: Roda Viva, TV Cultura, 1988\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #EducaçãoPública",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1430-darcy88-pequena-utopia.mp4",
-       "metadata": {
-        "title": "Darcy: pleno emprego, barriga cheia e escola",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "15:30",
-   "serie": "reel-corte",
-   "assunto": "Darcy: economizar com criança sai mais caro",
-   "status": "agendado",
-   "buffer_id": "6b26530526775268ff40c6ec",
-   "site_post_id": null,
-   "obs": "corte darcy95-criancas (Roda Viva, TV Cultura, 1995)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T15:30:00-03:00",
-    "text": "\"Fazer economia com criança vai ficar mais caro.\"\n\nDarcy Ribeiro, no Roda Viva de 1995, reage à retirada de milhares de crianças do Rio da escola de dia completo dos CIEPs, \"por economia\". O preço, diz ele, vem depois: na prisão e na polícia.\n\n📺 Fonte: Roda Viva, TV Cultura, 1995\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #CIEP #EducaçãoPública",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1530-darcy95-criancas.mp4",
-       "metadata": {
-        "title": "Darcy: economizar com criança sai mais caro",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "16:30",
-   "serie": "reel-corte",
-   "assunto": "Darcy: um país nunca organizado para o seu povo",
-   "status": "agendado",
-   "buffer_id": "6b265306a35e6e409db58d6f",
-   "site_post_id": null,
-   "obs": "corte darcy91-proletariado-externo (Roda Viva, TV Cultura, 1991)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T16:30:00-03:00",
-    "text": "\"Esse país não está organizado para o seu povo.\"\n\nNo Roda Viva de 1991, Darcy Ribeiro explica o Brasil como \"proletariado externo\": açúcar para o europeu, ouro para o europeu, café para a sobremesa do europeu. E soja para engordar porco no Japão, enquanto cai a produção de feijão.\n\n📺 Fonte: Roda Viva, TV Cultura, 1991\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #Soberania #Agricultura",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1630-darcy91-proletariado-externo.mp4",
-       "metadata": {
-        "title": "Darcy: um país nunca organizado para o seu povo",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "17:30",
-   "serie": "memoria",
-   "assunto": "Memória de Criciúma: eleição do Sindicato dos Mineiros, 15/12/1957",
-   "status": "agendado",
-   "buffer_id": "6b26551b4d1fecd24a9fbd1b",
-   "site_post_id": 971,
-   "obs": "",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T17:30:00-03:00",
-    "text": "15 de dezembro de 1957: 1.075 mineiros de Criciúma foram às urnas escolher a direção do seu sindicato. E as três chapas eram do PTB.\n\n\"O Parente era do PTB, a turma deles toda era do PTB, a minha turma era do PTB\", lembrou Zelindro Serafim, da chapa derrotada.\n\nA campanha teve disputa dura: acusações de apoio do partido a um dos lados e uma organização feita mina por mina. Venceu Antonio José Parente, eletricista da CBCA, em 7 das 11 urnas. Semanas depois, os sindicatos da região montavam juntos a pauta salarial que levaria às greves de 1958 e 1959.\n\nEntre os mineiros, a política se fazia dentro do trabalhismo. ⛏️\n\nArraste para o lado 👉 e leia a história completa no link da bio.\n\n📚 Fontes: Gustavo Perez Lemos, \"Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964\" (UFSC, 2008).\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #trabalhismo #PTB #Mineiros #BravoCidadao",
-    "assets": [
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/01-memoria.png",
-       "metadata": {
-        "altText": "Capa da série Memória de Criciúma: foto em preto e branco de um ônibus Chevrolet 'Marta Rocha' com a placa Criciúma, 1957, e o título 15 de dezembro de 1957: os mineiros de Criciúma vão às urnas."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/02-slide.png",
-       "metadata": {
-        "altText": "Slide 2, O contexto: em 1957 o sindicato estava sem diretoria eleita; anistiou sócios eliminados em 27 de outubro e marcou a eleição para 15 de dezembro."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/03-slide.png",
-       "metadata": {
-        "altText": "Slide 3, Três chapas, um só partido: João Garrafa, Antonio José Parente e Manoel Quintino; todos do PTB, segundo Zelindro Serafim."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/04-slide.png",
-       "metadata": {
-        "altText": "Slide 4, A campanha: acusação de apoio do presidente do PTB a Parente e o relato de Rubens Garcia da Silva sobre a organização mina por mina."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/05-slide.png",
-       "metadata": {
-        "altText": "Slide 5, O resultado: 1.075 de 1.562 associados votaram; a chapa 2 venceu em 7 das 11 urnas."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/06-slide.png",
-       "metadata": {
-        "altText": "Slide 6, O que veio depois: pauta salarial conjunta de Criciúma, Lauro Müller e Urussanga em 1958 e as greves de 1958 e 1959."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/39e1c47019b8831ffd1c9a3c67f4dd2936a94ac8/posts/2026-12-19/1730-criciuma-eleicao-sindical-1957/07-fecho.png",
-       "metadata": {
-        "altText": "Fecho: Memória operária. Fonte: Gustavo Perez Lemos (UFSC, 2008). Foto: Acervo Fototeca Viva Criciúma / Fundação Cultural de Criciúma."
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "post",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "18:15",
-   "serie": "reel-corte",
-   "assunto": "Celso Furtado: criatividade é ruptura",
-   "status": "agendado",
-   "buffer_id": "6b269a4a7424fca923e5f6a6",
-   "site_post_id": null,
-   "obs": "corte furtado87-criatividade-ruptura (Roda Viva, TV Cultura, 1987)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T18:15:00-03:00",
-    "text": "\"Porque a criatividade é ruptura. É saber romper.\"\n\nCelso Furtado, então ministro da Cultura, no Roda Viva de 1987: só interessa guardar o passado se ele alimenta o futuro. E é natural que a juventude puxe essa ruptura, porque tem menos compromisso com o que já existe.\n\n📺 Fonte: Roda Viva, TV Cultura, 9 de fevereiro de 1987\n#CelsoFurtado #RodaViva #cultura #trabalhismo #BravoCidadao #juventude",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1815-furtado87-criatividade-ruptura.mp4",
-       "metadata": {
-        "title": "Celso Furtado: criatividade é ruptura",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "19:00",
-   "serie": "reel-corte",
-   "assunto": "Darcy: a escola pública brasileira é desonesta",
-   "status": "agendado",
-   "buffer_id": "6b269a4b71b6616dbb00c1c8",
-   "site_post_id": null,
-   "obs": "corte darcy91-escola-desonesta (Roda Viva, TV Cultura, 1991)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T19:00:00-03:00",
-    "text": "\"A escola brasileira pública é intrinsecamente desonesta.\"\n\nDarcy Ribeiro, no Roda Viva de 1991: a escola é feita para o aluno de classe média e larga o menino pobre na vala comum. A \"teoria tarada\", diz ele, é culpar a criança pobre pelo próprio fracasso.\n\n📺 Fonte: Roda Viva, TV Cultura, 1991\n#DarcyRibeiro #trabalhismo #PDT #RodaViva #BravoCidadao #EducaçãoPública #CIEP",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-1900-darcy91-escola-desonesta.mp4",
-       "metadata": {
-        "title": "Darcy: a escola pública brasileira é desonesta",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "20:00",
-   "serie": "conteudo",
-   "assunto": "Indicação de leitura: Memórias Trabalhistas, Abdias Nascimento (FLB-AP)",
-   "status": "agendado",
-   "buffer_id": "6b269a673f69accb1ccf23a4",
-   "site_post_id": 976,
-   "obs": "",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T20:00:00-03:00",
-    "text": "Em 1945, um partido brasileiro criou pela primeira vez um setorial negro. Foi o PTB, e quem o fundou foi Abdias Nascimento.\n\nNossa indicação de leitura deste sábado é o volume \"Memórias Trabalhistas: Abdias Nascimento\", da Fundação Leonel Brizola–Alberto Pasqualini.\n\nNeto de mulheres escravizadas, criador do Teatro Experimental do Negro, exilado pelo AI-5, fundador da Secretaria do Movimento Negro do PDT, deputado, secretário no governo Brizola e senador. Uma vida inteira ligando justiça social e combate ao racismo. ✊🏾\n\nArraste para o lado 👉\n\nO resumo está no site: leia no link da bio. O livro completo está no acervo digital da FLB-AP.\n\n📚 Fontes: Memórias Trabalhistas: Abdias Nascimento (FLB-AP, 2019).\n\n#AbdiasNascimento #trabalhismo #PDT #PTB #Antirracismo #IndicaçãoDeLeitura #BravoCidadao",
-    "assets": [
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/01-artigo.png",
-       "metadata": {
-        "altText": "Capa Indicação de leitura: Abdias Nascimento, o trabalhista que levou a luta antirracista para dentro do partido. FLB-AP, coleção Memórias Trabalhistas (2019)."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/02-slide.png",
-       "metadata": {
-        "altText": "Slide 2, Quem foi: nascido em Franca (SP) em 1914, filho de doceira e sapateiro, neto de avós escravizadas; morreu no Rio em 2011, aos 97 anos."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/03-slide.png",
-       "metadata": {
-        "altText": "Slide 3, No PTB de Vargas: fundou o Teatro Experimental do Negro em 1944 e o Diretório Negro do PTB em 1945, o primeiro setorial negro de um partido no Brasil."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/04-slide.png",
-       "metadata": {
-        "altText": "Slide 4, Exílio e PDT: exilado pelo AI-5 por 13 anos; criou a Secretaria do Movimento Negro do PDT; deputado federal, secretário estadual no governo Brizola e senador."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/05-slide.png",
-       "metadata": {
-        "altText": "Slide 5: trecho da entrevista de Abdias ao jornal Espaço Democrático, 1989, sobre o lugar subalterno imposto ao negro."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/06-slide.png",
-       "metadata": {
-        "altText": "Slide 6, Por que ler: o livro reúne textos, entrevista, discurso de Brizola, linha do tempo, obras de arte e o projeto de lei da Consciência Negra."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3626dbdade109b8bd7f43109a03fee1a6ea28fa0/posts/2026-12-19/2000-leitura-abdias-nascimento/07-fecho.png",
-       "metadata": {
-        "altText": "Fecho: Leitura de fim de semana. Fonte: Memórias Trabalhistas: Abdias Nascimento (FLB-AP, 2019). Leia no link da bio."
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "post",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "21:30",
-   "serie": "numeros",
-   "assunto": "Bravo em Números: transparência das prefeituras de SC (PNTP 2026)",
-   "status": "agendado",
-   "buffer_id": "6b269a683f69accb1ccf23b9",
-   "site_post_id": 974,
-   "obs": "",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T21:30:00-03:00",
-    "text": "Transparência: Joinville tira 100 e Criciúma 98,3. Camboriú fica em 54,1.\n\nÉ o índice do Programa Nacional de Transparência Pública (PNTP 2026), de 0 a 100, que mede o que cada prefeitura publica no seu portal. Entre as 14 cidades de SC com mais de 100 mil habitantes, 11 ficaram acima da mediana do estado (76,2).\n\nSC supera a mediana nacional (73,4), mas fica só em 15º entre 26 estados. Na região de Criciúma, a distância vai de 98,3 (Criciúma) a 27,6 (Urussanga).\n\nAtenção: o índice mede o que está no portal, não a qualidade do gasto. Mas sem informação, o povo não fiscaliza o que é seu. 📊\n\nArraste para o lado 👉 e veja a sua cidade. Tabela completa no link da bio.\n\n📚 Fontes: Programa Nacional de Transparência Pública (PNTP), avaliações 2025 e 2026, Atricon e Tribunais de Contas; população: estimativa IBGE 2025.\n\n#BravoEmNúmeros #SantaCatarina #Criciúma #trabalhismo #BravoCidadao #Transparência #DinheiroPúblico",
-    "assets": [
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/01-numeros.png",
-       "metadata": {
-        "altText": "Capa Bravo em Números: Transparência, Joinville tira 100 e Criciúma 98,3; Camboriú fica em 54,1. Mini-gráfico com os índices das 14 maiores cidades de SC."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/02-barras.png",
-       "metadata": {
-        "altText": "Gráfico de barras: índice PNTP 2026 de Joinville 100,0, Criciúma 98,3, Brusque 98,0, Jaraguá do Sul 95,3, Chapecó 92,2, Itajaí 91,6, Tubarão 89,1, Blumenau 88,4, Florianópolis 87,5, São José 83,3, Balneário Camboriú 78,2, mediana SC 76,2, mediana Brasil 73,4, Palhoça 69,1, Lages 65,0, Camboriú 54,1."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/03-slide.png",
-       "metadata": {
-        "altText": "Slide 3, O que isso mostra: SC tem mediana 76,2, 15ª entre 26 estados; 31 prefeituras Diamante e 43 abaixo de 50; Tubarão subiu de 66,2 para 89,1."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/04-slide.png",
-       "metadata": {
-        "altText": "Slide 4, Região de Criciúma: Criciúma 98,3, Treviso 97,3, Morro da Fumaça 97,3, Forquilhinha 97,2, Cocal do Sul 89,5, Orleans 82,4, Içara 81,4, Balneário Rincão 56,9, Lauro Müller 56,5, Urussanga 27,6."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/05-slide.png",
-       "metadata": {
-        "altText": "Slide 5, O que os dados não dizem: o índice mede o portal, não a qualidade do gasto; o selo depende dos itens essenciais; 23 prefeituras de SC não estão na base 2026."
-       }
-      }
-     },
-     {
-      "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3af509a80183386b13b92d993573ad3b74a4625e/posts/2026-12-19/2130-numeros-transparencia-sc/06-fecho.png",
-       "metadata": {
-        "altText": "Fecho: Dinheiro público à luz do dia. Fonte: PNTP, Atricon e Tribunais de Contas. Leia no link da bio."
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "post",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  },
-  {
-   "hora": "22:30",
-   "serie": "reel-corte",
-   "assunto": "Celso Furtado: a elite que só olha para Paris",
-   "status": "pronto",
-   "buffer_id": null,
-   "site_post_id": null,
-   "obs": "corte furtado87-olhar-para-paris (Roda Viva, TV Cultura, 1987)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-19T22:30:00-03:00",
-    "text": "\"O século XIX nos desligou disso e nos projetou para a Europa.\"\n\nNo Roda Viva de 1987, Celso Furtado lembra que a arte barroca do século XVIII era criação de dentro, que pertencia a todos. Depois, as elites passaram a olhar para Paris o tempo todo, e o país perdeu o contato com a própria raiz.\n\n📺 Fonte: Roda Viva, TV Cultura, 9 de fevereiro de 1987\n#CelsoFurtado #RodaViva #cultura #trabalhismo #BravoCidadao #culturabrasileira",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-19-2230-furtado87-olhar-para-paris.mp4",
-       "metadata": {
-        "title": "Celso Furtado: a elite que só olha para Paris",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
-  }
- ]
+  ]
 }
