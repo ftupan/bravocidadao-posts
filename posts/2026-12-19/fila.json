@@ -1,6 +1,6 @@
 {
  "data": "2026-12-19",
- "atualizado": "2026-12-19T06:54:39-03:00",
+ "atualizado": "2026-12-19T06:56:07-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -176,6 +176,78 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "12:30",
+   "serie": "conteudo",
+   "assunto": "Notícia: Orçamento de 2027 aprovado (emendas x cortes em benefícios)",
+   "status": "agendado",
+   "buffer_id": "6b2654b5b69b913abbb8ec58",
+   "site_post_id": 969,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-19T12:30:00-03:00",
+    "text": "R$ 68,7 bilhões para emendas. R$ 16 bilhões a menos em benefícios. Esse é o Orçamento de 2027.\n\nO Congresso aprovou as contas do ano que vem na quinta (17), segundo a Agência Câmara e a Jovem Pan. Há avanços: educação (R$ 213,6 bi) e saúde (R$ 282,7 bi) ficam acima do piso, e o Bolsa Família ganhou reforço para o reajuste.\n\nMas o limite de crescimento das despesas caiu de 2,5% para 1,8% acima da inflação, o refinanciamento da dívida segue em R$ 2,2 trilhões e a tesoura passou pela Previdência e pela assistência, em nome do combate a fraudes.\n\nArraste para o lado 👉\n\nNum orçamento apertado, por que o ajuste começa por quem tem menos? Leia a análise completa no link da bio.\n\n📚 Fontes: Agência Câmara de Notícias e Jovem Pan (17/12/2026).\n\n#Orçamento2027 #trabalhismo #PDT #Previdência #EconomiaPolítica #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/01-noticia.png",
+       "metadata": {
+        "altText": "Capa: Orçamento de 2027, R$ 68,7 bi em emendas e R$ 16 bi a menos em benefícios. Fonte: Agência Câmara e Jovem Pan, 17/12/2026."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O fato: R$ 7,5 trilhões em despesas, R$ 2,2 trilhões para refinanciar a dívida, meta de superávit de R$ 73,2 bilhões e salário mínimo de R$ 1.741 nas contas."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, Emendas e cortes: R$ 68,7 bilhões em emendas; corte de R$ 16 bilhões em benefícios previdenciários e assistenciais e de R$ 15,5 bilhões em discricionárias."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, O que avança: educação R$ 213,6 bi, saúde R$ 282,7 bi, habitação R$ 51,2 bi, investimentos das estatais R$ 209,6 bi e reforço do Bolsa Família."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, A leitura trabalhista: limite de crescimento das despesas cai para 1,8%; cortar benefícios antes de achar a fraude pode virar fila no INSS."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/72ad494f86454b05ad0bef396749ccd2b2034989/posts/2026-12-19/1230-orcamento-2027/06-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Quem paga o ajuste? Fontes: Agência Câmara e Jovem Pan, 17/12/2026. Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
