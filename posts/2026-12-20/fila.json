@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T06:48:19-03:00",
+ "atualizado": "2026-12-20T06:56:54-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -30,6 +30,94 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "09:00",
+   "serie": "conteudo",
+   "assunto": "Data: 30 anos da LDB (Lei Darcy Ribeiro), 20/12/1996",
+   "status": "agendado",
+   "buffer_id": "6b27a641c7a6e541bd270380",
+   "site_post_id": 991,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-20T09:00:00-03:00",
+    "text": "Há 30 anos, em 20 de dezembro de 1996, o Brasil ganhava a LDB: a Lei Darcy Ribeiro. 📚\n\nA Lei 9.394 organizou a educação brasileira da creche à universidade. No Senado, quem conduziu o texto foi Darcy Ribeiro, senador pelo PDT, que recebeu mais de 300 emendas dos colegas e fez questão de dizer: \"não é uma lei do Darcy\", é a síntese de oito anos de trabalho do Parlamento.\n\nDarcy queria uma lei \"descontente com a educação tal como está\". E avisava que nenhuma lei, sozinha, tiraria o país do atraso: faltavam professores bem preparados e escola que alfabetizasse todas as crianças.\n\nA data se repete: em 20 de dezembro de 1961 saiu a primeira LDB, no governo de Jango, que o próprio Darcy pôs em prática como ministro da Educação.\n\nTrinta anos depois, a tarefa continua aberta: escola de dia inteiro, professor valorizado e alfabetização na idade certa.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Darcy Ribeiro, discurso de 8/2/1996 após a aprovação da LDB no Senado (Cartilhas Trabalhistas, v. 46, Fundação Leonel Brizola – Alberto Pasqualini); João Goulart: 100 anos de nascimento (FLB-AP); Lei 9.394/1996 e Lei 4.024/1961.\n\n#DarcyRibeiro #LDB #educação #EscolaPública #trabalhismo #PDT #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/210fcd59e63b182e7d2f4b601086d5e59dc3af2b/posts/2026-12-20/0900-ldb-30-anos/01-data.png",
+       "metadata": {
+        "altText": "Capa: 20 de dezembro de 1996. Há 30 anos, o Brasil ganhava a LDB, a Lei Darcy Ribeiro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/210fcd59e63b182e7d2f4b601086d5e59dc3af2b/posts/2026-12-20/0900-ldb-30-anos/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2: o discurso de Darcy Ribeiro no Senado em 8/2/1996: não é uma lei do Darcy, é a síntese de oito anos de trabalho do Parlamento."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/210fcd59e63b182e7d2f4b601086d5e59dc3af2b/posts/2026-12-20/0900-ldb-30-anos/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3: uma lei descontente com a educação tal como está; o Brasil é mais atrasado em educação que países de nível semelhante."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/210fcd59e63b182e7d2f4b601086d5e59dc3af2b/posts/2026-12-20/0900-ldb-30-anos/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: Darcy sobre a alfabetização: quem aprende a ler, escrever e fazer contas aprendeu a aprender."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/210fcd59e63b182e7d2f4b601086d5e59dc3af2b/posts/2026-12-20/0900-ldb-30-anos/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: 20 de dezembro duas vezes: a primeira LDB, Lei 4.024, saiu em 1961 no governo Jango."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/210fcd59e63b182e7d2f4b601086d5e59dc3af2b/posts/2026-12-20/0900-ldb-30-anos/06-citacao.png",
+       "metadata": {
+        "altText": "Slide 6: citação de Darcy Ribeiro: uma lei luminosa para a educação."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/210fcd59e63b182e7d2f4b601086d5e59dc3af2b/posts/2026-12-20/0900-ldb-30-anos/07-slide.png",
+       "metadata": {
+        "altText": "Slide 7: a leitura trabalhista: a lei é o piso, não o teto; escola integral e professores valorizados."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/210fcd59e63b182e7d2f4b601086d5e59dc3af2b/posts/2026-12-20/0900-ldb-30-anos/08-fecho.png",
+       "metadata": {
+        "altText": "Slide 8: fecho com as fontes: discurso de Darcy Ribeiro (FLB-AP) e as leis 9.394/1996 e 4.024/1961."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
