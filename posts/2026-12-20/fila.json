@@ -1,13 +1,13 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T06:47:27-03:00",
+ "atualizado": "2026-12-20T06:48:19-03:00",
  "posts": [
   {
    "hora": "08:00",
    "serie": "reel-corte",
    "assunto": "Theotonio dos Santos: não somos pré-capitalistas",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b27a443544619e160fa5c61",
    "site_post_id": null,
    "obs": "corte theotonio-parte-do-capitalismo",
    "post": {
@@ -39,8 +39,8 @@
    "hora": "10:00",
    "serie": "reel-corte",
    "assunto": "Celso Furtado: a ditadura não criou ideologia nem arte",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b27a45bc7a6e541bd2659c2",
    "site_post_id": null,
    "obs": "corte furtado87-ditadura-sem-ideologia",
    "post": {
@@ -72,8 +72,8 @@
    "hora": "11:00",
    "serie": "reel-corte",
    "assunto": "Theotonio dos Santos: isso é livre mercado?",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b27a45ccdca2b4c2a7535ab",
    "site_post_id": null,
    "obs": "corte theotonio-cafe-livre-mercado",
    "post": {
@@ -105,8 +105,8 @@
    "hora": "13:30",
    "serie": "reel-corte",
    "assunto": "Celso Furtado: quem ganha com a inflação",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b27a45d8853afb10b213922",
    "site_post_id": null,
    "obs": "corte furtado87-partido-da-inflacao",
    "post": {
@@ -138,8 +138,8 @@
    "hora": "14:30",
    "serie": "reel-corte",
    "assunto": "Theotonio dos Santos: FHC e a dependência negociada",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b27a45ec7a6e541bd266fcf",
    "site_post_id": null,
    "obs": "corte theotonio-negociar-dependencia",
    "post": {
@@ -171,8 +171,8 @@
    "hora": "15:30",
    "serie": "reel-corte",
    "assunto": "Celso Furtado: na cultura também é preciso coragem",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b27a45f8853afb10b213925",
    "site_post_id": null,
    "obs": "corte furtado87-villa-lobos-coragem",
    "post": {
@@ -204,8 +204,8 @@
    "hora": "16:30",
    "serie": "reel-corte",
    "assunto": "Theotonio dos Santos: o Banco Central e o mercado",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b27a460425e7504c4964ade",
    "site_post_id": null,
    "obs": "corte theotonio-banco-central",
    "post": {
