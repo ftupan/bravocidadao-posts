@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T11:05:06-03:00",
+ "atualizado": "2026-12-20T11:12:11-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -272,35 +272,12 @@
   {
    "hora": "13:30",
    "serie": "reel-corte",
-   "assunto": "Celso Furtado: quem ganha com a inflação",
-   "status": "agendado",
-   "buffer_id": "6b27a45d8853afb10b213922",
+   "assunto": "(corte devolvido ao estoque)",
+   "status": "sem_corte",
+   "buffer_id": null,
    "site_post_id": null,
-   "obs": "corte furtado87-partido-da-inflacao",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-20T13:30:00-03:00",
-    "text": "\"É o partido da inflação.\"\n\nNo Roda Viva de 1987, Celso Furtado responde a uma pergunta sobre a volta da inflação depois do Plano Cruzado: os banqueiros são beneficiários dela, e boa parte da inflação brasileira é de especulação. A luta, diz ele, é contra o partido da inflação.\n\n📺 Fonte: Roda Viva, TV Cultura, 9 de fevereiro de 1987\n#CelsoFurtado #RodaViva #cultura #trabalhismo #BravoCidadao #economia #inflação",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-20-1330-furtado87-partido-da-inflacao.mp4",
-       "metadata": {
-        "title": "Celso Furtado: quem ganha com a inflação",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
+   "obs": "corte furtado87-partido-da-inflacao devolvido ao estoque: novo plano de 5 Reels/dia (11:00, 14:30, 16:30, 19:00, 21:00); post apagado do Buffer",
+   "post": null
   },
   {
    "hora": "14:30",
@@ -338,35 +315,12 @@
   {
    "hora": "15:30",
    "serie": "reel-corte",
-   "assunto": "Celso Furtado: na cultura também é preciso coragem",
-   "status": "agendado",
-   "buffer_id": "6b27a45f8853afb10b213925",
+   "assunto": "(corte devolvido ao estoque)",
+   "status": "sem_corte",
+   "buffer_id": null,
    "site_post_id": null,
-   "obs": "corte furtado87-villa-lobos-coragem",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-20T15:30:00-03:00",
-    "text": "\"Na cultura também é importante a coragem, como na política e em tudo mais.\"\n\nCelso Furtado lembra que Villa-Lobos foi vaiado em São Paulo em 1922: quem só ouvia Chopin não suportava a música dele. A ruptura veio porque havia um homem de coragem.\n\n📺 Fonte: Roda Viva, TV Cultura, 9 de fevereiro de 1987\n#CelsoFurtado #RodaViva #cultura #trabalhismo #BravoCidadao #VillaLobos",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-20-1530-furtado87-villa-lobos-coragem.mp4",
-       "metadata": {
-        "title": "Celso Furtado: na cultura também é preciso coragem",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
+   "obs": "corte furtado87-villa-lobos-coragem devolvido ao estoque: novo plano de 5 Reels/dia (11:00, 14:30, 16:30, 19:00, 21:00); post apagado do Buffer",
+   "post": null
   },
   {
    "hora": "16:30",
