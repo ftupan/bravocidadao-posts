@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T07:07:06-03:00",
+ "atualizado": "2026-12-20T07:07:45-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -496,7 +496,7 @@
    "status": "pronto",
    "buffer_id": null,
    "site_post_id": null,
-   "obs": "corte gilberto-tradicao-trabalhista",
+   "obs": "corte gilberto-tradicao-trabalhista; na fila para a liberação das 11:47 (Buffer cheio: 10/10)",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
     "schedulingType": "automatic",
@@ -529,7 +529,7 @@
    "status": "pronto",
    "buffer_id": null,
    "site_post_id": null,
-   "obs": "corte theotonio-dependencia-interna",
+   "obs": "corte theotonio-dependencia-interna; na fila para a liberação das 11:47 (Buffer cheio: 10/10)",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
     "schedulingType": "automatic",
@@ -561,8 +561,8 @@
    "assunto": "Citação: Josué de Castro sobre Quarto de despejo, de Carolina Maria de Jesus (Câmara, 25/11/1960)",
    "status": "pronto",
    "buffer_id": null,
-   "site_post_id": null,
-   "obs": "",
+   "site_post_id": 1002,
+   "obs": "na fila para a liberação das 11:47 (Buffer cheio: 10/10)",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
     "schedulingType": "automatic",
@@ -642,7 +642,7 @@
    "status": "pronto",
    "buffer_id": null,
    "site_post_id": 1000,
-   "obs": "fila: liberar às 11:47",
+   "obs": "na fila para a liberação das 11:47 (Buffer cheio: 10/10)",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
     "schedulingType": "automatic",
