@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T07:07:45-03:00",
+ "atualizado": "2026-12-20T11:05:06-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -492,68 +492,22 @@
   {
    "hora": "18:15",
    "serie": "reel-corte",
-   "assunto": "Gilberto Vasconcellos: Darcy, Brizola e a questão indígena",
-   "status": "pronto",
+   "assunto": "(corte devolvido ao estoque)",
+   "status": "sem_corte",
    "buffer_id": null,
    "site_post_id": null,
-   "obs": "corte gilberto-tradicao-trabalhista; na fila para a liberação das 11:47 (Buffer cheio: 10/10)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-20T18:15:00-03:00",
-    "text": "\"Não é à toa que o único partido político que teve a problemática indígena foi o PDT.\"\n\nO sociólogo Gilberto Vasconcellos fala da tradição trabalhista de Darcy Ribeiro e Brizola, e da obra de Darcy sobre a América Latina, que pôs a questão étnica no centro: não é só classe, é mais complicado.\n\n📺 Fonte: debate com Theotonio dos Santos e Gilberto Vasconcellos no IELA/UFSC\n#DarcyRibeiro #Brizola #PDT #trabalhismo #povosindígenas #BravoCidadao",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-20-1815-gilberto-tradicao-trabalhista.mp4",
-       "metadata": {
-        "title": "Gilberto Vasconcellos: Darcy, Brizola e a questão indígena",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
+   "obs": "corte gilberto-tradicao-trabalhista devolvido ao estoque a pedido do dono, para garantir Reels amanhã",
+   "post": null
   },
   {
    "hora": "19:00",
    "serie": "reel-corte",
-   "assunto": "Theotonio dos Santos: a dependência começa aqui dentro",
-   "status": "pronto",
+   "assunto": "(corte devolvido ao estoque)",
+   "status": "sem_corte",
    "buffer_id": null,
    "site_post_id": null,
-   "obs": "corte theotonio-dependencia-interna; na fila para a liberação das 11:47 (Buffer cheio: 10/10)",
-   "post": {
-    "channelId": "6b15bace5ead0a865d3785f0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-20T19:00:00-03:00",
-    "text": "\"A dependência não é uma questão externa.\"\n\nPara Theotonio dos Santos, a nossa classe dominante reproduz um pensamento em que a dependência é parte essencial, e cria mitos para mantê-la. Mas não temos por que aceitar que somos povos inferiores: podemos alcançar a nossa autonomia.\n\n📺 Fonte: palestra de Theotonio dos Santos no IELA/UFSC\n#TheotonioDosSantos #TeoriaDaDependência #AméricaLatina #soberania #BravoCidadao",
-    "assets": [
-     {
-      "video": {
-       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-20-1900-theotonio-dependencia-interna.mp4",
-       "metadata": {
-        "title": "Theotonio dos Santos: a dependência começa aqui dentro",
-        "thumbnailOffset": 1500
-       }
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   }
+   "obs": "corte theotonio-dependencia-interna devolvido ao estoque a pedido do dono, para garantir Reels amanhã",
+   "post": null
   },
   {
    "hora": "20:00",
