@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T07:06:08-03:00",
+ "atualizado": "2026-12-20T07:07:06-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -550,6 +550,86 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "20:00",
+   "serie": "conteudo",
+   "assunto": "Citação: Josué de Castro sobre Quarto de despejo, de Carolina Maria de Jesus (Câmara, 25/11/1960)",
+   "status": "pronto",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-20T20:00:00-03:00",
+    "text": "\"(...) essa pobre mulher que viveu a fome e que sofreu a fome, não cerebralmente, como interpretação, mas que sofreu na própria carne a fome.\" 📖\n\nEm 25 de novembro de 1960, o deputado Josué de Castro (PTB-PE), autor de \"Geografia da Fome\", subiu à tribuna da Câmara para homenagear um livro recém-lançado: \"Quarto de despejo\", o diário de Carolina Maria de Jesus, mulher negra e pobre, moradora de uma favela em São Paulo.\n\nPara Josué, era uma nova literatura, feita não por eruditos, mas por \"representantes do povo\". Um \"grito de protesto\" contra a miséria \"tamponada, escondida, escamoteada\". E ele já previa os ataques: \"é comunismo tudo aquilo que é verdade contra os aproveitadores do suor do povo\".\n\nJosué abriu o discurso dizendo que o Parlamento deve ser \"uma caixa de ressonância\" do povo. Quem o Congresso de hoje escuta?\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fonte: Josué de Castro, discurso na Câmara dos Deputados, 25/11/1960 (Cartilhas Trabalhistas, v. 69, Fundação Leonel Brizola – Alberto Pasqualini).\n\n#JosuéDeCastro #CarolinaMariaDeJesus #QuartoDeDespejo #fome #trabalhismo #PTB #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1585ab4cdf405ee68a412ad3474c173d0d113837/posts/2026-12-20/2000-josue-quarto-de-despejo/01-citacao.png",
+       "metadata": {
+        "altText": "Capa citação: Josué de Castro homenageia Carolina Maria de Jesus, a pobre mulher que viveu e sofreu a fome na própria carne. Câmara dos Deputados, 25/11/1960."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1585ab4cdf405ee68a412ad3474c173d0d113837/posts/2026-12-20/2000-josue-quarto-de-despejo/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2: quem falava: Josué de Castro, autor de Geografia da Fome, deputado federal pelo PTB."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1585ab4cdf405ee68a412ad3474c173d0d113837/posts/2026-12-20/2000-josue-quarto-de-despejo/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3: o livro Quarto de despejo, diário de Carolina Maria de Jesus, e a nova literatura feita por representantes do povo."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1585ab4cdf405ee68a412ad3474c173d0d113837/posts/2026-12-20/2000-josue-quarto-de-despejo/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: trecho do discurso: a miséria tratada como grito de protesto contra uma realidade escondida."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1585ab4cdf405ee68a412ad3474c173d0d113837/posts/2026-12-20/2000-josue-quarto-de-despejo/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: trecho: é comunismo tudo aquilo que é verdade contra os aproveitadores do suor do povo."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1585ab4cdf405ee68a412ad3474c173d0d113837/posts/2026-12-20/2000-josue-quarto-de-despejo/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6: a leitura trabalhista: o Parlamento como caixa de ressonância de quem passa fome."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1585ab4cdf405ee68a412ad3474c173d0d113837/posts/2026-12-20/2000-josue-quarto-de-despejo/07-fecho.png",
+       "metadata": {
+        "altText": "Slide 7: fecho com a fonte: discurso de Josué de Castro, Cartilhas Trabalhistas v. 69, FLB-AP."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
