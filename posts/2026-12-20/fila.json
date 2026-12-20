@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T06:56:54-03:00",
+ "atualizado": "2026-12-20T06:58:51-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -184,6 +184,86 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "12:30",
+   "serie": "conteudo",
+   "assunto": "Notícia: 265 mil ainda não sacaram o abono salarial (prazo 30/12) e os 2 anos da EC 135",
+   "status": "pronto",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-20T12:30:00-03:00",
+    "text": "Faltam 10 dias: 265 mil trabalhadores ainda não sacaram o abono salarial. 💰\n\nSegundo o Ministério do Trabalho e Emprego, são R$ 291,1 milhões parados na Caixa e no Banco do Brasil. O prazo para o abono de 2026 (ano-base 2024) termina em 30 de dezembro.\n\nTem direito quem está no PIS/Pasep há pelo menos cinco anos, trabalhou com carteira pelo menos 30 dias em 2024 e recebeu em média até R$ 2.766 por mês. O valor chega a um salário mínimo, R$ 1.621, proporcional aos meses trabalhados. Consulte no app Carteira de Trabalho Digital ou no gov.br.\n\nE tem mais: hoje faz dois anos que a Emenda Constitucional 135 encolheu o abono. O teto deixou de acompanhar os dois salários mínimos e passou a ser corrigido só pela inflação. Ajuste fiscal em cima de quem ganha menos.\n\nArraste para o lado 👉 e avise quem trabalhou com carteira em 2024.\n\nLeia no link da bio.\n\n📚 Fontes: Ministério do Trabalho e Emprego (9/12/2026); Emenda Constitucional 135/2024; Agência Câmara.\n\n#AbonoSalarial #PIS #Pasep #direitostrabalhistas #trabalhismo #CLT #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/85a16d5db1e40598ffde238457dc001481daa060/posts/2026-12-20/1230-abono-salarial-prazo/01-noticia.png",
+       "metadata": {
+        "altText": "Capa: notícia. 265 mil trabalhadores ainda não sacaram o abono salarial; o prazo acaba em 30 de dezembro. Fonte: Ministério do Trabalho e Emprego."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/85a16d5db1e40598ffde238457dc001481daa060/posts/2026-12-20/1230-abono-salarial-prazo/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2: o fato. 265.180 trabalhadores e R$ 291,1 milhões ainda não sacados; R$ 33,1 bilhões já pagos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/85a16d5db1e40598ffde238457dc001481daa060/posts/2026-12-20/1230-abono-salarial-prazo/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3: quem tem direito ao abono salarial de 2026: requisitos e valor de até R$ 1.621."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/85a16d5db1e40598ffde238457dc001481daa060/posts/2026-12-20/1230-abono-salarial-prazo/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: como consultar e sacar: Carteira de Trabalho Digital, Caixa para o PIS, Banco do Brasil para o Pasep, telefone 158."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/85a16d5db1e40598ffde238457dc001481daa060/posts/2026-12-20/1230-abono-salarial-prazo/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: o contexto: a Emenda Constitucional 135, de 20/12/2024, trocou a regra de dois salários mínimos por teto corrigido pelo INPC."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/85a16d5db1e40598ffde238457dc001481daa060/posts/2026-12-20/1230-abono-salarial-prazo/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6: a leitura trabalhista: direito não se esquece no banco."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/85a16d5db1e40598ffde238457dc001481daa060/posts/2026-12-20/1230-abono-salarial-prazo/07-fecho.png",
+       "metadata": {
+        "altText": "Slide 7: fecho com as fontes: Ministério do Trabalho e Emprego e EC 135/2024."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
