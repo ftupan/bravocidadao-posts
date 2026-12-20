@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T07:02:13-03:00",
+ "atualizado": "2026-12-20T07:03:25-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -405,9 +405,9 @@
    "hora": "17:30",
    "serie": "memoria",
    "assunto": "Memória de Criciúma: como nasceu o sindicato dos mineiros (1938-1945)",
-   "status": "pronto",
-   "buffer_id": null,
-   "site_post_id": null,
+   "status": "agendado",
+   "buffer_id": "6b27a7bcba690c34a137a709",
+   "site_post_id": 996,
    "obs": "fotos 984 (Manoel Costa, Monumento ao Mineiro) e 968 (DNPM, década de 1940)",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
