@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T07:03:25-03:00",
+ "atualizado": "2026-12-20T07:04:45-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -550,6 +550,78 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "21:30",
+   "serie": "numeros",
+   "assunto": "Bravo em Números: homicídios por 100 mil hab. em SC e nas cidades com 100 mil+ (Atlas da Violência, 2024)",
+   "status": "pronto",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-20T21:30:00-03:00",
+    "text": "Santa Catarina teve 8,1 homicídios por 100 mil habitantes em 2024: a 2ª menor taxa do país. O Brasil teve 20,0. 📊\n\nSó São Paulo (6,6) ficou abaixo. Em dez anos, a taxa catarinense caiu de 13,4 para 8,1. Foram 654 homicídios registrados no estado em 2024.\n\nEntre as 13 cidades de SC com mais de 100 mil habitantes, Itajaí (12,5) e Chapecó (12,3) têm as maiores taxas; Jaraguá do Sul (1,5) e Brusque (2,6), as menores. Criciúma ficou em 7,6, abaixo da média do estado.\n\nCuidado ao comparar: em cidades com poucos casos, uma morte a mais muda muito a taxa. E segurança não se faz só com polícia: escola de dia inteiro, emprego e bairro cuidado também salvam vidas.\n\nArraste para o lado 👉 e veja a sua cidade.\n\nLeia no link da bio.\n\n📚 Fontes: Atlas da Violência (Ipea/Fórum Brasileiro de Segurança Pública), séries Taxa de homicídios registrados e Homicídios registrados, 2024; estimativa de população IBGE 2025.\n\n#BravoEmNúmeros #SantaCatarina #Criciúma #segurançapública #AtlasDaViolência #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/83f3ac1cebbf4678a79ff9f98a6e4325f452112b/posts/2026-12-20/2130-numeros-homicidios-sc/01-numeros.png",
+       "metadata": {
+        "altText": "Capa Bravo em Números: Santa Catarina teve 8,1 homicídios por 100 mil habitantes em 2024, a 2ª menor taxa do país; Brasil, 20,0. Mini-gráfico com as taxas dos estados."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/83f3ac1cebbf4678a79ff9f98a6e4325f452112b/posts/2026-12-20/2130-numeros-homicidios-sc/02-barras.png",
+       "metadata": {
+        "altText": "Gráfico de barras: homicídios por 100 mil habitantes em 2024 nas 13 cidades de SC com mais de 100 mil moradores, de Itajaí (12,5) a Jaraguá do Sul (1,5), com Santa Catarina (8,1) e Brasil (20,0) como referência; Criciúma em destaque com 7,6."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/83f3ac1cebbf4678a79ff9f98a6e4325f452112b/posts/2026-12-20/2130-numeros-homicidios-sc/03-slide.png",
+       "metadata": {
+        "altText": "Slide: o que isso mostra. Em dez anos, a taxa de SC caiu de 13,4 para 8,1 e a do Brasil, de 30,1 para 20,0."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/83f3ac1cebbf4678a79ff9f98a6e4325f452112b/posts/2026-12-20/2130-numeros-homicidios-sc/04-slide.png",
+       "metadata": {
+        "altText": "Slide: o que os dados não dizem: números pequenos oscilam, há subregistro e a taxa não explica causas."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/83f3ac1cebbf4678a79ff9f98a6e4325f452112b/posts/2026-12-20/2130-numeros-homicidios-sc/05-slide.png",
+       "metadata": {
+        "altText": "Slide: a leitura trabalhista: segurança também se faz com escola, emprego e bairro cuidado."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/83f3ac1cebbf4678a79ff9f98a6e4325f452112b/posts/2026-12-20/2130-numeros-homicidios-sc/06-fecho.png",
+       "metadata": {
+        "altText": "Fecho com as fontes e o método: Atlas da Violência (Ipea/FBSP), 2024."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
