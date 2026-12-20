@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T06:59:47-03:00",
+ "atualizado": "2026-12-20T07:02:13-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -396,6 +396,94 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "17:30",
+   "serie": "memoria",
+   "assunto": "Memória de Criciúma: como nasceu o sindicato dos mineiros (1938-1945)",
+   "status": "pronto",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "fotos 984 (Manoel Costa, Monumento ao Mineiro) e 968 (DNPM, década de 1940)",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-20T17:30:00-03:00",
+    "text": "À noite, na boca da mina, em galpões escuros ou no meio do mato: foi assim que os mineiros de Criciúma começaram a construir o seu sindicato. ⛏️\n\nAs greves nas minas do sul catarinense vêm desde pelo menos 1920. Em 1938, houve uma primeira tentativa: o \"Sindicato dos Operários das Minas de Carvão de Cresciuma\", que teve vida curta. Na guerra, as minas viraram setor de segurança nacional, a jornada foi a 10 horas e faltar ao trabalho virou crime de deserção.\n\nMesmo assim, em 27 de fevereiro de 1944 nasceu a associação que deu origem ao sindicato. A primeira sede foi uma sala na Delegacia Regional do Trabalho. Em nove meses, já eram 1.500 sócios.\n\nO começo teve críticas: na primeira eleição, em 1945, só 42 mineiros votaram, e houve anos de dirigentes acusados de \"pelegos\". Mas a base se mexeu, e o sindicato virou trincheira trabalhista. Como resume o historiador Gustavo Perez Lemos: \"Em Criciúma, de 1955 a 1964, o voto operário era petebista.\"\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Gustavo Perez Lemos, \"Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964\" (dissertação de mestrado, UFSC, 2008).\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #mineiros #sindicalismo #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/261894d98dc39bfaec3f5c8b2c1af97bb6b811e4/posts/2026-12-20/1730-criciuma-nasce-sindicato-mineiros/01-memoria.png",
+       "metadata": {
+        "altText": "Capa Memória de Criciúma: foto do Sr. Manoel Costa ao lado do Monumento ao Mineiro, do qual foi modelo, e o título À noite, na boca da mina: como nasceu o sindicato dos mineiros de Criciúma."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/261894d98dc39bfaec3f5c8b2c1af97bb6b811e4/posts/2026-12-20/1730-criciuma-nasce-sindicato-mineiros/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2: antes do sindicato, greves desde 1920 e reuniões clandestinas nas bocas de mina."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/261894d98dc39bfaec3f5c8b2c1af97bb6b811e4/posts/2026-12-20/1730-criciuma-nasce-sindicato-mineiros/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3: 13 de março de 1938, a primeira tentativa: o Sindicato dos Operários das Minas de Carvão de Cresciuma."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/261894d98dc39bfaec3f5c8b2c1af97bb6b811e4/posts/2026-12-20/1730-criciuma-nasce-sindicato-mineiros/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: o esforço de guerra: jornada de 10 horas e faltas equiparadas a deserção."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/261894d98dc39bfaec3f5c8b2c1af97bb6b811e4/posts/2026-12-20/1730-criciuma-nasce-sindicato-mineiros/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: 27 de fevereiro de 1944: a associação profissional dos mineiros, com 1.500 sócios em novembro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/261894d98dc39bfaec3f5c8b2c1af97bb6b811e4/posts/2026-12-20/1730-criciuma-nasce-sindicato-mineiros/06-foto.png",
+       "metadata": {
+        "altText": "Slide 6: foto do prédio do Departamento Nacional de Produção Mineral em Criciúma, década de 1940."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/261894d98dc39bfaec3f5c8b2c1af97bb6b811e4/posts/2026-12-20/1730-criciuma-nasce-sindicato-mineiros/07-slide.png",
+       "metadata": {
+        "altText": "Slide 7: críticas e conquista: da primeira eleição com 42 votantes ao voto operário petebista."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/261894d98dc39bfaec3f5c8b2c1af97bb6b811e4/posts/2026-12-20/1730-criciuma-nasce-sindicato-mineiros/08-fecho.png",
+       "metadata": {
+        "altText": "Slide 8: fecho com as fontes: dissertação de Gustavo Perez Lemos (UFSC, 2008) e Fototeca Viva Criciúma."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
