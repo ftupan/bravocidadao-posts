@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T07:05:21-03:00",
+ "atualizado": "2026-12-20T07:06:08-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -561,8 +561,8 @@
    "assunto": "Bravo em Números: homicídios por 100 mil hab. em SC e nas cidades com 100 mil+ (Atlas da Violência, 2024)",
    "status": "pronto",
    "buffer_id": null,
-   "site_post_id": null,
-   "obs": "",
+   "site_post_id": 1000,
+   "obs": "fila: liberar às 11:47",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
     "schedulingType": "automatic",
