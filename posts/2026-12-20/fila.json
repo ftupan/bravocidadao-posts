@@ -1,6 +1,6 @@
 {
  "data": "2026-12-20",
- "atualizado": "2026-12-20T06:58:51-03:00",
+ "atualizado": "2026-12-20T06:59:47-03:00",
  "posts": [
   {
    "hora": "08:00",
@@ -193,9 +193,9 @@
    "hora": "12:30",
    "serie": "conteudo",
    "assunto": "Notícia: 265 mil ainda não sacaram o abono salarial (prazo 30/12) e os 2 anos da EC 135",
-   "status": "pronto",
-   "buffer_id": null,
-   "site_post_id": null,
+   "status": "agendado",
+   "buffer_id": "6b27a6ef425e7504c49711c2",
+   "site_post_id": 993,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
