@@ -1,6 +1,6 @@
 {
  "data": "2026-12-23",
- "atualizado": "2026-12-23T07:00:54-03:00",
+ "atualizado": "2026-12-23T07:02:39-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -118,6 +118,78 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "12:30",
+   "serie": "conteudo",
+   "assunto": "Notícia: perdão automático das dívidas previdenciárias do MEI a partir de 1º/1/2027 (PGFN, 22/12)",
+   "status": "agendado",
+   "buffer_id": "6b2b9c3c97ccd0c07ee7bc98",
+   "site_post_id": 1015,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-23T12:30:00-03:00",
+    "text": "Perdão das dívidas do MEI será automático a partir de 1º de janeiro. Mas atenção à aposentadoria. 📌\n\nA Procuradoria-Geral da Fazenda Nacional (PGFN) confirmou ontem (22), segundo a Agência Gov, que as dívidas da contribuição previdenciária do MEI vencidas até 13 de outubro de 2026 serão extintas sem pedido, sem taxa e sem advogado. São cerca de 4 milhões de microempreendedores e um estoque de R$ 12,57 bilhões, quase 86% considerados de difícil ou impossível recuperação.\n\nA condição: quem continuar com o MEI aberto precisa pagar o DAS de janeiro a junho de 2027. Se atrasar, o perdão cai.\n\nE a aposentadoria? A PGFN diz que os efeitos sobre o tempo de contribuição “deverão ser definidos pelo INSS”. Confira o seu CNIS no Meu INSS.\n\nLimpar uma dívida impagável é justo. Mas previdência de verdade é contribuição que cabe no bolso e emprego com direitos, não perdão de tempos em tempos.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: PGFN, “Perdão de dívidas do MEI pela PGFN será automático” (22/12/2026) e Perguntas Frequentes – Perdão do MEI; Agência Gov; Lei Complementar nº 238/2026.\n\n#MEI #Previdência #INSS #trabalhismo #direitostrabalhistas #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/385b51ab88508fb095b1bb98fc3f31fb1f92beeb/posts/2026-12-23/1230-perdao-dividas-mei/01-noticia.png",
+       "metadata": {
+        "altText": "Capa: Perdão das dívidas do MEI será automático a partir de 1º de janeiro. Fonte: PGFN / Agência Gov. Cerca de 4 milhões de microempreendedores beneficiados."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/385b51ab88508fb095b1bb98fc3f31fb1f92beeb/posts/2026-12-23/1230-perdao-dividas-mei/02-slide.png",
+       "metadata": {
+        "altText": "O fato: R$ 12,57 bilhões em dívidas previdenciárias do MEI vencidas até 13 de outubro de 2026 serão extintas; quase 86% eram de difícil recuperação."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/385b51ab88508fb095b1bb98fc3f31fb1f92beeb/posts/2026-12-23/1230-perdao-dividas-mei/03-slide.png",
+       "metadata": {
+        "altText": "A condição: pagar o DAS-MEI de janeiro a junho de 2027; quem tem ação judicial precisa desistir; baixa no Regularize até 10 de janeiro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/385b51ab88508fb095b1bb98fc3f31fb1f92beeb/posts/2026-12-23/1230-perdao-dividas-mei/04-slide.png",
+       "metadata": {
+        "altText": "Atenção: os efeitos sobre a aposentadoria deverão ser definidos pelo INSS. Confira o CNIS no Meu INSS."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/385b51ab88508fb095b1bb98fc3f31fb1f92beeb/posts/2026-12-23/1230-perdao-dividas-mei/05-slide.png",
+       "metadata": {
+        "altText": "A leitura trabalhista: limpar dívida impagável é justo, mas previdência de verdade exige contribuição viável e emprego com direitos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/385b51ab88508fb095b1bb98fc3f31fb1f92beeb/posts/2026-12-23/1230-perdao-dividas-mei/06-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Previdência é direito de quem trabalha. Fontes: PGFN, Agência Gov, LC 238/2026."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
