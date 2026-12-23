@@ -1,7 +1,95 @@
 {
  "data": "2026-12-23",
- "atualizado": "2026-12-23T06:48:35-03:00",
+ "atualizado": "2026-12-23T07:00:54-03:00",
  "posts": [
+  {
+   "hora": "09:00",
+   "serie": "conteudo",
+   "assunto": "Data: Tijolaço de Natal de Brizola, nº 23, 23/12/1984 (42 anos)",
+   "status": "agendado",
+   "buffer_id": "6b2b9bd1bb9e79a598e472d4",
+   "site_post_id": 1013,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-23T09:00:00-03:00",
+    "text": "Há 42 anos, Brizola escreveu o seu Tijolaço de Natal: o povo “sabe o que quer”. 🎄\n\nEm 23 de dezembro de 1984, o governador do Rio publicou o Tijolaço nº 23, “Este Natal e o Ano Novo”. Falou da família, das crianças, da solidariedade e da fé. E falou de um povo unido, que exigia de volta o direito de escolher o presidente.\n\n“Ninguém conseguirá confundi-lo. Ele sabe o que quer”, escreveu. As Diretas Já tinham sido derrotadas na Câmara em abril, e o Colégio Eleitoral votaria em 15 de janeiro de 1985.\n\nNo mesmo texto, Brizola citou pesquisa Datafolha: 68,8% dos entrevistados em seis capitais queriam que o novo presidente convocasse logo eleições diretas e uma Constituinte. E prestou contas ao funcionalismo do Rio: reajuste a cada seis meses, com 100% do INPC. “Acabou o achatamento salarial.”\n\nNatal, democracia e salário digno, no mesmo texto. Isso é trabalhismo.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Leonel Brizola, Tijolaço nº 23, 23/12/1984, em Tijolaços 1 (1984-1987), Biblioteca da Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP).\n\n#Brizola #Tijolaço #trabalhismo #PDT #DiretasJá #Natal #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/104496374355b5c4b18c7fc3b64ad5ff74934e49/posts/2026-12-23/0900-tijolaco-natal-1984/01-data.png",
+       "metadata": {
+        "altText": "Capa: 23 de dezembro de 1984. Há 42 anos, o Tijolaço de Natal de Brizola: Ele sabe o que quer."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/104496374355b5c4b18c7fc3b64ad5ff74934e49/posts/2026-12-23/0900-tijolaco-natal-1984/02-slide.png",
+       "metadata": {
+        "altText": "O contexto: Brizola governava o Rio, eleito pelo PDT em 1982; as Diretas Já foram derrotadas em abril de 1984 e o Colégio Eleitoral votaria em 15 de janeiro de 1985."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/104496374355b5c4b18c7fc3b64ad5ff74934e49/posts/2026-12-23/0900-tijolaco-natal-1984/03-slide.png",
+       "metadata": {
+        "altText": "Trecho do Tijolaço sobre o significado do Natal: as crianças, a família, os amigos, a solidariedade e a fé."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/104496374355b5c4b18c7fc3b64ad5ff74934e49/posts/2026-12-23/0900-tijolaco-natal-1984/04-citacao.png",
+       "metadata": {
+        "altText": "Citação de Brizola: Ninguém conseguirá confundi-lo. Ele sabe o que quer."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/104496374355b5c4b18c7fc3b64ad5ff74934e49/posts/2026-12-23/0900-tijolaco-natal-1984/05-slide.png",
+       "metadata": {
+        "altText": "Trecho: o povo brasileiro é o único capaz de deliberar sobre o futuro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/104496374355b5c4b18c7fc3b64ad5ff74934e49/posts/2026-12-23/0900-tijolaco-natal-1984/06-slide.png",
+       "metadata": {
+        "altText": "Datafolha citado no Tijolaço: 68,8% queriam diretas para presidente e Constituinte; em São Paulo, 75,9%."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/104496374355b5c4b18c7fc3b64ad5ff74934e49/posts/2026-12-23/0900-tijolaco-natal-1984/07-slide.png",
+       "metadata": {
+        "altText": "A leitura trabalhista: Natal e direito de decidir no mesmo texto; reajuste semestral com 100% do INPC, acabou o achatamento salarial."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/104496374355b5c4b18c7fc3b64ad5ff74934e49/posts/2026-12-23/0900-tijolaco-natal-1984/08-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Boas festas, com memória e luta. Fonte: Tijolaço nº 23, FLB-AP. Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
   {
    "hora": "11:00",
    "serie": "reel-corte",
