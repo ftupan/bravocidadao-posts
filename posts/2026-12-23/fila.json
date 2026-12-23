@@ -1,6 +1,6 @@
 {
  "data": "2026-12-23",
- "atualizado": "2026-12-23T07:02:39-03:00",
+ "atualizado": "2026-12-23T07:04:51-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -256,6 +256,94 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "17:30",
+   "serie": "memoria",
+   "assunto": "Memória de Criciúma: abono família dos mineiros (1953-1961) e a Lei do salário-família de Jango (1963)",
+   "status": "agendado",
+   "buffer_id": "6b2b9cc0d2c51bc382578793",
+   "site_post_id": 1017,
+   "obs": "foto Fototeca 952",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-23T17:30:00-03:00",
+    "text": "Em 1953, os mineiros de Criciúma pediam abono família para todos, sem limite de filhos. ⛏️\n\nO sindicato formou comissões em cada mina e levou uma pauta com quatro pontos: abono família “sem número limite de filhos e na mesma importância da CSN para todos os mineiros”, explosivo gratuito, uma Junta de Conciliação e Julgamento e fiscalização do Ministério do Trabalho.\n\nA régua era a CSN, a estatal criada no governo Vargas, que pagava mais e dava mais direitos. O que uns tinham, todos queriam.\n\nEm 1961, a pauta voltou no dissídio: 60% de aumento e Cr$ 1.000 por dependente.\n\nEm 3 de outubro de 1963, João Goulart assinou a Lei nº 4.266, que criou o salário-família para todo empregado com carteira, na proporção do número de filhos.\n\nNeste Natal, vale lembrar: o direito que ajuda a sustentar os filhos de quem trabalha tem história. E ela passa pela Cidade do Carvão.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Gustavo Perez Lemos, “Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964” (UFSC, 2008); Lei nº 4.266/1963.\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #trabalhismo #mineiros #Jango #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0a87a0ed3d7266e597f092d99eea495b2eab083/posts/2026-12-23/1730-criciuma-abono-familia/01-memoria.png",
+       "metadata": {
+        "altText": "Capa Memória de Criciúma: foto antiga de família reunida em festa religiosa ao lado da igreja. Título: Abono família, quando os mineiros de Criciúma lutaram pelos filhos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0a87a0ed3d7266e597f092d99eea495b2eab083/posts/2026-12-23/1730-criciuma-abono-familia/02-slide.png",
+       "metadata": {
+        "altText": "1953: a pauta do sindicato dos mineiros, mina por mina: abono família sem limite de filhos, explosivo gratuito, Junta de Conciliação e fiscalização do Ministério do Trabalho."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0a87a0ed3d7266e597f092d99eea495b2eab083/posts/2026-12-23/1730-criciuma-abono-familia/03-slide.png",
+       "metadata": {
+        "altText": "O exemplo da CSN: a estatal pagava salários maiores e oferecia outros direitos, o que encorajava a luta de toda a categoria."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0a87a0ed3d7266e597f092d99eea495b2eab083/posts/2026-12-23/1730-criciuma-abono-familia/04-citacao.png",
+       "metadata": {
+        "altText": "Citação de Gustavo Perez Lemos: os mineiros não estavam lutando apenas por salários, mas também por melhores condições de trabalho."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0a87a0ed3d7266e597f092d99eea495b2eab083/posts/2026-12-23/1730-criciuma-abono-familia/05-slide.png",
+       "metadata": {
+        "altText": "1961: dissídio pede 60% de aumento e abono família de Cr$ 1.000 por dependente; acordo de 30% em julho."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0a87a0ed3d7266e597f092d99eea495b2eab083/posts/2026-12-23/1730-criciuma-abono-familia/06-slide.png",
+       "metadata": {
+        "altText": "1963: João Goulart assina a Lei 4.266, que cria o salário-família para todo empregado da CLT, por filho de até 14 anos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0a87a0ed3d7266e597f092d99eea495b2eab083/posts/2026-12-23/1730-criciuma-abono-familia/07-slide.png",
+       "metadata": {
+        "altText": "A leitura trabalhista: o salário-família veio de categorias organizadas e de um governo trabalhista."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0a87a0ed3d7266e597f092d99eea495b2eab083/posts/2026-12-23/1730-criciuma-abono-familia/08-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Memória operária é patrimônio. Fontes: Lemos (UFSC, 2008), Lei 4.266/1963, Fototeca Viva Criciúma."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
