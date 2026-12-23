@@ -1,13 +1,13 @@
 {
  "data": "2026-12-23",
- "atualizado": "2026-12-23T06:47:50-03:00",
+ "atualizado": "2026-12-23T06:48:35-03:00",
  "posts": [
   {
    "hora": "11:00",
    "serie": "reel-corte",
    "assunto": "Celso Furtado: quem ganha com a inflação",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2b98db97ccd0c07ee63ddd",
    "site_post_id": null,
    "obs": "corte furtado87-partido-da-inflacao",
    "post": {
@@ -39,8 +39,8 @@
    "hora": "14:30",
    "serie": "reel-corte",
    "assunto": "Theotonio dos Santos: a dependência começa aqui dentro",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2b98ed17fd51e0afcc9eef",
    "site_post_id": null,
    "obs": "corte theotonio-dependencia-interna",
    "post": {
@@ -72,8 +72,8 @@
    "hora": "16:30",
    "serie": "reel-corte",
    "assunto": "Celso Furtado: na cultura também é preciso coragem",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2b98ee97ccd0c07ee64142",
    "site_post_id": null,
    "obs": "corte furtado87-villa-lobos-coragem",
    "post": {
@@ -105,8 +105,8 @@
    "hora": "19:00",
    "serie": "reel-corte",
    "assunto": "Gilberto Vasconcellos: Darcy, Brizola e a questão indígena",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2b98efbb9e79a598e362b1",
    "site_post_id": null,
    "obs": "corte gilberto-tradicao-trabalhista",
    "post": {
@@ -138,8 +138,8 @@
    "hora": "21:00",
    "serie": "reel-corte",
    "assunto": "Brizola: neste país não se baixa mais salário",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2b98f0bb9e79a598e36354",
    "site_post_id": null,
    "obs": "corte brizola89-nao-se-baixa-salario",
    "post": {
