@@ -1,6 +1,6 @@
 {
  "data": "2026-12-23",
- "atualizado": "2026-12-23T07:04:51-03:00",
+ "atualizado": "2026-12-23T07:06:50-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -377,6 +377,94 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "20:00",
+   "serie": "conteudo",
+   "assunto": "Citação: João Goulart sobre a dívida externa, pronunciamento de 19/02/1964 (FLB-AP)",
+   "status": "agendado",
+   "buffer_id": "6b2b9d3797ccd0c07ee87545",
+   "site_post_id": 1019,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-23T20:00:00-03:00",
+    "text": "“Ajustaremos, agora, os compromissos externos à nossa efetiva capacidade de pagamento.” — João Goulart, 1964 🇧🇷\n\nEm 19 de fevereiro de 1964, Jango falou ao país em cadeia de rádio e TV. Tinha herdado 1 bilhão e 300 milhões de dólares em dívidas vencendo em dois anos: o mesmo que o Brasil exportava em um ano inteiro.\n\nNegociou com os credores para pagar até 150 milhões por ano. E fez questão de dizer: sem “qualquer ingerência na programação da nossa política econômico-financeira”.\n\nNo mesmo discurso, denunciou um comércio mundial desigual, prometeu combater a especulação contra o salário e defendeu as reformas de base.\n\nSeis semanas depois, veio o golpe.\n\nPagar o que se deve, sim. Mas no ritmo que o país aguenta e sem entregar o comando da economia. Você concorda?\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: João Goulart, Pronunciamento sobre a dívida externa brasileira, 19/02/1964, Cartilhas Trabalhistas vol. 56, Biblioteca da Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP).\n\n#Jango #JoãoGoulart #trabalhismo #soberania #reformasdebase #PDT #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3a17d2e1da843ce39bc2be79813c5d48265f5edd/posts/2026-12-23/2000-jango-divida-externa-1964/01-citacao.png",
+       "metadata": {
+        "altText": "Capa: citação de João Goulart, 19 de fevereiro de 1964: Ao contrário do que aconteceu no passado, ajustaremos, agora, os compromissos externos à nossa efetiva capacidade de pagamento."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3a17d2e1da843ce39bc2be79813c5d48265f5edd/posts/2026-12-23/2000-jango-divida-externa-1964/02-slide.png",
+       "metadata": {
+        "altText": "O contexto: US$ 1,3 bilhão em dívidas vencendo em 1964 e 1965, o equivalente a um ano de exportações; meta de pagar até US$ 150 milhões por ano."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3a17d2e1da843ce39bc2be79813c5d48265f5edd/posts/2026-12-23/2000-jango-divida-externa-1964/03-slide.png",
+       "metadata": {
+        "altText": "Trecho: a renegociação se faz sem qualquer intromissão na vida interna e sem ingerência na política econômico-financeira."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3a17d2e1da843ce39bc2be79813c5d48265f5edd/posts/2026-12-23/2000-jango-divida-externa-1964/04-slide.png",
+       "metadata": {
+        "altText": "Trecho: Jango recusou o adiamento puro e simples dos compromissos para 1966."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3a17d2e1da843ce39bc2be79813c5d48265f5edd/posts/2026-12-23/2000-jango-divida-externa-1964/05-slide.png",
+       "metadata": {
+        "altText": "Um mundo desigual: renda por habitante de US$ 1.500 nos países ricos contra US$ 120 nos países em desenvolvimento."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3a17d2e1da843ce39bc2be79813c5d48265f5edd/posts/2026-12-23/2000-jango-divida-externa-1964/06-slide.png",
+       "metadata": {
+        "altText": "Trecho: o governo não permitirá manobras especulativas contra a vida do povo; elevação do salário mínimo e reformas de base."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3a17d2e1da843ce39bc2be79813c5d48265f5edd/posts/2026-12-23/2000-jango-divida-externa-1964/07-slide.png",
+       "metadata": {
+        "altText": "A leitura trabalhista: pagar no ritmo que o país aguenta, sem entregar o comando da economia; seis semanas depois, o golpe de 1964."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/3a17d2e1da843ce39bc2be79813c5d48265f5edd/posts/2026-12-23/2000-jango-divida-externa-1964/08-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Soberania também se paga em dia, do nosso jeito. Fonte: Cartilhas Trabalhistas vol. 56, FLB-AP."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
