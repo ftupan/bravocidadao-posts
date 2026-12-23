@@ -1,6 +1,6 @@
 {
  "data": "2026-12-23",
- "atualizado": "2026-12-23T07:06:50-03:00",
+ "atualizado": "2026-12-23T07:09:45-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -498,6 +498,78 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "21:30",
+   "serie": "numeros",
+   "assunto": "Bravo em Números: professores temporários na rede estadual e nas redes municipais das 14 maiores cidades de SC (Censo Escolar 2025)",
+   "status": "agendado",
+   "buffer_id": "6b2b9ddff246ed45ed0eecfc",
+   "site_post_id": 1022,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-23T21:30:00-03:00",
+    "text": "71,2% dos vínculos de professores da rede estadual de Santa Catarina são temporários. 📊\n\nPelo Censo Escolar 2025, eram 26.255 contratos temporários contra 10.627 efetivos e concursados: 2,5 temporários para cada efetivo. Nas redes municipais do estado, somadas, a fatia é de 42,0%.\n\nEntre as 14 cidades com mais de 100 mil habitantes, a rede municipal de Chapecó tem a maior fatia (81,9%), seguida de Tubarão (70,6%) e Florianópolis (59,4%). Criciúma tem a menor: 26,9%.\n\nO dado mede a estabilidade do vínculo, não a qualidade de cada professor. Mas escola pública forte, como a dos CIEPs de Darcy e Brizola, se faz com concurso, carreira e salário digno.\n\nArraste para o lado 👉 e veja a sua cidade\n\nLeia no link da bio.\n\n📚 Fontes: INEP, Sinopse Estatística da Educação Básica 2025 (Censo Escolar), tabela 2.6; estimativas de população do IBGE 2025. Cálculo do Bravo Cidadão.\n\n#BravoEmNúmeros #SantaCatarina #Criciúma #educação #professores #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/d6a6da9ba69f71abcc7bd3aa3b9036b08e9167c0/posts/2026-12-23/2130-numeros-professores-temporarios-sc/01-numeros.png",
+       "metadata": {
+        "altText": "Capa Bravo em Números: Rede estadual de SC, 71,2% dos professores em sala têm contrato temporário. Mini-gráfico das 14 maiores cidades, com Criciúma em destaque."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/d6a6da9ba69f71abcc7bd3aa3b9036b08e9167c0/posts/2026-12-23/2130-numeros-professores-temporarios-sc/02-barras.png",
+       "metadata": {
+        "altText": "Ranking em barras da porcentagem de vínculos temporários de professores nas redes municipais das cidades de SC com mais de 100 mil habitantes: Chapecó 81,9%, Tubarão 70,6%, Florianópolis 59,4%, Palhoça 57,5%, Lages 56,8%, Jaraguá do Sul 48,9%, São José 43,1%, Camboriú 42,1%, Blumenau 41,8%, Itajaí 37,4%, Brusque 31,0%, Joinville 30,9%, Balneário Camboriú 27,7%, Criciúma 26,9%; referências: rede estadual 71,2% e todas as redes municipais 42,0%."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/d6a6da9ba69f71abcc7bd3aa3b9036b08e9167c0/posts/2026-12-23/2130-numeros-professores-temporarios-sc/03-slide.png",
+       "metadata": {
+        "altText": "O que isso mostra: 2,5 temporários para cada efetivo na rede estadual; em 90 das 295 redes municipais, mais da metade é temporária."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/d6a6da9ba69f71abcc7bd3aa3b9036b08e9167c0/posts/2026-12-23/2130-numeros-professores-temporarios-sc/04-slide.png",
+       "metadata": {
+        "altText": "O que os dados não dizem: contagem por vínculo, foto da data do Censo, não mede a qualidade do professor."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/d6a6da9ba69f71abcc7bd3aa3b9036b08e9167c0/posts/2026-12-23/2130-numeros-professores-temporarios-sc/05-slide.png",
+       "metadata": {
+        "altText": "A leitura trabalhista: escola pública de qualidade se faz com professor valorizado, concurso e carreira."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/d6a6da9ba69f71abcc7bd3aa3b9036b08e9167c0/posts/2026-12-23/2130-numeros-professores-temporarios-sc/06-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Educação de verdade começa por quem ensina. Fonte: INEP, Censo Escolar 2025, tabela 2.6."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
