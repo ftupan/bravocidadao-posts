@@ -1,6 +1,6 @@
 {
  "data": "2026-12-24",
- "atualizado": "2026-12-24T06:59:35-03:00",
+ "atualizado": "2026-12-24T07:06:58-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -377,6 +377,102 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "20:00",
+   "serie": "conteudo",
+   "assunto": "Indicação de leitura: Memórias Trabalhistas – Neiva Moreira (FLB-AP)",
+   "status": "agendado",
+   "buffer_id": "6b2ceebfcf4001168b6cd26e",
+   "site_post_id": 1045,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-24T20:00:00-03:00",
+    "text": "Cassado em 1964, exilado por 15 anos, expulso de país em país por golpes militares. E, em cada um deles, Neiva Moreira fez jornalismo a serviço dos povos 🌎\n\n📖 Indicação de leitura: a cartilha Memórias Trabalhistas – Neiva Moreira, da Biblioteca da Fundação Leonel Brizola – Alberto Pasqualini.\n\nMaranhense de Nova Iorque (MA), jornalista de O Cruzeiro, deputado na Frente Parlamentar Nacionalista, Neiva defendeu a Petrobras, a Eletrobras e o controle da remessa de lucros. Esteve com Brizola na Legalidade e caiu com Jango no AI-1.\n\nNo exílio, fundou os Cadernos do Terceiro Mundo, revista sobre a América Latina, a África e a Ásia, com colaboradores como Darcy Ribeiro e Eduardo Galeano. De volta, ajudou a fundar o PDT e chegou à presidência nacional do partido.\n\nNuma noite de Natal, vale lembrar: para os trabalhistas, solidariedade também é política, e não para na fronteira.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Memórias Trabalhistas – Neiva Moreira, cartilha da Biblioteca da Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP), com biografia de Osvaldo Maneschy e textos de Carlos Lupi, Manoel Dias e Weverton Rocha.\n\n#NeivaMoreira #trabalhismo #PDT #TerceiroMundo #Brizola #memória #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fd836f3931992da10b78279c2d19c4a75f1e52f3/posts/2026-12-24/2000-leitura-neiva-moreira/01-artigo.png",
+       "metadata": {
+        "altText": "Capa: Indicação de leitura. Neiva Moreira: o trabalhista que deu voz ao Terceiro Mundo. Memórias Trabalhistas, FLB-AP."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fd836f3931992da10b78279c2d19c4a75f1e52f3/posts/2026-12-24/2000-leitura-neiva-moreira/02-slide.png",
+       "metadata": {
+        "altText": "Quem foi: Neiva Moreira, nascido em 1917 no Maranhão, jornalista e deputado da Frente Parlamentar Nacionalista."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fd836f3931992da10b78279c2d19c4a75f1e52f3/posts/2026-12-24/2000-leitura-neiva-moreira/03-slide.png",
+       "metadata": {
+        "altText": "Legalidade e golpe: papel na Campanha da Legalidade; cassado pelo AI-1 em 9 de abril de 1964, preso e exilado por 15 anos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fd836f3931992da10b78279c2d19c4a75f1e52f3/posts/2026-12-24/2000-leitura-neiva-moreira/04-slide.png",
+       "metadata": {
+        "altText": "Um exílio de golpe em golpe: Bolívia, Uruguai, Argentina, Peru e México; a fundação da revista Tercer Mundo."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fd836f3931992da10b78279c2d19c4a75f1e52f3/posts/2026-12-24/2000-leitura-neiva-moreira/05-slide.png",
+       "metadata": {
+        "altText": "Cadernos do Terceiro Mundo: edição em português desde 1978, números 100 e 200, colaboradores como Darcy Ribeiro e Eduardo Galeano."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fd836f3931992da10b78279c2d19c4a75f1e52f3/posts/2026-12-24/2000-leitura-neiva-moreira/06-slide.png",
+       "metadata": {
+        "altText": "A volta e o PDT: anistia de 1979, fundação do PDT com Brizola e Darcy, presidência nacional do partido."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fd836f3931992da10b78279c2d19c4a75f1e52f3/posts/2026-12-24/2000-leitura-neiva-moreira/07-citacao.png",
+       "metadata": {
+        "altText": "Citação de Neiva Moreira: prefiro tratar com um jovem de 70 anos a tratar com um velho de 20."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fd836f3931992da10b78279c2d19c4a75f1e52f3/posts/2026-12-24/2000-leitura-neiva-moreira/08-slide.png",
+       "metadata": {
+        "altText": "Por que ler: a cartilha reúne biografia e depoimentos; frase de Carlos Lupi sobre a luta de Neiva pelos excluídos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fd836f3931992da10b78279c2d19c4a75f1e52f3/posts/2026-12-24/2000-leitura-neiva-moreira/09-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Leia Neiva Moreira. Fonte: Memórias Trabalhistas, FLB-AP. Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
