@@ -1,6 +1,6 @@
 {
  "data": "2026-12-24",
- "atualizado": "2026-12-24T06:52:58-03:00",
+ "atualizado": "2026-12-24T06:55:38-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -256,6 +256,94 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "17:30",
+   "serie": "memoria",
+   "assunto": "Memória de Criciúma: capelas de mutirão (São Sebastião, São Roque, São Brás, Salete) e fé e sindicato",
+   "status": "agendado",
+   "buffer_id": "6b2cec192880381f194ab7a6",
+   "site_post_id": 1039,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-24T17:30:00-03:00",
+    "text": "Em Criciúma, muitas capelas não foram presente de ninguém: foram erguidas pelos próprios moradores ⛪\n\nA Capela São Sebastião, no Morro Albino, nasceu em 1919 com terreno, material e mão de obra doados pela comunidade. A de São Roque, de 1914, foi levantada pela colaboração dos vizinhos. A de São Brás, na 3ª Linha/Sangão, foi feita em louro e peroba pelo carpinteiro João Benedet.\n\nO pátio da capela era a praça do povo: festa do padroeiro, domingueira, bocha e mora, o encontro das famílias depois da dura semana de trabalho. Na Próspera, bairro do carvão, a população cresceu tanto que os mineiros ganharam, em 1960, a Matriz Nossa Senhora da Salete.\n\nE quando a oposição tentou usar o púlpito numa eleição do sindicato, os mineiros da chapa do PTB lotaram a igreja e deixaram claro: política e religião não se misturam.\n\nCapela de mutirão e sindicato nasceram do mesmo lugar: gente simples fazendo junto o que ninguém faria por ela. Feliz Natal, Criciúma!\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Prefeitura de Criciúma, Viva Criciúma – Patrimônio Histórico; Gustavo Perez Lemos, Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964 (UFSC, 2008).\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #patrimônio #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/15bae31cb1e73b36f99a3f447513d39d0663c145/posts/2026-12-24/1730-criciuma-capelas-de-mutirao/01-memoria.png",
+       "metadata": {
+        "altText": "Capa da série Memória de Criciúma: foto antiga da festa de Nossa Senhora Aparecida na primeira capela de Criciúma. Título: Capelas de mutirão. Acervo Fototeca Viva Criciúma."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/15bae31cb1e73b36f99a3f447513d39d0663c145/posts/2026-12-24/1730-criciuma-capelas-de-mutirao/02-slide.png",
+       "metadata": {
+        "altText": "Terreno, material e braço: as capelas São Sebastião (1919) e São Roque (1914) foram erguidas com doações e trabalho dos moradores."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/15bae31cb1e73b36f99a3f447513d39d0663c145/posts/2026-12-24/1730-criciuma-capelas-de-mutirao/03-slide.png",
+       "metadata": {
+        "altText": "O pátio era a praça: a Capela de São Brás, em louro e peroba, e o pátio como espaço das famílias depois da dura semana de trabalho."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/15bae31cb1e73b36f99a3f447513d39d0663c145/posts/2026-12-24/1730-criciuma-capelas-de-mutirao/04-slide.png",
+       "metadata": {
+        "altText": "Festa, bocha e domingueira: as festas e os jogos no Morro Albino reuniam moradores e outras comunidades."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/15bae31cb1e73b36f99a3f447513d39d0663c145/posts/2026-12-24/1730-criciuma-capelas-de-mutirao/05-foto.png",
+       "metadata": {
+        "altText": "Foto de 1945: multidão em concentração religiosa no Jardim da Praça Nereu Ramos. Acervo Fototeca Viva Criciúma."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/15bae31cb1e73b36f99a3f447513d39d0663c145/posts/2026-12-24/1730-criciuma-capelas-de-mutirao/06-slide.png",
+       "metadata": {
+        "altText": "Salete, na Próspera: a igreja do bairro mineiro, de madeira em 1950 e nova matriz concluída em 1960, tombada em 2006."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/15bae31cb1e73b36f99a3f447513d39d0663c145/posts/2026-12-24/1730-criciuma-capelas-de-mutirao/07-slide.png",
+       "metadata": {
+        "altText": "Fé e sindicato: numa eleição sindical dos anos 1950, os mineiros lotaram a igreja; política e religião não se misturam, segundo Gustavo Perez Lemos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/15bae31cb1e73b36f99a3f447513d39d0663c145/posts/2026-12-24/1730-criciuma-capelas-de-mutirao/08-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Feliz Natal, Criciúma. Fontes: Prefeitura de Criciúma, dissertação de Gustavo Perez Lemos (UFSC, 2008) e Fototeca Viva Criciúma."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
