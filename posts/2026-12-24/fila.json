@@ -1,6 +1,6 @@
 {
  "data": "2026-12-24",
- "atualizado": "2026-12-24T06:51:10-03:00",
+ "atualizado": "2026-12-24T06:52:58-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -118,6 +118,78 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "12:30",
+   "serie": "conteudo",
+   "assunto": "Notícia: Lula sanciona incentivo fiscal (IBS/CBS) para compra de recicláveis de catadores, PLP 321/2026",
+   "status": "agendado",
+   "buffer_id": "6b2ceb78a67e7d5caa8429cd",
+   "site_post_id": 1036,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-24T12:30:00-03:00",
+    "text": "Catador é trabalhador. E agora a reforma tributária reconhece isso, pelo menos em parte ♻️\n\nEm 18 de dezembro, na 13ª Expocatadores, em São Paulo, Lula sancionou o PLP 321/2026. Quem compra recicláveis de catadores, associações e cooperativas terá crédito presumido maior: na CBS, de 7% para 9,5% a partir de 2027; no IBS, hoje 13%, o índice sobe a partir de 2029 e chega a 17% em 2033.\n\nPor que importa? Catadores e cooperativas, em geral, não recolhem esses impostos. O crédito corrige a distorção e torna a compra direta deles mais vantajosa, como explicou o relator no Senado, Randolfe Rodrigues.\n\nO governo também anunciou R$ 274,8 milhões para as cooperativas, um programa de encerramento humanizado de lixões e um grupo de trabalho para propor lei que reconheça os catadores como agentes ambientais.\n\nÉ um passo certo. Mas o trabalhismo quer mais: renda estável, previdência, saúde e segurança para quem separa o lixo das nossas festas.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Rádio Senado (16/12/2026); Agência Gov e Agência Brasil, via Carajás o Jornal (19/12/2026); Blog do Esmael (19/12/2026); Brasil 247 (18/12/2026).\n\n#catadores #reciclagem #reformatributária #trabalhismo #direitostrabalhistas #PDT #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fbbefe2001c0cc98d3b10fed2dd3a2d1c1a31895/posts/2026-12-24/1230-catadores-incentivo-fiscal/01-noticia.png",
+       "metadata": {
+        "altText": "Capa da notícia: Lula sanciona incentivo fiscal para quem compra recicláveis de catadores. Fonte: Rádio Senado, Agência Gov e Agência Brasil."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fbbefe2001c0cc98d3b10fed2dd3a2d1c1a31895/posts/2026-12-24/1230-catadores-incentivo-fiscal/02-slide.png",
+       "metadata": {
+        "altText": "O fato: o PLP 321/2026 amplia o crédito presumido de CBS (de 7% para 9,5% a partir de 2027) e de IBS (de 13% até 17% em 2033) na compra de resíduos de catadores."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fbbefe2001c0cc98d3b10fed2dd3a2d1c1a31895/posts/2026-12-24/1230-catadores-incentivo-fiscal/03-slide.png",
+       "metadata": {
+        "altText": "Por que importa: catadores e cooperativas, em geral, não recolhem esses impostos; fala do relator Randolfe Rodrigues sobre agentes não contribuintes."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fbbefe2001c0cc98d3b10fed2dd3a2d1c1a31895/posts/2026-12-24/1230-catadores-incentivo-fiscal/04-slide.png",
+       "metadata": {
+        "altText": "O que mais foi anunciado: R$ 274,8 milhões para cooperativas, programa de encerramento humanizado de lixões e grupo de trabalho sobre catadores como agentes ambientais."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fbbefe2001c0cc98d3b10fed2dd3a2d1c1a31895/posts/2026-12-24/1230-catadores-incentivo-fiscal/05-slide.png",
+       "metadata": {
+        "altText": "A leitura trabalhista: catador é trabalhador; o incentivo é um passo certo, mas precisa vir com renda estável, previdência, saúde e segurança."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/fbbefe2001c0cc98d3b10fed2dd3a2d1c1a31895/posts/2026-12-24/1230-catadores-incentivo-fiscal/06-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Reciclagem com direitos. Fontes: Rádio Senado, Agência Gov e Agência Brasil, Blog do Esmael, Brasil 247. Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
