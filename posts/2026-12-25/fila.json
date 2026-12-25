@@ -1,6 +1,6 @@
 {
   "data": "2026-12-25",
-  "atualizado": "2026-12-25T06:46:40.625503-03:00",
+  "atualizado": "2026-12-25T06:47:19.586335-03:00",
   "posts": [
     {
       "hora": "09:00",
@@ -16,8 +16,8 @@
       "hora": "11:00",
       "serie": "reel-corte",
       "assunto": "Brizola: a raiz da violência está na escola",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e3b9d3b7750b7ea7ef38c",
       "site_post_id": null,
       "obs": "corte brizola94-violencia-juvenil",
       "post": {
@@ -59,8 +59,8 @@
       "hora": "14:30",
       "serie": "reel-corte",
       "assunto": "Brizola: no Brasil não há capitalismo",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e3b9e1190b2fe8487aac7",
       "site_post_id": null,
       "obs": "corte brizola-mp-regime-colonial",
       "post": {
@@ -92,8 +92,8 @@
       "hora": "16:30",
       "serie": "reel-corte",
       "assunto": "Brizola: uma cruzada para salvar as crianças",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e3b9f1444d0e1aa3c576f",
       "site_post_id": null,
       "obs": "corte brizola89-cruzada-criancas",
       "post": {
@@ -135,8 +135,8 @@
       "hora": "19:00",
       "serie": "reel-corte",
       "assunto": "Brizola: a Petrobras e o Estado",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e3ba06a8dfd2bf7b73222",
       "site_post_id": null,
       "obs": "corte brizola94-petrobras-estado",
       "post": {
@@ -178,8 +178,8 @@
       "hora": "21:00",
       "serie": "reel-corte",
       "assunto": "Brizola: por que as elites me odeiam",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e3ba11190b2fe8487ab18",
       "site_post_id": null,
       "obs": "corte brizola-mp-elites-odeiam",
       "post": {
