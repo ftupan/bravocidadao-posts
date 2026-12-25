@@ -1,6 +1,6 @@
 {
   "data": "2026-12-25",
-  "atualizado": "2026-12-25T07:09:09.433655-03:00",
+  "atualizado": "2026-12-25T07:12:49.940018-03:00",
   "posts": [
     {
       "hora": "09:00",
@@ -8,7 +8,7 @@
       "assunto": "Citação: Darcy Ribeiro, discurso sobre reforma agrária no Senado, 20/09/1995 (FLB-AP)",
       "status": "agendado",
       "buffer_id": "6b2e40591444d0e1aa3dc82d",
-      "site_post_id": null,
+      "site_post_id": 1064,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
@@ -129,7 +129,7 @@
       "assunto": "Notícia: Itamaraty repudia ameaças dos EUA de uso da força contra Cuba (23/12) + Jango na OEA, 1962",
       "status": "agendado",
       "buffer_id": "6b2e4081b153ef714d1cda5f",
-      "site_post_id": null,
+      "site_post_id": 1065,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
@@ -275,7 +275,7 @@
       "assunto": "Memória de Criciúma: de Cresciuma a Criciúma (o capim, a colônia italiana, o carvão e a lei 247/1948)",
       "status": "agendado",
       "buffer_id": "6b2e408220526577bb4a5e01",
-      "site_post_id": null,
+      "site_post_id": 1066,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
@@ -396,7 +396,7 @@
       "assunto": "Indicação de leitura: As origens do trabalhismo brasileiro, José Augusto Ribeiro (PDT/FLB-AP, 2012)",
       "status": "agendado",
       "buffer_id": "6b2e40aa1190b2fe84896b2a",
-      "site_post_id": null,
+      "site_post_id": 1067,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
@@ -517,7 +517,7 @@
       "assunto": "Bravo em Números: gasto com cultura por morador nas 12 cidades da AMREC (Siconfi, DCA 2025)",
       "status": "agendado",
       "buffer_id": "6b2e40ab9150bd720a31cbdf",
-      "site_post_id": null,
+      "site_post_id": 1068,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
