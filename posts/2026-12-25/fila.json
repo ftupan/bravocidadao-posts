@@ -1,16 +1,94 @@
 {
   "data": "2026-12-25",
-  "atualizado": "2026-12-25T06:47:19.586335-03:00",
+  "atualizado": "2026-12-25T07:06:50.077232-03:00",
   "posts": [
     {
       "hora": "09:00",
       "serie": "conteudo",
-      "assunto": "",
-      "status": "pendente",
+      "assunto": "Citação: Darcy Ribeiro, discurso sobre reforma agrária no Senado, 20/09/1995 (FLB-AP)",
+      "status": "pronto",
       "buffer_id": null,
       "site_post_id": null,
       "obs": "",
-      "post": null
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T09:00:00-03:00",
+        "text": "“A ninguém é lícito manter a terra improdutiva por força do direito de propriedade.”\n\nDarcy Ribeiro disse isso da tribuna do Senado em 20 de setembro de 1995, num discurso de solidariedade aos sem-terra e aos posseiros que se espalhavam pelo Brasil.\n\nEle comparou duas leis: a nossa Lei de Terras de 1850, que negava ao posseiro o direito à terra que cultivava, e a lei norte-americana que dava 30 hectares a quem fizesse casa e roça no oeste. Lá, nasceram os granjeiros livres. Aqui, o latifúndio improdutivo.\n\nE propôs uma saída: o que passasse de quatro vezes a área usada voltaria ao domínio público, para ser distribuído a quem quisesse plantar.\n\nNeste Natal, a pergunta continua de pé: terra é para especular ou para trabalhar? 🌱\n\nArraste para o lado 👉 e leia o discurso completo no link da bio.\n\n📚 Fonte: Discurso do senador Darcy Ribeiro sobre reforma agrária, 20/09/1995, coleção Discursos Trabalhistas, Fundação Leonel Brizola–Alberto Pasqualini (FLB-AP).\n\n#DarcyRibeiro #ReformaAgrária #trabalhismo #PDT #SemTerra #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/0900-darcy-reforma-agraria-1995/01-citacao.png",
+              "metadata": {
+                "altText": "Card de citação, fundo azul: “A ninguém é lícito manter a terra improdutiva por força do direito de propriedade.” Darcy Ribeiro, Senado Federal, 20 de setembro de 1995."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/0900-darcy-reforma-agraria-1995/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, O contexto: em 1995 Darcy Ribeiro se solidarizou no Senado com o movimento dos sem-terra e lembrou os posseiros expulsos por quem chegava com títulos."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/0900-darcy-reforma-agraria-1995/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, Duas leis, dois países: a Lei de Terras de 1850 negava propriedade à posse; nos EUA, cinco anos de casa e roça davam 30 hectares à família."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/0900-darcy-reforma-agraria-1995/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, trecho: a Constituição de 1946 exigia licença do Senado para registrar terras de mais de dez mil hectares. “Reitero aqui que este nosso Senado viu o Brasil ser loteado.”"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/0900-darcy-reforma-agraria-1995/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, A proposta: uso lícito de até quatro vezes a área usada; o excedente iria a um Fundo de Colonização, em lotes de até 100 hectares."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/0900-darcy-reforma-agraria-1995/06-slide.png",
+              "metadata": {
+                "altText": "Slide 6, O aparte de Pedro Simon: a prosperidade do Sul veio da pequena propriedade dada aos imigrantes, não da origem do colono."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/0900-darcy-reforma-agraria-1995/07-slide.png",
+              "metadata": {
+                "altText": "Slide 7, Leitura trabalhista: os três caminhos apontados por Darcy e a reforma agrária como bandeira do trabalhismo desde as Reformas de Base."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/0900-darcy-reforma-agraria-1995/08-fecho.png",
+              "metadata": {
+                "altText": "Slide final: Terra é trabalho. Fonte: discurso de Darcy Ribeiro sobre reforma agrária, 1995, coleção Discursos Trabalhistas da FLB-AP. Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
     },
     {
       "hora": "11:00",
@@ -48,12 +126,82 @@
     {
       "hora": "12:30",
       "serie": "conteudo",
-      "assunto": "",
-      "status": "pendente",
+      "assunto": "Notícia: Itamaraty repudia ameaças dos EUA de uso da força contra Cuba (23/12) + Jango na OEA, 1962",
+      "status": "pronto",
       "buffer_id": null,
       "site_post_id": null,
       "obs": "",
-      "post": null
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T12:30:00-03:00",
+        "text": "O Brasil disse não às ameaças de guerra contra Cuba. 🇧🇷\n\nEm 23 de dezembro, o Itamaraty divulgou nota de repúdio às declarações de autoridades dos EUA sobre o uso da força contra a ilha, com base nos princípios constitucionais de não intervenção e autodeterminação dos povos, segundo a agência EFE.\n\nO pano de fundo: Trump prometeu algo “muito dramático” em Cuba, os EUA fazem exercícios militares no Caribe e a ilha vive um embargo de fato ao petróleo, com apagões e escassez (AFP). Até o secretário-geral da ONU manifestou “profunda preocupação”.\n\nEssa posição tem história. Em 1962, João Goulart foi à OEA dizer que “o princípio que rege, acima dos demais, a nossa convivência, e que torna possível a nossa unidade, é o princípio da não intervenção”.\n\nSoberania não se negocia: nem a de Cuba, nem a nossa.\n\nArraste para o lado 👉 e leia a análise completa no link da bio.\n\n📚 Fontes: EFE (via ABC Color) e AFP (via O Povo), 23/12/2026; discurso de João Goulart perante o Conselho da OEA, 3/4/1962, coleção Discursos Trabalhistas (FLB-AP).\n\n#soberania #Cuba #Jango #trabalhismo #PDT #AméricaLatina #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1230-itamaraty-cuba-nao-intervencao/01-noticia.png",
+              "metadata": {
+                "altText": "Card de notícia: Itamaraty repudia ameaças dos EUA de usar a força contra Cuba. Fonte: EFE e AFP, 23/12/2026. Comentário sobre a tradição da não intervenção."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1230-itamaraty-cuba-nao-intervencao/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, O fato: nota do Ministério das Relações Exteriores, de 23 de dezembro, com base na não intervenção e na autodeterminação."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1230-itamaraty-cuba-nao-intervencao/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, O contexto: declarações de Trump, exercícios militares dos EUA no Caribe, embargo de fato ao petróleo e preocupação de Guterres."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1230-itamaraty-cuba-nao-intervencao/04-citacao.png",
+              "metadata": {
+                "altText": "Citação de João Goulart no Conselho da OEA, 3 de abril de 1962: “O princípio que rege, acima dos demais, a nossa convivência, e que torna possível a nossa unidade, é o princípio da não intervenção.”"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1230-itamaraty-cuba-nao-intervencao/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, A tradição: Jango na OEA, dois meses após Punta del Este, onde o Brasil se absteve na votação que afastou Cuba do sistema interamericano."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1230-itamaraty-cuba-nao-intervencao/06-slide.png",
+              "metadata": {
+                "altText": "Slide 6, Leitura trabalhista: a não intervenção protege todos os povos do continente, inclusive o Brasil."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1230-itamaraty-cuba-nao-intervencao/07-fecho.png",
+              "metadata": {
+                "altText": "Slide final: Soberania é de todos. Fontes: EFE, AFP e discurso de João Goulart na OEA (FLB-AP). Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
     },
     {
       "hora": "14:30",
@@ -124,12 +272,90 @@
     {
       "hora": "17:30",
       "serie": "memoria",
-      "assunto": "",
-      "status": "pendente",
+      "assunto": "Memória de Criciúma: de Cresciuma a Criciúma (o capim, a colônia italiana, o carvão e a lei 247/1948)",
+      "status": "pronto",
       "buffer_id": null,
       "site_post_id": null,
       "obs": "",
-      "post": null
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T17:30:00-03:00",
+        "text": "Antes de ser Criciúma, a cidade era Cresciuma, nome que veio de um capim. 🌾\n\nSegundo a Prefeitura, o nome nasceu do capim Kyruy-Syiuâ, palavra tupi para a planta que cobria a região. Em 1880, imigrantes italianos fundaram ali a colônia de São José de Cresciúma.\n\nDepois veio o carvão. Nos anos 1940, Santa Catarina passou de 19,5% para 51,4% da produção nacional, e a pequena colônia virou a Cidade do Carvão, feita por mineiros de origem italiana, alemã, polonesa e, em grande número, por gente do litoral, de origem africana e portuguesa.\n\nEm 30 de dezembro de 1948, a lei estadual nº 247 trocou o nome: Cresciuma virou Criciúma.\n\nNome indígena, colônia italiana, cidade operária. Essa é a nossa história.\n\nArraste para o lado 👉 e leia mais no link da bio.\n\n📚 Fontes: Prefeitura de Criciúma, Viva Criciúma (História); Gustavo Perez Lemos, “Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964” (UFSC, 2008).\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #carvão #trabalhismo #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1730-criciuma-de-cresciuma-a-criciuma/01-memoria.png",
+              "metadata": {
+                "altText": "Capa da série Memória de Criciúma: foto do capim-criciúma com placa de identificação e o título De Cresciuma a Criciúma: o capim, a colônia e a cidade do carvão. Acervo Fototeca Viva Criciúma."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1730-criciuma-de-cresciuma-a-criciuma/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, O nome: Cresciuma vem do capim Kyruy-Syiuâ, palavra tupi para a planta abundante na região, segundo a Prefeitura."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1730-criciuma-de-cresciuma-a-criciuma/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, A colônia: imigrantes italianos chegam em 1877; São José de Cresciúma é fundada em 1880; emancipação comemorada em 4 de novembro."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1730-criciuma-de-cresciuma-a-criciuma/04-foto.png",
+              "metadata": {
+                "altText": "Foto antiga do cruzamento das ruas Marcos Rovaris e Coronel Pedro Benedett com a Avenida Getúlio Vargas, décadas de 1930 e 1940, com casas baixas. Acervo Fototeca Viva Criciúma."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1730-criciuma-de-cresciuma-a-criciuma/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, O carvão: participação de SC na produção nacional salta de 19,5% em 1939 para 51,4% em 1948, segundo Gustavo Perez Lemos."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1730-criciuma-de-cresciuma-a-criciuma/06-slide.png",
+              "metadata": {
+                "altText": "Slide 6, Muitos povos: origem dos trabalhadores das minas da Carbonífera Urussanga e a chegada das populações do litoral às minas."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1730-criciuma-de-cresciuma-a-criciuma/07-slide.png",
+              "metadata": {
+                "altText": "Slide 7, 1948: a lei estadual 247, de 30 de dezembro de 1948, troca o nome de Cresciuma para Criciúma."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/1730-criciuma-de-cresciuma-a-criciuma/08-fecho.png",
+              "metadata": {
+                "altText": "Slide final: Memória é orgulho. Fontes: Prefeitura de Criciúma, Gustavo Perez Lemos (UFSC, 2008) e Fototeca Viva Criciúma. Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
     },
     {
       "hora": "19:00",
@@ -167,12 +393,90 @@
     {
       "hora": "20:00",
       "serie": "conteudo",
-      "assunto": "",
-      "status": "pendente",
+      "assunto": "Indicação de leitura: As origens do trabalhismo brasileiro, José Augusto Ribeiro (PDT/FLB-AP, 2012)",
+      "status": "pronto",
       "buffer_id": null,
       "site_post_id": null,
       "obs": "",
-      "post": null
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T20:00:00-03:00",
+        "text": "O trabalhismo brasileiro foi cópia do inglês? A cronologia responde que não. 📖\n\nEm “As origens do trabalhismo brasileiro”, o jornalista José Augusto Ribeiro lembra que o PTB já existia desde maio de 1945, meses antes de o Partido Trabalhista chegar ao poder na Inglaterra com Clement Attlee.\n\nPara o autor, o PTB era herdeiro direto da Revolução de 1930 e do primeiro governo Vargas: a legislação trabalhista, o voto secreto, o voto feminino, a escola pública, Volta Redonda e o petróleo.\n\nE tudo começa com uma frase de Getúlio, em 1930, contra quem tratava o problema do trabalhador como caso de polícia: “Não se pode negar a existência da questão social no Brasil”.\n\nUm livro para quem quer responder, com história, a quem diz que direito do trabalhador é presente ou cópia.\n\nArraste para o lado 👉 e veja no link da bio onde ler o livro.\n\n📚 Fonte: José Augusto Ribeiro, As origens do trabalhismo brasileiro (PDT, 2012), acervo da Fundação Leonel Brizola–Alberto Pasqualini (FLB-AP).\n\n#trabalhismo #Vargas #PTB #PDT #CLT #história #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2000-leitura-origens-do-trabalhismo/01-artigo.png",
+              "metadata": {
+                "altText": "Capa de indicação de leitura: As origens do trabalhismo brasileiro: uma história que não foi copiada de ninguém. Por José Augusto Ribeiro (PDT/FLB-AP, 2012)."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2000-leitura-origens-do-trabalhismo/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, O livro: obra do jornalista José Augusto Ribeiro, publicada pelo PDT em 2012, nascida de uma sugestão de Brizola e de um conselho de Neiva Moreira."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2000-leitura-origens-do-trabalhismo/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3: o PTB existia desde maio de 1945, antes da vitória de Attlee na Inglaterra, e o PRR foi fundado em 1882."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2000-leitura-origens-do-trabalhismo/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, A herança: legislação trabalhista, voto secreto, voto feminino, escola pública, Volta Redonda, Paulo Afonso e petróleo."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2000-leitura-origens-do-trabalhismo/05-citacao.png",
+              "metadata": {
+                "altText": "Citação de Getúlio Vargas na Plataforma da Aliança Liberal, 2 de janeiro de 1930: “Não se pode negar a existência da questão social no Brasil...”"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2000-leitura-origens-do-trabalhismo/06-slide.png",
+              "metadata": {
+                "altText": "Slide 6, Caso de polícia: a frase de Washington Luís em 1925 e a multidão operária que recebeu Getúlio em São Paulo."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2000-leitura-origens-do-trabalhismo/07-slide.png",
+              "metadata": {
+                "altText": "Slide 7, Por que ler: Ministério do Trabalho, salário mínimo, Justiça do Trabalho e CLT."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2000-leitura-origens-do-trabalhismo/08-fecho.png",
+              "metadata": {
+                "altText": "Slide final: Leia e compartilhe. José Augusto Ribeiro, As origens do trabalhismo brasileiro, acervo FLB-AP. Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
     },
     {
       "hora": "21:00",
@@ -210,12 +514,74 @@
     {
       "hora": "21:30",
       "serie": "numeros",
-      "assunto": "",
-      "status": "pendente",
+      "assunto": "Bravo em Números: gasto com cultura por morador nas 12 cidades da AMREC (Siconfi, DCA 2025)",
+      "status": "pronto",
       "buffer_id": null,
       "site_post_id": null,
       "obs": "",
-      "post": null
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T21:30:00-03:00",
+        "text": "Nova Veneza gastou R$ 267 por morador com cultura em 2025. Criciúma, R$ 22. 🎭\n\nSomamos a despesa liquidada das prefeituras da região carbonífera (AMREC) na função Cultura e dividimos pela população estimada pelo IBGE para 2025. Só Nova Veneza, Cocal do Sul e Siderópolis ficaram acima da mediana dos municípios de Santa Catarina, de R$ 64.\n\nCriciúma, o polo da região, ficou em 10º entre as 12 cidades. O governo do estado liquidou R$ 7 por catarinense na mesma função.\n\nRessalva importante: festas e eventos podem estar registrados em outras funções, e gastar mais não significa, sozinho, atender melhor.\n\nCultura é direito garantido pela Constituição. E direito sem orçamento fica no papel.\n\nArraste para o lado 👉 e veja a sua cidade.\n\n📚 Fontes: Siconfi/Tesouro Nacional, Declaração de Contas Anuais (DCA) 2025, Anexo I-E, despesas liquidadas; IBGE, estimativas de população 2025. Cálculo: Bravo Cidadão.\n\n#BravoEmNúmeros #SantaCatarina #Criciúma #cultura #trabalhismo #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2130-numeros-cultura-amrec/01-numeros.png",
+              "metadata": {
+                "altText": "Capa Bravo em Números: Cultura: Nova Veneza gastou R$ 267 por morador em 2025; Criciúma, R$ 22. Mini-gráfico das 12 cidades da AMREC com Criciúma em destaque."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2130-numeros-cultura-amrec/02-barras.png",
+              "metadata": {
+                "altText": "Gráfico de barras: gasto com cultura por morador em 2025 nas 12 cidades da AMREC, de Nova Veneza (R$ 267) a Forquilhinha (R$ 18), com a mediana de SC (R$ 64)."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2130-numeros-cultura-amrec/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, O que isso mostra: Nova Veneza com R$ 3,74 milhões; Criciúma com R$ 5,04 milhões e R$ 22 por morador, 10º lugar; AMREC R$ 38; governo do estado R$ 7."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2130-numeros-cultura-amrec/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, O que os dados não dizem: eventos em outras funções, gasto não é qualidade, classificação depende de cada prefeitura."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2130-numeros-cultura-amrec/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, Leitura trabalhista: a Constituição garante os direitos culturais; cultura precisa de orçamento."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/b0e781a982493c07a3042f93f6bd17bba2bbfc7a/posts/2026-12-25/2130-numeros-cultura-amrec/06-fecho.png",
+              "metadata": {
+                "altText": "Slide final: Veja a sua cidade. Fonte: Siconfi/Tesouro Nacional, DCA 2025, despesas liquidadas na função Cultura; população IBGE 2025."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
     }
   ]
 }
