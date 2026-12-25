@@ -1,13 +1,13 @@
 {
   "data": "2026-12-25",
-  "atualizado": "2026-12-25T07:06:50.077232-03:00",
+  "atualizado": "2026-12-25T07:09:09.433655-03:00",
   "posts": [
     {
       "hora": "09:00",
       "serie": "conteudo",
       "assunto": "Citação: Darcy Ribeiro, discurso sobre reforma agrária no Senado, 20/09/1995 (FLB-AP)",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e40591444d0e1aa3dc82d",
       "site_post_id": null,
       "obs": "",
       "post": {
@@ -127,8 +127,8 @@
       "hora": "12:30",
       "serie": "conteudo",
       "assunto": "Notícia: Itamaraty repudia ameaças dos EUA de uso da força contra Cuba (23/12) + Jango na OEA, 1962",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e4081b153ef714d1cda5f",
       "site_post_id": null,
       "obs": "",
       "post": {
@@ -273,8 +273,8 @@
       "hora": "17:30",
       "serie": "memoria",
       "assunto": "Memória de Criciúma: de Cresciuma a Criciúma (o capim, a colônia italiana, o carvão e a lei 247/1948)",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e408220526577bb4a5e01",
       "site_post_id": null,
       "obs": "",
       "post": {
@@ -394,8 +394,8 @@
       "hora": "20:00",
       "serie": "conteudo",
       "assunto": "Indicação de leitura: As origens do trabalhismo brasileiro, José Augusto Ribeiro (PDT/FLB-AP, 2012)",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e40aa1190b2fe84896b2a",
       "site_post_id": null,
       "obs": "",
       "post": {
@@ -515,8 +515,8 @@
       "hora": "21:30",
       "serie": "numeros",
       "assunto": "Bravo em Números: gasto com cultura por morador nas 12 cidades da AMREC (Siconfi, DCA 2025)",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b2e40ab9150bd720a31cbdf",
       "site_post_id": null,
       "obs": "",
       "post": {
