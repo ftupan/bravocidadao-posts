@@ -1,0 +1,221 @@
+{
+  "data": "2026-12-25",
+  "atualizado": "2026-12-25T06:46:40.625503-03:00",
+  "posts": [
+    {
+      "hora": "09:00",
+      "serie": "conteudo",
+      "assunto": "",
+      "status": "pendente",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "",
+      "post": null
+    },
+    {
+      "hora": "11:00",
+      "serie": "reel-corte",
+      "assunto": "Brizola: a raiz da violência está na escola",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola94-violencia-juvenil",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T11:00:00-03:00",
+        "text": "\"O sistema educacional está na raiz de tudo isso.\"\n\nBrizola no Roda Viva de 1994, sobre a violência juvenil no Rio de Janeiro e a escola como resposta.\n\nVocê concorda?\n\n📺 Fonte: Roda Viva, TV Cultura, 1994\n#Brizola #trabalhismo #PDT #BravoCidadao #educacao #seguranca",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-25-1100-brizola94-violencia-juvenil.mp4",
+              "metadata": {
+                "title": "Brizola: a raiz da violência está na escola",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "12:30",
+      "serie": "conteudo",
+      "assunto": "",
+      "status": "pendente",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "",
+      "post": null
+    },
+    {
+      "hora": "14:30",
+      "serie": "reel-corte",
+      "assunto": "Brizola: no Brasil não há capitalismo",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola-mp-regime-colonial",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T14:30:00-03:00",
+        "text": "\"Acho que no Brasil não há capitalismo. Essa é a minha conclusão.\"\n\nBrizola, no curso Brasil: Memória Política, em Campinas: para ele, o país vivia um regime de natureza colonial que usa as técnicas do capitalismo.\n\nVocê concorda?\n\n📺 Fonte: curso Brasil: Memória Política, Campinas\n#Brizola #trabalhismo #PDT #BravoCidadao #economia #soberania",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-25-1430-brizola-mp-regime-colonial.mp4",
+              "metadata": {
+                "title": "Brizola: no Brasil não há capitalismo",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "16:30",
+      "serie": "reel-corte",
+      "assunto": "Brizola: uma cruzada para salvar as crianças",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola89-cruzada-criancas",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T16:30:00-03:00",
+        "text": "\"Uma verdadeira cruzada de salvação das nossas crianças\"\n\nBrizola no Roda Viva de 1989, sobre crianças e adolescentes jogados na violência e o erro de responder só com repressão.\n\nVocê concorda?\n\n📺 Fonte: Roda Viva, TV Cultura, 1989\n#Brizola #trabalhismo #PDT #BravoCidadao #criancas #educacao",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-25-1630-brizola89-cruzada-criancas.mp4",
+              "metadata": {
+                "title": "Brizola: uma cruzada para salvar as crianças",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "17:30",
+      "serie": "memoria",
+      "assunto": "",
+      "status": "pendente",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "",
+      "post": null
+    },
+    {
+      "hora": "19:00",
+      "serie": "reel-corte",
+      "assunto": "Brizola: a Petrobras e o Estado",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola94-petrobras-estado",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T19:00:00-03:00",
+        "text": "\"O Estado tem que manter o controle\"\n\nBrizola no Roda Viva de 1994, sobre a Petrobras e a diferença entre a presença do Estado e o monopólio em mãos privadas.\n\nVocê concorda?\n\n📺 Fonte: Roda Viva, TV Cultura, 1994\n#Brizola #trabalhismo #PDT #BravoCidadao #Petrobras #soberania",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-25-1900-brizola94-petrobras-estado.mp4",
+              "metadata": {
+                "title": "Brizola: a Petrobras e o Estado",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "20:00",
+      "serie": "conteudo",
+      "assunto": "",
+      "status": "pendente",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "",
+      "post": null
+    },
+    {
+      "hora": "21:00",
+      "serie": "reel-corte",
+      "assunto": "Brizola: por que as elites me odeiam",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola-mp-elites-odeiam",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-25T21:00:00-03:00",
+        "text": "\"Eles não toleram que os filhos da pobreza tenham escola a nível da classe média.\"\n\nBrizola, no curso Brasil: Memória Política, em Campinas, sobre a reação das elites do Rio aos CIEPs.\n\nVocê concorda?\n\n📺 Fonte: curso Brasil: Memória Política, Campinas\n#Brizola #trabalhismo #PDT #BravoCidadao #CIEP #educacao",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-25-2100-brizola-mp-elites-odeiam.mp4",
+              "metadata": {
+                "title": "Brizola: por que as elites me odeiam",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "21:30",
+      "serie": "numeros",
+      "assunto": "",
+      "status": "pendente",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "",
+      "post": null
+    }
+  ]
+}
