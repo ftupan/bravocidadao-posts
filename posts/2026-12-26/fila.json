@@ -1,6 +1,6 @@
 {
  "data": "2026-12-26",
- "atualizado": "2026-12-26T06:56:56-03:00",
+ "atualizado": "2026-12-26T07:00:03-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -110,6 +110,78 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "12:30",
+   "serie": "conteudo",
+   "assunto": "Notícia: licença-paternidade passa a 10 dias em 1º/1/2027 (Decreto 13.213, 23/12; Lei 15.371)",
+   "status": "agendado",
+   "buffer_id": "6b2f8fff2b0a87107432fc2b",
+   "site_post_id": 1083,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-26T12:30:00-03:00",
+    "text": "A partir de 1º de janeiro, a licença-paternidade dobra: de 5 para 10 dias. 👶\n\nO Decreto nº 13.213, publicado em 23 de dezembro, regulamentou a Lei nº 15.371/2026, informa o Correio Braziliense. A licença sobe para 15 dias em 2028 e para 20 dias em 2029, esta última etapa condicionada à meta fiscal.\n\nE tem mais: autônomos, MEIs, domésticos e outros segurados do INSS passam a receber salário-paternidade. Na CLT, o pai ganha estabilidade do início da licença até um mês depois.\n\nA Constituição de 1988 deu ao pai 5 dias \"até que a lei venha a disciplinar\" o tema. Foram 38 anos de espera. Com 120 dias para a mãe e 5 para o pai, a mensagem era clara: cuidar seria tarefa só da mulher. Dobrar a licença é conquista. Mas direito social não pode ficar refém de meta fiscal.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Correio Braziliense (23/12/2026); Decreto nº 13.213/2026; Lei nº 15.371/2026; Migalhas; Constituição Federal (ADCT, art. 10)\n\n#licençapaternidade #direitostrabalhistas #CLT #trabalhismo #PDT #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2675ddd64e44c3233fc2405cc6ada28b787ecbf3/posts/2026-12-26/1230-licenca-paternidade-10-dias/01-noticia.png",
+       "metadata": {
+        "altText": "Capa: Licença-paternidade dobra, de 5 para 10 dias a partir de 1º de janeiro. Fonte: Correio Braziliense. Comentário: avanço com 38 anos de atraso."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2675ddd64e44c3233fc2405cc6ada28b787ecbf3/posts/2026-12-26/1230-licenca-paternidade-10-dias/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O fato: Decreto 13.213 regulamenta a Lei 15.371; 10 dias em 2027, 15 em 2028 e 20 em 2029, condicionado à meta fiscal."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2675ddd64e44c3233fc2405cc6ada28b787ecbf3/posts/2026-12-26/1230-licenca-paternidade-10-dias/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, Quem tem direito: na CLT a empresa paga e compensa; autônomos, MEIs e domésticos recebem do INSS; estabilidade até um mês depois."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2675ddd64e44c3233fc2405cc6ada28b787ecbf3/posts/2026-12-26/1230-licenca-paternidade-10-dias/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, Os detalhes: mais um terço para filho com deficiência, contagem suspensa em internação, 15 dias extras na Empresa Cidadã."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2675ddd64e44c3233fc2405cc6ada28b787ecbf3/posts/2026-12-26/1230-licenca-paternidade-10-dias/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, A leitura trabalhista: cuidar não é tarefa só da mãe; a Constituição de 1988 prometeu a lei, que levou 38 anos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2675ddd64e44c3233fc2405cc6ada28b787ecbf3/posts/2026-12-26/1230-licenca-paternidade-10-dias/06-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Direito de cuidar. Fontes e chamada Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
