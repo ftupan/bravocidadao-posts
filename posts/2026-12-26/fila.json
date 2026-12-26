@@ -1,6 +1,6 @@
 {
  "data": "2026-12-26",
- "atualizado": "2026-12-26T07:06:35-03:00",
+ "atualizado": "2026-12-26T07:08:56-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -474,6 +474,78 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "21:30",
+   "serie": "numeros",
+   "assunto": "Bravo em Números: gasto estadual com segurança pública por morador, SC x estados (Siconfi, DCA 2025)",
+   "status": "agendado",
+   "buffer_id": "6b2f91fd20526577bbbb5135",
+   "site_post_id": 1091,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-26T21:30:00-03:00",
+    "text": "R$ 480 por morador: foi o que o governo de Santa Catarina gastou com segurança pública em 2025, o 4º menor valor entre os 26 estados e o DF. 📊\n\nA mediana nacional foi de R$ 707. Roraima lidera, com R$ 1.492. No Sul, o Rio Grande do Sul gastou R$ 721 e o Paraná, R$ 574. Segurança ficou com 7,2% da despesa do governo catarinense; na mediana dos estados, 9,8%.\n\nGastar pouco não quer dizer ter mais violência: SC teve a 2ª menor taxa de homicídios do país em 2024, segundo o Atlas da Violência. Mas segurança pública é direito, e para o trabalhismo ela se constrói também com escola em tempo integral, emprego e polícia valorizada. A pergunta é como e onde o dinheiro é gasto.\n\nArraste para o lado 👉 e veja o seu estado.\n\nLeia no link da bio.\n\n📚 Fontes: Tesouro Nacional, Siconfi (Declaração de Contas Anuais 2025, Anexo I-E, despesas liquidadas por função); IBGE (estimativa da população 2025); Ipea/FBSP (Atlas da Violência, 2024)\n\n#BravoEmNúmeros #SantaCatarina #segurançapública #orçamento #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/0d90f6c66e451ce13afc1fb9184bc66bcc8bd02e/posts/2026-12-26/2130-numeros-seguranca-estados/01-numeros.png",
+       "metadata": {
+        "altText": "Capa Bravo em Números: SC gastou R$ 480 por morador com segurança pública em 2025, o 4º menor valor do país; mediana de R$ 707. Mini-gráfico com SC em destaque."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/0d90f6c66e451ce13afc1fb9184bc66bcc8bd02e/posts/2026-12-26/2130-numeros-seguranca-estados/02-barras.png",
+       "metadata": {
+        "altText": "Ranking em barras do gasto estadual com segurança por morador em 2025: Roraima R$ 1.492 no topo, mediana R$ 707, Santa Catarina R$ 480 em destaque e Maranhão R$ 347 por último."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/0d90f6c66e451ce13afc1fb9184bc66bcc8bd02e/posts/2026-12-26/2130-numeros-seguranca-estados/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, O que isso mostra: SC liquidou R$ 3,72 bilhões, 7,2% da despesa total; RS R$ 721, PR R$ 574; faltariam cerca de R$ 1,76 bilhão para chegar à mediana."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/0d90f6c66e451ce13afc1fb9184bc66bcc8bd02e/posts/2026-12-26/2130-numeros-seguranca-estados/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, O que os dados não dizem: gasto não é resultado; diferenças de classificação; polícias do DF pagas em grande parte pela União."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/0d90f6c66e451ce13afc1fb9184bc66bcc8bd02e/posts/2026-12-26/2130-numeros-seguranca-estados/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, A leitura trabalhista: segurança se faz com escola, emprego e polícia valorizada."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/0d90f6c66e451ce13afc1fb9184bc66bcc8bd02e/posts/2026-12-26/2130-numeros-seguranca-estados/06-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Bravo em Números, com as fontes Siconfi, IBGE e Atlas da Violência."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
