@@ -1,6 +1,6 @@
 {
  "data": "2026-12-26",
- "atualizado": "2026-12-26T07:00:03-03:00",
+ "atualizado": "2026-12-26T07:03:43-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -248,6 +248,86 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "17:30",
+   "serie": "memoria",
+   "assunto": "Memória de Criciúma: a greve dos mineiros pela insalubridade (29/12/1959 a janeiro de 1960)",
+   "status": "agendado",
+   "buffer_id": "6b2f90c320526577bbbaaa8a",
+   "site_post_id": 1086,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-26T17:30:00-03:00",
+    "text": "Há 67 anos, as minas de Criciúma começavam a parar por um direito que já era lei. ⛏️\n\nEm 29 de dezembro de 1959, o trabalho parou na Companhia Metropolitana. Em 3 de janeiro de 1960, em votação secreta e por unanimidade, a assembleia do Sindicato dos Mineiros decidiu: greve. O motivo era o adicional de insalubridade, \"lei desde 1939\", como lembrava o advogado do sindicato, mas que não era pago aos mineiros.\n\nVieram as tropas do 14º Batalhão de Caçadores. Na vila operária da Próspera, famílias inteiras se deitaram na rua para barrar os caminhões de carvão. A greve terminou no fim de janeiro, com demissões na Metropolitana, mas a categoria seguiu defendendo: \"a taxa é lei e não pode ser derrubada\".\n\nEra a cultura trabalhista da Cidade do Carvão: a CLT como instrumento de conquista e a memória de Getúlio Vargas como bandeira.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Gustavo Perez Lemos, \"Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964\" (UFSC, 2008), com base nas atas do Sindicato dos Mineiros\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #mineiros #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/df84a958b6440e05b2f2471fdcd7ff50bf8e9832/posts/2026-12-26/1730-criciuma-greve-insalubridade-1960/01-memoria.png",
+       "metadata": {
+        "altText": "Capa da série Memória de Criciúma: foto da Estação Ferroviária de Criciúma em 1930, com multidão; título Janeiro de 1960: a greve dos mineiros pela insalubridade."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/df84a958b6440e05b2f2471fdcd7ff50bf8e9832/posts/2026-12-26/1730-criciuma-greve-insalubridade-1960/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O direito: o adicional de insalubridade era lei desde 1939, mas os mineiros esperavam por ele havia anos; prazo improrrogável até 4 de janeiro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/df84a958b6440e05b2f2471fdcd7ff50bf8e9832/posts/2026-12-26/1730-criciuma-greve-insalubridade-1960/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, A greve: parada na Metropolitana em 29/12/1959 e greve aprovada por unanimidade em 3 de janeiro de 1960."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/df84a958b6440e05b2f2471fdcd7ff50bf8e9832/posts/2026-12-26/1730-criciuma-greve-insalubridade-1960/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, Na vila da Próspera: tropas chegam em 21 de janeiro; famílias se deitam na rua para barrar caminhões de carvão."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/df84a958b6440e05b2f2471fdcd7ff50bf8e9832/posts/2026-12-26/1730-criciuma-greve-insalubridade-1960/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, O desfecho: volta ao trabalho em 28 e 29 de janeiro, demissões na Metropolitana, e a defesa da taxa como lei."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/df84a958b6440e05b2f2471fdcd7ff50bf8e9832/posts/2026-12-26/1730-criciuma-greve-insalubridade-1960/06-citacao.png",
+       "metadata": {
+        "altText": "Citação de Gustavo Perez Lemos (UFSC, 2008): todos eram partícipes do trabalhismo, pela CLT, pela memória de Vargas ou pela autoridade de Jango."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/df84a958b6440e05b2f2471fdcd7ff50bf8e9832/posts/2026-12-26/1730-criciuma-greve-insalubridade-1960/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Memória operária. Fonte: dissertação de Gustavo Perez Lemos e foto do acervo da Fototeca Viva Criciúma."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
