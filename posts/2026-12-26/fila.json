@@ -1,7 +1,87 @@
 {
  "data": "2026-12-26",
- "atualizado": "2026-12-26T06:47:32-03:00",
+ "atualizado": "2026-12-26T06:56:56-03:00",
  "posts": [
+  {
+   "hora": "09:00",
+   "serie": "conteudo",
+   "assunto": "Data: Lei do Divórcio (Lei 6.515, 26/12/1977), 49 anos + cartilha Mulher e Trabalhismo (FLB-AP)",
+   "status": "agendado",
+   "buffer_id": "6b2f8f4473b72b98a40ddd3f",
+   "site_post_id": 1081,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-26T09:00:00-03:00",
+    "text": "Até 1977, no Brasil, casamento era para sempre. Por lei. 💍\n\nEm 26 de dezembro de 1977, há 49 anos, foi sancionada a Lei nº 6.515, a Lei do Divórcio. Antes dela, só existia o desquite: o casal se separava, mas ninguém podia casar de novo enquanto o ex-cônjuge estivesse vivo.\n\nO senador Nelson Carneiro (MDB-RJ) insistia no tema desde 1951. Em 1975, teve maioria (222 a 194), mas não os dois terços exigidos. A Emenda nº 9, de junho de 1977, tirou da Constituição a frase \"o casamento é indissolúvel\", e a lei de dezembro regulamentou o divórcio.\n\nA cartilha Mulher e Trabalhismo, do PDT, resume: essas vitórias \"não foram concessões do regime\", e sim fruto de anos de luta, porque direitos são conquistados, não recebidos.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Lei nº 6.515/1977; Rádio Senado (\"Bodas de esmeralda: os 40 anos da Lei do Divórcio\"); Gazeta do Povo; Cartilha Mulher e Trabalhismo (AMT-Carioca/PDT, acervo FLB-AP)\n\n#trabalhismo #PDT #mulheres #direitos #história #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2baa75c3241f9e45315510ffbdcce24962ce002f/posts/2026-12-26/0900-lei-do-divorcio-1977/01-data.png",
+       "metadata": {
+        "altText": "Capa: 26 de dezembro de 1977. Lei do Divórcio: o fim do casamento que não podia acabar. Há 49 anos, era sancionada a Lei nº 6.515."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2baa75c3241f9e45315510ffbdcce24962ce002f/posts/2026-12-26/0900-lei-do-divorcio-1977/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, Antes da lei: só existia o desquite, que encerrava a sociedade conjugal mas não dissolvia o casamento."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2baa75c3241f9e45315510ffbdcce24962ce002f/posts/2026-12-26/0900-lei-do-divorcio-1977/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, A luta: Nelson Carneiro tentava aprovar o divórcio desde 1951; em 1975 teve 222 votos a 194, sem os dois terços."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2baa75c3241f9e45315510ffbdcce24962ce002f/posts/2026-12-26/0900-lei-do-divorcio-1977/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, O contexto: o Pacote de Abril baixou o quórum das emendas; a Emenda nº 9 e a Lei 6.515 vieram em 1977."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2baa75c3241f9e45315510ffbdcce24962ce002f/posts/2026-12-26/0900-lei-do-divorcio-1977/05-citacao.png",
+       "metadata": {
+        "altText": "Citação da cartilha Mulher e Trabalhismo: essas vitórias não foram concessões do regime; direitos são conquistados e não recebidos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2baa75c3241f9e45315510ffbdcce24962ce002f/posts/2026-12-26/0900-lei-do-divorcio-1977/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, Depois de 1977: a Constituição de 1988 encurtou os prazos e a Emenda 66, de 2010, acabou com eles."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2baa75c3241f9e45315510ffbdcce24962ce002f/posts/2026-12-26/0900-lei-do-divorcio-1977/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Direitos se conquistam. Fontes e chamada Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
   {
    "hora": "11:00",
    "serie": "reel-corte",
