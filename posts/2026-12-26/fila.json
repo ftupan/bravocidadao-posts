@@ -1,6 +1,6 @@
 {
  "data": "2026-12-26",
- "atualizado": "2026-12-26T07:03:43-03:00",
+ "atualizado": "2026-12-26T07:06:35-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -361,6 +361,86 @@
     "metadata": {
      "instagram": {
       "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "20:00",
+   "serie": "conteudo",
+   "assunto": "Citação: Carta de Mendes, Diretório Nacional do PDT, 23/01/1983 (FLB-AP)",
+   "status": "agendado",
+   "buffer_id": "6b2f91891190b2fe84fa119b",
+   "site_post_id": 1088,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-26T20:00:00-03:00",
+    "text": "\"Socialismo e liberdade, para nós, são inafastáveis como dois trilhos de uma estrada de ferro.\" ✊\n\nJaneiro de 1983. O Brasil ainda vivia sob a ditadura, e Leonel Brizola acabara de ser eleito governador do Rio de Janeiro. Reunido por dois dias em Mendes (RJ), o Diretório Nacional do PDT aprovou a Carta de Mendes, um documento curto sobre a identidade do partido.\n\nO texto é direto: \"O PDT é um Partido Socialista\", de um socialismo \"construído através do voto livre, numa sociedade pluralista e civil\". O caminho é pacífico e democrático: ascender ao poder \"inundando este país de consciências esclarecidas\".\n\nE a carta não poupava a política econômica do regime, que vinha \"comprometendo a soberania do País e sacrificando ao desespero o povo trabalhador\".\n\nDemocracia, justiça social e soberania: os trilhos continuam os mesmos.\n\nArraste para o lado 👉\n\nLeia no link da bio. Qual trecho mais conversa com o Brasil de hoje?\n\n📚 Fontes: Carta de Mendes, Diretório Nacional do PDT, 23/01/1983 — coleção Documentos Partidários, acervo da Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP)\n\n#trabalhismo #PDT #Brizola #democracia #soberania #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1d738569fb43edb2df1f8d2ae2b7c7ff8b95ebad/posts/2026-12-26/2000-carta-de-mendes-1983/01-citacao.png",
+       "metadata": {
+        "altText": "Capa, citação: Socialismo e liberdade, para nós, são inafastáveis como dois trilhos de uma estrada de ferro. Carta de Mendes, Diretório Nacional do PDT, 23 de janeiro de 1983."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1d738569fb43edb2df1f8d2ae2b7c7ff8b95ebad/posts/2026-12-26/2000-carta-de-mendes-1983/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O contexto: janeiro de 1983, ditadura em abertura; Brizola eleito governador do Rio em 1982; reunião do Diretório Nacional do PDT em Mendes."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1d738569fb43edb2df1f8d2ae2b7c7ff8b95ebad/posts/2026-12-26/2000-carta-de-mendes-1983/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, trecho: O PDT é um Partido Socialista, construído através do voto livre, numa sociedade pluralista e civil."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1d738569fb43edb2df1f8d2ae2b7c7ff8b95ebad/posts/2026-12-26/2000-carta-de-mendes-1983/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, trecho: métodos pacíficos e democráticos; ascender ao poder inundando o país de consciências esclarecidas."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1d738569fb43edb2df1f8d2ae2b7c7ff8b95ebad/posts/2026-12-26/2000-carta-de-mendes-1983/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, trecho: os trabalhistas como oposição sem cumplicidade à política econômica que sacrificava o povo trabalhador."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1d738569fb43edb2df1f8d2ae2b7c7ff8b95ebad/posts/2026-12-26/2000-carta-de-mendes-1983/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, Por que ler hoje: democracia, justiça social e soberania, os dois trilhos do trabalhismo."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/1d738569fb43edb2df1f8d2ae2b7c7ff8b95ebad/posts/2026-12-26/2000-carta-de-mendes-1983/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Liberdade e justiça social. Fonte: Carta de Mendes, acervo FLB-AP."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
       "shouldShareToFeed": true
      }
     }
