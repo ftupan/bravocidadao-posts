@@ -1,13 +1,13 @@
 {
  "data": "2026-12-26",
- "atualizado": "2026-12-26T06:46:42-03:00",
+ "atualizado": "2026-12-26T06:47:32-03:00",
  "posts": [
   {
    "hora": "11:00",
    "serie": "reel-corte",
    "assunto": "Brizola: o povo sabe que eu jamais o traí",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2f8d131190b2fe84f84ce6",
    "site_post_id": null,
    "obs": "corte brizola92-jamais-o-trai",
    "post": {
@@ -39,8 +39,8 @@
    "hora": "14:30",
    "serie": "reel-corte",
    "assunto": "Brizola: salvar as crianças é salvação nacional",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2f8d1a73b72b98a40d205f",
    "site_post_id": null,
    "obs": "corte brizola-mp-salvacao-nacional",
    "post": {
@@ -72,8 +72,8 @@
    "hora": "16:30",
    "serie": "reel-corte",
    "assunto": "Brizola: o modelo que deu no que deu",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2f8d2e73b72b98a40d269a",
    "site_post_id": null,
    "obs": "corte brizola89-elites-fascinadas",
    "post": {
@@ -105,8 +105,8 @@
    "hora": "19:00",
    "serie": "reel-corte",
    "assunto": "Brizola: sempre os mesmos golpistas",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2f8d2fb240e18b87e07cfb",
    "site_post_id": null,
    "obs": "corte brizola-mp-mesmos-golpistas",
    "post": {
@@ -138,8 +138,8 @@
    "hora": "21:00",
    "serie": "reel-corte",
    "assunto": "Brizola: o que Getúlio fez",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b2f8d309150bd720a9f6122",
    "site_post_id": null,
    "obs": "corte brizola94-getulio-conservadores",
    "post": {
