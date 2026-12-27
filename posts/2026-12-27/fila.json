@@ -1,6 +1,6 @@
 {
   "data": "2026-12-27",
-  "atualizado": "2026-12-27T07:08:43-03:00",
+  "atualizado": "2026-12-27T07:14:43-03:00",
   "posts": [
     {
       "hora": "09:00",
@@ -8,7 +8,7 @@
       "assunto": "Data: Lei dos royalties do petróleo (Lei 7.453, 27/12/1985), 41 anos + Tijolaço nº 43 de Brizola (FLB-AP)",
       "status": "agendado",
       "buffer_id": "6b30e3473e18cd50049ec1da",
-      "site_post_id": null,
+      "site_post_id": 1110,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
@@ -121,7 +121,7 @@
       "assunto": "Notícia: Ipea (Carta de Conjuntura, 23/12) — desemprego de 5,1% e renda recorde, mas emprego formal desacelera; previsão de alta em 2027",
       "status": "agendado",
       "buffer_id": "6b30e35f7ef1858d85097dcf",
-      "site_post_id": null,
+      "site_post_id": 1112,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
@@ -259,7 +259,7 @@
       "assunto": "Memória de Criciúma: Criciúma em 1960, \"cresceu muito, e mal\" (Censo de 1960, Lemos 2008) — foto Escola Básica Coronel Marcos Rovaris (Fototeca 969) e Kombi da Padaria Brasil (980)",
       "status": "agendado",
       "buffer_id": "6b30e377d03096894373438f",
-      "site_post_id": null,
+      "site_post_id": 1113,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
@@ -380,7 +380,7 @@
       "assunto": "Indicação de leitura: Memórias Trabalhistas – Lícia Peres (FLB-AP, 2022)",
       "status": "agendado",
       "buffer_id": "6b30e38e3e18cd50049ed982",
-      "site_post_id": null,
+      "site_post_id": 1114,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
@@ -501,7 +501,7 @@
       "assunto": "Bravo em Números: urbanismo por morador nas 14 cidades de SC com 100 mil+ (Siconfi, DCA 2025), mediana nacional R$ 379",
       "status": "agendado",
       "buffer_id": "6b30e3a53e18cd50049edba6",
-      "site_post_id": null,
+      "site_post_id": 1116,
       "obs": "",
       "post": {
         "channelId": "6b15bace5ead0a865d3785f0",
