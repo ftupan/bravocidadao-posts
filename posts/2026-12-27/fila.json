@@ -1,13 +1,13 @@
 {
   "data": "2026-12-27",
-  "atualizado": "2026-12-27T06:47:51-03:00",
+  "atualizado": "2026-12-27T06:48:34-03:00",
   "posts": [
     {
       "hora": "11:00",
       "serie": "reel-corte",
       "assunto": "Brizola: o menino que não conseguiu bolsa de estudo",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b30dedad030968943714318",
       "site_post_id": null,
       "obs": "corte brizola89-bolsa-de-estudo",
       "post": {
@@ -39,8 +39,8 @@
       "hora": "14:30",
       "serie": "reel-corte",
       "assunto": "Brizola: não se paga dívida com a fome do povo",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b30deeb3e18cd50049ceacf",
       "site_post_id": null,
       "obs": "corte brizola94-fome-do-povo",
       "post": {
@@ -72,8 +72,8 @@
       "hora": "16:30",
       "serie": "reel-corte",
       "assunto": "Brizola: adversários, não inimigos",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b30deeccd21efd2627daa86",
       "site_post_id": null,
       "obs": "corte brizola89-adversarios",
       "post": {
@@ -105,8 +105,8 @@
       "hora": "19:00",
       "serie": "reel-corte",
       "assunto": "Brizola: a dívida que exige carne e sangue",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b30deed3e18cd50049ceb38",
       "site_post_id": null,
       "obs": "corte brizola-mp-carne-e-sangue",
       "post": {
@@ -138,8 +138,8 @@
       "hora": "21:00",
       "serie": "reel-corte",
       "assunto": "Brizola: quando o povo se une",
-      "status": "pronto",
-      "buffer_id": null,
+      "status": "agendado",
+      "buffer_id": "6b30deeee1a66c0620b0189d",
       "site_post_id": null,
       "obs": "corte brizola94-povo-unido",
       "post": {
