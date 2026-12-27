@@ -1,0 +1,171 @@
+{
+  "data": "2026-12-27",
+  "atualizado": "2026-12-27T06:47:51-03:00",
+  "posts": [
+    {
+      "hora": "11:00",
+      "serie": "reel-corte",
+      "assunto": "Brizola: o menino que não conseguiu bolsa de estudo",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola89-bolsa-de-estudo",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T11:00:00-03:00",
+        "text": "\"Eu nunca consegui uma bolsa de estudo.\"\n\nBrizola no Roda Viva de 1989, sobre as dificuldades para estudar que o inspiraram a vida inteira.\n\nVocê concorda?\n\n📺 Fonte: Roda Viva, TV Cultura, 1989\n#Brizola #trabalhismo #PDT #BravoCidadao #educacao",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-27-1100-brizola89-bolsa-de-estudo.mp4",
+              "metadata": {
+                "title": "Brizola: o menino que não conseguiu bolsa de estudo",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "14:30",
+      "serie": "reel-corte",
+      "assunto": "Brizola: não se paga dívida com a fome do povo",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola94-fome-do-povo",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T14:30:00-03:00",
+        "text": "\"Não podemos pagar com a fome do povo brasileiro.\"\n\nBrizola no Roda Viva de 1994, lembrando Tancredo, sobre a dívida externa e as prioridades do país.\n\nVocê concorda?\n\n📺 Fonte: Roda Viva, TV Cultura, 1994\n#Brizola #trabalhismo #PDT #BravoCidadao #dividaexterna",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-27-1430-brizola94-fome-do-povo.mp4",
+              "metadata": {
+                "title": "Brizola: não se paga dívida com a fome do povo",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "16:30",
+      "serie": "reel-corte",
+      "assunto": "Brizola: adversários, não inimigos",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola89-adversarios",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T16:30:00-03:00",
+        "text": "\"Nós podemos ser adversários, mas não inimigos.\"\n\nBrizola no Roda Viva de 1989, sobre a relação ética entre adversários políticos.\n\nVocê concorda?\n\n📺 Fonte: Roda Viva, TV Cultura, 1989\n#Brizola #trabalhismo #PDT #BravoCidadao #democracia",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-27-1630-brizola89-adversarios.mp4",
+              "metadata": {
+                "title": "Brizola: adversários, não inimigos",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "19:00",
+      "serie": "reel-corte",
+      "assunto": "Brizola: a dívida que exige carne e sangue",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola-mp-carne-e-sangue",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T19:00:00-03:00",
+        "text": "\"Isso agora está exigindo a carne e o sangue dos povos.\"\n\nBrizola, no curso Brasil: Memória Política, em Campinas, sobre o peso da dívida externa no terceiro mundo.\n\nVocê concorda?\n\n📺 Fonte: curso Brasil: Memória Política, Campinas\n#Brizola #trabalhismo #PDT #BravoCidadao #dividaexterna",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-27-1900-brizola-mp-carne-e-sangue.mp4",
+              "metadata": {
+                "title": "Brizola: a dívida que exige carne e sangue",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "21:00",
+      "serie": "reel-corte",
+      "assunto": "Brizola: quando o povo se une",
+      "status": "pronto",
+      "buffer_id": null,
+      "site_post_id": null,
+      "obs": "corte brizola94-povo-unido",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T21:00:00-03:00",
+        "text": "\"Quando o povo se une, ele é capaz do milagre.\"\n\nBrizola no Roda Viva de 1994, lembrando o plebiscito de 1993 sobre o sistema de governo.\n\nVocê concorda?\n\n📺 Fonte: Roda Viva, TV Cultura, 1994\n#Brizola #trabalhismo #PDT #BravoCidadao #plebiscito",
+        "assets": [
+          {
+            "video": {
+              "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-27-2100-brizola94-povo-unido.mp4",
+              "metadata": {
+                "title": "Brizola: quando o povo se une",
+                "thumbnailOffset": 1500
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    }
+  ]
+}
