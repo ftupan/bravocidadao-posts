@@ -1,7 +1,87 @@
 {
   "data": "2026-12-27",
-  "atualizado": "2026-12-27T06:48:34-03:00",
+  "atualizado": "2026-12-27T07:08:43-03:00",
   "posts": [
+    {
+      "hora": "09:00",
+      "serie": "conteudo",
+      "assunto": "Data: Lei dos royalties do petróleo (Lei 7.453, 27/12/1985), 41 anos + Tijolaço nº 43 de Brizola (FLB-AP)",
+      "status": "agendado",
+      "buffer_id": "6b30e3473e18cd50049ec1da",
+      "site_post_id": null,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T09:00:00-03:00",
+        "text": "Há 41 anos, o petróleo do mar começava a pagar royalties a estados e municípios. 🛢️\n\nEm 27 de dezembro de 1985, José Sarney assinou a Lei 7.453. Ela mudou o art. 27 da Lei 2.004, de 1953, a lei de Getúlio Vargas que criou a Petrobras, e estendeu a indenização à plataforma continental: 5% do valor do óleo e do gás, divididos entre estados, municípios confrontantes, Marinha e um fundo para todos.\n\nNo papel, uma conquista. Na prática, o primeiro pagamento ao Rio, previsto para 2 de abril de 1986, não veio. No Tijolaço nº 43, Brizola chamou de \"royalties da vergonha\": \"Neste dia, fomos a Petrobras receber o dinheiro, e nada. Tudo dependia de Brasília.\"\n\nO petróleo é do povo brasileiro. E a riqueza do subsolo tem de voltar para quem vive onde ela é tirada.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Lei nº 7.453, de 27/12/1985 (Planalto); Lei nº 2.004/1953; Leonel Brizola, Tijolaço nº 43, 9/5/1986, em Tijolaços 1 (1984-1987), Biblioteca da Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP).\n\n#royalties #Petrobras #soberania #Brizola #Tijolaço #trabalhismo #PDT #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/0900-royalties-petroleo-1985/01-data.png",
+              "metadata": {
+                "altText": "Capa Neste dia: 27 de dezembro de 1985. Há 41 anos, a lei dos royalties levava o petróleo do mar a estados e municípios."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/0900-royalties-petroleo-1985/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, O que a lei mudou: a Lei 7.453 alterou o art. 27 da Lei 2.004/1953 e estendeu a indenização à plataforma continental."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/0900-royalties-petroleo-1985/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, A divisão dos 5%: 1,5% estados, 1,5% municípios confrontantes, 1% Marinha, 1% Fundo Especial; vigência em 1º/1/1986."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/0900-royalties-petroleo-1985/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, Royalties da vergonha: no Tijolaço nº 43, Brizola conta que o primeiro pagamento, previsto para 2 de abril de 1986, não saiu."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/0900-royalties-petroleo-1985/05-citacao.png",
+              "metadata": {
+                "altText": "Citação de Leonel Brizola, Tijolaço nº 43: Neste dia, fomos a Petrobras receber o dinheiro, e nada. Tudo dependia de Brasília."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/0900-royalties-petroleo-1985/06-slide.png",
+              "metadata": {
+                "altText": "Slide 6, A leitura trabalhista: o petróleo é do povo; royalties compensam uma riqueza que não se renova."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/0900-royalties-petroleo-1985/07-fecho.png",
+              "metadata": {
+                "altText": "Fecho: Soberania se defende. Fontes: Lei 7.453/1985, Lei 2.004/1953 e Tijolaço nº 43 (FLB-AP). Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
     {
       "hora": "11:00",
       "serie": "reel-corte",
@@ -30,6 +110,78 @@
         "metadata": {
           "instagram": {
             "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "12:30",
+      "serie": "conteudo",
+      "assunto": "Notícia: Ipea (Carta de Conjuntura, 23/12) — desemprego de 5,1% e renda recorde, mas emprego formal desacelera; previsão de alta em 2027",
+      "status": "agendado",
+      "buffer_id": "6b30e35f7ef1858d85097dcf",
+      "site_post_id": null,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T12:30:00-03:00",
+        "text": "Desemprego no menor nível da série. Mas a carteira assinada está perdendo fôlego. 📉\n\nSegundo a Carta de Conjuntura do Ipea (23/12), a desocupação ficou em 5,1% no trimestre até outubro e o rendimento médio real bateu recorde: R$ 3.812. Ao mesmo tempo, o Novo Caged registrou só 3,3 mil vagas formais em outubro, o pior resultado para o mês desde 2020. O Ipea prevê desemprego em torno de 6% no fim de 2027.\n\nA Exame lembra o pano de fundo: juros altos, 29% da renda das famílias comprometida com dívidas e o trabalho por aplicativo crescendo como \"colchão\", sem os direitos da CLT.\n\nA renda recorde mostra que valorizar o salário move a economia. Agora, a política econômica precisa servir ao emprego e à produção, não à renda do capital financeiro.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Ipea, Carta de Conjuntura nº 73, Nota de Conjuntura 17 (23/12/2026), com dados da PNAD Contínua (IBGE) e do Novo Caged (MTE); Exame (23/12/2026).\n\n#emprego #CLT #direitostrabalhistas #Ipea #economia #trabalhismo #PDT #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1230-ipea-emprego-formal-desacelera/01-noticia.png",
+              "metadata": {
+                "altText": "Capa Análise do dia: Desemprego no menor nível da série, mas a vaga com carteira perde fôlego. Fonte: Ipea, Carta de Conjuntura, 23/12/2026."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1230-ipea-emprego-formal-desacelera/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, O fato: desocupação de 5,1% no trimestre até outubro de 2026; 103,7 milhões de ocupados; renda média real recorde de R$ 3.812."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1230-ipea-emprego-formal-desacelera/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, O sinal amarelo: só 3,3 mil vagas formais em outubro, pior resultado para o mês desde 2020; Ipea prevê desemprego perto de 6% no fim de 2027."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1230-ipea-emprego-formal-desacelera/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, O contexto: famílias com 29% da renda comprometida com dívidas, crédito a 25% ao ano e trabalho por aplicativo crescendo cerca de 10%."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1230-ipea-emprego-formal-desacelera/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, A leitura trabalhista: emprego é política; a política econômica deve servir ao emprego e à produção."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1230-ipea-emprego-formal-desacelera/06-fecho.png",
+              "metadata": {
+                "altText": "Fecho: Trabalho com direitos. Fontes: Ipea, Carta de Conjuntura nº 73, com dados da PNAD Contínua e do Novo Caged; Exame. Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
             "shouldShareToFeed": true
           }
         }
@@ -102,6 +254,94 @@
       }
     },
     {
+      "hora": "17:30",
+      "serie": "memoria",
+      "assunto": "Memória de Criciúma: Criciúma em 1960, \"cresceu muito, e mal\" (Censo de 1960, Lemos 2008) — foto Escola Básica Coronel Marcos Rovaris (Fototeca 969) e Kombi da Padaria Brasil (980)",
+      "status": "agendado",
+      "buffer_id": "6b30e377d03096894373438f",
+      "site_post_id": null,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T17:30:00-03:00",
+        "text": "Criciúma em 1960: a Cidade do Carvão que cresceu muito, e mal. ⛏️\n\nO Censo de 1960 mostrou cerca de 60 mil moradores, 16 mil deles vindos de outras regiões atrás do trabalho nas minas. Mas a cidade não acompanhava: menos da metade das casas tinha luz elétrica, mais da metade bebia água de poço, 90% cozinhavam a lenha e só 7% tinham geladeira. 34% dos adultos eram analfabetos.\n\nNos bairros que nasciam em volta das minas, a escola era sinal de cidade, como a Escola Básica Coronel Marcos Rovaris, no Pinheirinho, fotografada em 1960. E os mineiros cobravam o que as companhias não davam: em 1959, foi lançada a pedra fundamental das primeiras cem casas da Cidade dos Mineiros, do IAPETEC.\n\nFoi com essa gente, que construiu a riqueza do carvão sem ver a riqueza chegar em casa, que o trabalhismo fincou raízes no sul catarinense.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Gustavo Perez Lemos, \"Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964\" (UFSC, 2008), com dados do Censo Demográfico de 1960 (IBGE)\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #mineiros #educação #trabalhismo #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1730-criciuma-1960-cresceu-muito-e-mal/01-memoria.png",
+              "metadata": {
+                "altText": "Capa da série Memória de Criciúma: foto da Escola Básica Coronel Marcos Rovaris, no bairro Pinheirinho, em 1960; título Criciúma em 1960: a cidade do carvão que cresceu muito, e mal."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1730-criciuma-1960-cresceu-muito-e-mal/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, O retrato do Censo: Criciúma tinha cerca de 60 mil habitantes em 1960, 16 mil nascidos em outras regiões."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1730-criciuma-1960-cresceu-muito-e-mal/03-citacao.png",
+              "metadata": {
+                "altText": "Citação de Gustavo Perez Lemos (UFSC, 2008): Criciúma havia crescido muito, e mal."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1730-criciuma-1960-cresceu-muito-e-mal/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, Dentro de casa: menos da metade dos 10.388 domicílios tinha luz; 90% usavam fogão a lenha; só 7% tinham geladeira."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1730-criciuma-1960-cresceu-muito-e-mal/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, A escola: 34% dos adultos com mais de 20 anos eram analfabetos; a Escola Coronel Marcos Rovaris registra o ensino nos bairros."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1730-criciuma-1960-cresceu-muito-e-mal/06-slide.png",
+              "metadata": {
+                "altText": "Slide 6, A resposta trabalhista: as primeiras cem casas da Cidade dos Mineiros (IAPETEC, 1959) e as brizoletas no Rio Grande do Sul."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1730-criciuma-1960-cresceu-muito-e-mal/07-foto.png",
+              "metadata": {
+                "altText": "Foto: Kombi da Padaria Brasil, Criciúma, 1962. Acervo Fototeca Viva Criciúma / Fundação Cultural de Criciúma."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/1730-criciuma-1960-cresceu-muito-e-mal/08-fecho.png",
+              "metadata": {
+                "altText": "Fecho: Memória é orgulho operário. Fontes: Gustavo Perez Lemos (UFSC, 2008), Censo de 1960, Fototeca Viva Criciúma. Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
       "hora": "19:00",
       "serie": "reel-corte",
       "assunto": "Brizola: a dívida que exige carne e sangue",
@@ -135,6 +375,94 @@
       }
     },
     {
+      "hora": "20:00",
+      "serie": "conteudo",
+      "assunto": "Indicação de leitura: Memórias Trabalhistas – Lícia Peres (FLB-AP, 2022)",
+      "status": "agendado",
+      "buffer_id": "6b30e38e3e18cd50049ed982",
+      "site_post_id": null,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T20:00:00-03:00",
+        "text": "Ela levou a luta pela anistia ao Rio Grande do Sul. Conheça Lícia Peres. ✊\n\nBaiana de Salvador, socióloga formada na UFRGS nos anos de chumbo, Lícia foi a primeira presidente do Movimento Feminino pela Anistia no Rio Grande do Sul (1975-1979), o segundo núcleo do país. Viu o marido, o vereador Glênio Peres, ser cassado pelo AI-5 em 1977.\n\nDepois da anistia, ajudou a construir o PDT. Em 1981, fundou com Dilma Rousseff e outras companheiras a Ação da Mulher Trabalhista, que presidiu a partir de 1986. \"A Ação da Mulher Trabalhista não é um setor feminino\", escreveu: era um movimento de operárias, professoras, agricultoras, estudantes e donas de casa.\n\nA cartilha Memórias Trabalhistas – Lícia Peres, da Fundação Leonel Brizola – Alberto Pasqualini, reúne depoimentos de quem lutou ao lado dela. Leitura para quem quer entender por que anistia, direitos humanos e emancipação das mulheres são bandeiras trabalhistas.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Memórias Trabalhistas – Lícia Peres (FLB-AP / PDT, novembro de 2022), acervo digital da Fundação Leonel Brizola – Alberto Pasqualini.\n\n#LíciaPeres #trabalhismo #PDT #anistia #AçãoDaMulherTrabalhista #IndicaçãoDeLeitura #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2000-leitura-licia-peres/01-artigo.png",
+              "metadata": {
+                "altText": "Capa Indicação de leitura: Lícia Peres, a trabalhista que levou a luta pela anistia ao Rio Grande do Sul. Memórias Trabalhistas, FLB-AP."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2000-leitura-licia-peres/02-slide.png",
+              "metadata": {
+                "altText": "Slide 2, Quem foi: Lícia Peres nasceu em Salvador em 1940, mudou-se para Porto Alegre em 1964 e formou-se em sociologia na UFRGS."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2000-leitura-licia-peres/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, A anistia: Lícia foi a primeira presidente do Movimento Feminino pela Anistia no Rio Grande do Sul, de 1975 a 1979."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2000-leitura-licia-peres/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, A ditadura em casa: Glênio Peres, vereador de Porto Alegre, foi cassado pelo AI-5 em 1977 e depois foi vice-prefeito pelo PDT."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2000-leitura-licia-peres/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, A mulher trabalhista: em 1981, Lícia e Dilma Rousseff fundaram a Ação da Mulher Trabalhista; Lícia presidiu a AMT a partir de 1986."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2000-leitura-licia-peres/06-citacao.png",
+              "metadata": {
+                "altText": "Citação de Lícia Peres, Boletim da AMT nº 1 (1986): A Ação da Mulher Trabalhista não é um setor feminino."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2000-leitura-licia-peres/07-slide.png",
+              "metadata": {
+                "altText": "Slide 7, Por que ler: a cartilha reúne depoimentos de Lupi, Collares, Manoel Dias, Miguelina Vecchio e do filho Lorenzo."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2000-leitura-licia-peres/08-fecho.png",
+              "metadata": {
+                "altText": "Fecho: Lícia, presente! Fonte: Memórias Trabalhistas – Lícia Peres (FLB-AP/PDT, 2022). Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
       "hora": "21:00",
       "serie": "reel-corte",
       "assunto": "Brizola: quando o povo se une",
@@ -162,6 +490,78 @@
         "metadata": {
           "instagram": {
             "type": "reel",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "hora": "21:30",
+      "serie": "numeros",
+      "assunto": "Bravo em Números: urbanismo por morador nas 14 cidades de SC com 100 mil+ (Siconfi, DCA 2025), mediana nacional R$ 379",
+      "status": "agendado",
+      "buffer_id": "6b30e3a53e18cd50049edba6",
+      "site_post_id": null,
+      "obs": "",
+      "post": {
+        "channelId": "6b15bace5ead0a865d3785f0",
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": "2026-12-27T21:30:00-03:00",
+        "text": "R$ 1.230 por morador: foi o que Chapecó gastou com urbanismo em 2025, o maior valor entre as 14 cidades de SC com mais de 100 mil habitantes. Lages ficou em R$ 251. 📊\n\nCriciúma gastou R$ 675 por morador, a 7ª posição, com 12,1% da despesa. Onze das 14 cidades superaram a mediana das cidades brasileiras do mesmo porte (R$ 379); Florianópolis (R$ 350), Tubarão (R$ 342) e Lages ficaram abaixo.\n\nGasto não é qualidade, e a classificação contábil varia de cidade para cidade. Mas rua calçada, iluminação, limpeza e transporte são o salário indireto de quem trabalha. Para o trabalhismo, a pergunta é também onde o dinheiro chega: nos bairros populares primeiro.\n\nArraste para o lado 👉 e veja a sua cidade.\n\nLeia no link da bio.\n\n📚 Fontes: Tesouro Nacional, Siconfi (Declaração de Contas Anuais 2025, Anexo I-E, despesas liquidadas na função 15 – Urbanismo); IBGE (estimativas da população 2025). Cálculo: Bravo Cidadão.\n\n#BravoEmNúmeros #SantaCatarina #Criciúma #urbanismo #orçamento #trabalhismo #BravoCidadao",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2130-numeros-urbanismo-sc/01-numeros.png",
+              "metadata": {
+                "altText": "Capa Bravo em Números: Chapecó gastou R$ 1.230 por morador com urbanismo em 2025; Lages, R$ 251; Criciúma R$ 675, a 7ª. Mini-gráfico com Chapecó e Criciúma em destaque."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2130-numeros-urbanismo-sc/02-barras.png",
+              "metadata": {
+                "altText": "Ranking em barras do gasto com urbanismo por morador em 2025 nas 14 cidades de SC com mais de 100 mil habitantes, de Chapecó (R$ 1.230) a Lages (R$ 251), com a mediana nacional de R$ 379."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2130-numeros-urbanismo-sc/03-slide.png",
+              "metadata": {
+                "altText": "Slide 3, O que isso mostra: Chapecó gastou 4,9 vezes o valor de Lages; 11 das 14 cidades acima da mediana nacional; Criciúma liquidou R$ 153,5 milhões, 12,1% da despesa."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2130-numeros-urbanismo-sc/04-slide.png",
+              "metadata": {
+                "altText": "Slide 4, O que os dados não dizem: gasto não é qualidade; a classificação contábil varia; é um ano só."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2130-numeros-urbanismo-sc/05-slide.png",
+              "metadata": {
+                "altText": "Slide 5, A leitura trabalhista: cidade é direito; o orçamento deve chegar primeiro aos bairros populares."
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/7f14d7013158b232a20f25ea814df475c08b2732/posts/2026-12-27/2130-numeros-urbanismo-sc/06-fecho.png",
+              "metadata": {
+                "altText": "Fecho: Veja a sua cidade. Fontes: Siconfi, DCA 2025, função 15 – Urbanismo; IBGE, população 2025. Leia no link da bio."
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
             "shouldShareToFeed": true
           }
         }
