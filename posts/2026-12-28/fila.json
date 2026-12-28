@@ -1,6 +1,6 @@
 {
  "data": "2026-12-28",
- "atualizado": "2026-12-28T06:52:47-03:00",
+ "atualizado": "2026-12-28T06:58:49-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -116,6 +116,86 @@
    }
   },
   {
+   "hora": "12:30",
+   "serie": "conteudo",
+   "assunto": "Notícia: cesta básica sem imposto federal (CBS zero) a partir de 1º/1/2027 — LC 214/2025",
+   "status": "agendado",
+   "buffer_id": "6b323298292e10551fcd9e53",
+   "site_post_id": null,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-28T12:30:00-03:00",
+    "text": "Em 4 dias, arroz, feijão, carne e pão ficam sem imposto federal. 🛒\n\nA partir de 1º de janeiro de 2027, a reforma tributária (Lei Complementar 214/2025) começa a valer: entra a CBS, saem PIS e Cofins, e os alimentos da Cesta Básica Nacional passam a ter alíquota zero. A regra vale para todos os consumidores, sem cadastro.\n\nFamílias do CadÚnico com renda de até meio salário mínimo por pessoa ainda terão cashback: 100% da CBS no botijão de gás e nas contas de luz, água e telecomunicações, e 20% nas demais compras.\n\nMas atenção: o ICMS dos estados continua e só sai aos poucos, até 2033. E o desconto precisa chegar ao preço da gôndola.\n\nImposto sobre comida pesa mais em quem ganha menos. Tirá-lo da mesa é justiça tributária. O próximo passo é cobrar de quem tem mais.\n\nArraste para o lado 👉\n\nO desconto vai chegar ao preço no seu mercado? Conta nos comentários.\n\n📚 Fontes: Lei Complementar nº 214/2025; Contábeis (27/11/2026); Aqui/Estado de Minas (27/11/2026).\n\n#reformatributaria #cestabasica #justicatributaria #trabalhismo #PDT #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1230-cesta-basica-sem-imposto-2027/01-noticia.png",
+       "metadata": {
+        "altText": "Capa Análise do dia: em 1º de janeiro, arroz, feijão, carne e pão ficam sem imposto federal, com a CBS zerada na Cesta Básica Nacional."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1230-cesta-basica-sem-imposto-2027/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O que muda em 2027: começa a CBS, acabam PIS e Cofins, o IPI cai a zero e a cesta básica, remédios e itens de saúde menstrual têm alíquota zero."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1230-cesta-basica-sem-imposto-2027/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, Na lista: arroz, feijão, massas, carnes, peixes, leite, queijos, farinhas, óleo, açúcar, café, pão francês, ovos, frutas, verduras e legumes."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1230-cesta-basica-sem-imposto-2027/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, Cashback: famílias do CadÚnico com até meio salário mínimo por pessoa recebem de volta 100% da CBS no gás e nas contas básicas e 20% nas demais compras."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1230-cesta-basica-sem-imposto-2027/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, O que falta: ICMS e ISS continuam e saem aos poucos; o IBS sobe até 2032 e o novo modelo vale por inteiro em 2033."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1230-cesta-basica-sem-imposto-2027/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, A leitura trabalhista: imposto sobre comida pesa mais em quem ganha menos; o próximo passo é cobrar de quem tem renda alta e fiscalizar o preço."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1230-cesta-basica-sem-imposto-2027/07-fecho.png",
+       "metadata": {
+        "altText": "Slide final: Comida sem imposto é direito de quem trabalha. Fontes: LC 214/2025, Contábeis e Aqui/Estado de Minas."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
    "hora": "14:30",
    "serie": "reel-corte",
    "assunto": "Brizola: o exílio e 1964",
@@ -182,6 +262,86 @@
    }
   },
   {
+   "hora": "17:30",
+   "serie": "memoria",
+   "assunto": "Memória de Criciúma: as casas que guardam a cidade — patrimônio tombado (Museu Augusto Casagrande, Vô Justi, Bellunesi, Casa Londres) e patrimônio do trabalho — foto Museu Augusto Casagrande 1979",
+   "status": "agendado",
+   "buffer_id": "6b3232acdb0813d082c17ea7",
+   "site_post_id": null,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-28T17:30:00-03:00",
+    "text": "As casas que guardam Criciúma. 🏛️\n\nO Casarão de 1920, onde viveram os imigrantes Augusto Casagrande e Cecília Darós com seus 15 filhos, foi doado à cidade em 1980, no centenário, e virou o Museu Histórico e Geográfico Augusto Casagrande, com 1,3 mil itens da nossa história.\n\nA Casa do Vô Justi (1934), a casa da Associação Bellunesi no Morro Albino (anos 1930), a Casa Londres e a Casa da Cultura Neusa Nunes Vieira, na Praça Nereu Ramos, foram tombadas por decretos municipais de 2003.\n\nE o patrimônio também é do trabalho: a Praça do Trabalhador ocupa a área da antiga Mina Congonhas, na Próspera; a Chaminé lembra a primeira usina elétrica da cidade; e o Memorial Casa do Agente Ferroviário guarda a memória da ferrovia do carvão.\n\nMemória da cidade é memória de quem plantou, cavou e transportou. 💪\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Prefeitura de Criciúma, Viva Criciúma – Patrimônio Histórico.\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #patrimoniohistorico #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1730-criciuma-casas-patrimonio/01-memoria.png",
+       "metadata": {
+        "altText": "Capa Memória de Criciúma com foto em preto e branco do Museu Augusto Casagrande, um casarão de dois andares, em 1979. Título: As casas que guardam Criciúma."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1730-criciuma-casas-patrimonio/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O Casarão: construído em 1920, foi a casa de Augusto Casagrande e Cecília Darós; doado em 1980, virou museu com 1,3 mil itens."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1730-criciuma-casas-patrimonio/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, Tombados: Casa do Vô Justi, Casa da Associação Bellunesi, Casa Londres e Casa da Cultura Neusa Nunes Vieira, tombadas por decretos de 2003."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1730-criciuma-casas-patrimonio/04-foto.png",
+       "metadata": {
+        "altText": "Slide 4, foto da antiga casa da Associação Bellunesi, no Morro Albino, na década de 1990, com árvores em frente. Acervo Fototeca Viva Criciúma."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1730-criciuma-casas-patrimonio/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, O patrimônio do trabalho: Praça do Trabalhador na área da Mina Congonhas, Chaminé da Próspera e Memorial Casa do Agente Ferroviário."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1730-criciuma-casas-patrimonio/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, Por que importa: memória da cidade é memória de quem trabalhou; cuidar do patrimônio é política pública."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/1730-criciuma-casas-patrimonio/07-fecho.png",
+       "metadata": {
+        "altText": "Slide final: Conheça, visite e defenda o patrimônio de Criciúma. Fonte: Viva Criciúma; fotos: Fototeca Viva Criciúma."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
    "hora": "19:00",
    "serie": "reel-corte",
    "assunto": "(sem corte disponível)",
@@ -192,6 +352,86 @@
    "post": null
   },
   {
+   "hora": "20:00",
+   "serie": "conteudo",
+   "assunto": "Citação: Tijolaço de Brizola \"Ao povo brasileiro (V) – O fim de uma época\", 31/12/1988 (FLB-AP)",
+   "status": "agendado",
+   "buffer_id": "6b3232be71989f39880fc2b4",
+   "site_post_id": null,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-28T20:00:00-03:00",
+    "text": "\"O atual sistema econômico é um tecido podre. Não suporta, como até aqui, novos remendos.\"\n\nNo último dia de 1988, Leonel Brizola publicou o Tijolaço \"Ao povo brasileiro (V) – O fim de uma época\". Saudava os companheiros do PDT que assumiriam as prefeituras no dia seguinte e fazia um balanço duro do país: \"Mais empobrecimento geral e mais acumulação de riquezas nas mãos de uma minoria? Mais dívida externa e juros ainda maiores?\"\n\nPara Brizola, \"só haverá desenvolvimento econômico se houver um povo desenvolvido\". E 1989, ano do centenário da República, seria a chance de construir \"a verdadeira República, sonhada em 1889, democrática e impregnada de Justiça Social\".\n\nUma mensagem de fim de ano que segue atual. ✊\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Leonel Brizola, Tijolaço \"Ao povo brasileiro (V) – O fim de uma época\", 31/12/1988, em Tijolaços 2 (1987-1991), Biblioteca da Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP).\n\n#Brizola #Tijolaço #trabalhismo #PDT #soberania #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2000-brizola-tijolaco-fim-de-uma-epoca-1988/01-citacao.png",
+       "metadata": {
+        "altText": "Capa citação de Leonel Brizola, Tijolaço de 31/12/1988: o atual sistema econômico é um tecido podre e não suporta novos remendos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2000-brizola-tijolaco-fim-de-uma-epoca-1988/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O contexto: no último dia de 1988, Brizola publicou o Tijolaço O fim de uma época, saudando os eleitos do PDT que assumiriam as prefeituras."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2000-brizola-tijolaco-fim-de-uma-epoca-1988/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, trecho: esta passagem de ano não é como as anteriores; respira-se um clima de insatisfação e de apreensões."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2000-brizola-tijolaco-fim-de-uma-epoca-1988/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, trecho: mais empobrecimento e acumulação de riquezas nas mãos de uma minoria; é urgente remover a crosta de interesses e cumplicidades."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2000-brizola-tijolaco-fim-de-uma-epoca-1988/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, trecho: só haverá desenvolvimento econômico se houver um povo desenvolvido."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2000-brizola-tijolaco-fim-de-uma-epoca-1988/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, Há um século: Brizola comparava o momento ao fim da escravidão e esperava a verdadeira República, impregnada de Justiça Social."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2000-brizola-tijolaco-fim-de-uma-epoca-1988/07-fecho.png",
+       "metadata": {
+        "altText": "Slide final: Um ano novo se faz com o povo no centro. Fonte: Tijolaços 2, FLB-AP."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
    "hora": "21:00",
    "serie": "reel-corte",
    "assunto": "(sem corte disponível)",
@@ -200,6 +440,78 @@
    "site_post_id": null,
    "obs": "estoque de cortes aprovados esgotado",
    "post": null
+  },
+  {
+   "hora": "21:30",
+   "serie": "numeros",
+   "assunto": "Bravo em Números: gasto estadual com a função Trabalho por morador, SC x estados (Siconfi, DCA 2025), mediana R$ 6,17",
+   "status": "agendado",
+   "buffer_id": "6b3232d171989f39880fc435",
+   "site_post_id": null,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-28T21:30:00-03:00",
+    "text": "SC gastou R$ 3,98 por morador com a função Trabalho em 2025. A mediana dos estados foi R$ 6,17. 📊\n\nO governo catarinense liquidou R$ 30,9 milhões em emprego, qualificação, fomento e relações de trabalho: 16º lugar entre os 26 estados e o DF. No Sul, o Rio Grande do Sul gastou R$ 10,45 por morador e o Paraná, R$ 4,54.\n\nAo mesmo tempo, SC tem o menor desemprego do país: 2,2% no 3º trimestre de 2026, contra 5,2% no Brasil (PNAD Contínua). Ressalvas: seguro-desemprego e abono são federais e não entram na conta, e cada estado classifica seus programas de um jeito.\n\nNa leitura trabalhista, pleno emprego não dispensa política de trabalho: qualificação, intermediação de vagas e combate à informalidade são tarefas do Estado.\n\nArraste para o lado 👉 e veja o seu estado.\n\nLeia no link da bio.\n\n📚 Fontes: Tesouro Nacional, Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (Siconfi), Declaração de Contas Anuais 2025, Anexo I-E, função 11 – Trabalho (despesas liquidadas); IBGE, estimativas da população 2025; IBGE, Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua). Cálculo: Bravo Cidadão.\n\n#BravoEmNúmeros #SantaCatarina #trabalho #emprego #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2130-numeros-funcao-trabalho-estados/01-numeros.png",
+       "metadata": {
+        "altText": "Capa Bravo em Números: SC gastou R$ 3,98 por morador com a função Trabalho em 2025; a mediana dos estados foi R$ 6,17. Mini-gráfico de barras com SC destacada."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2130-numeros-funcao-trabalho-estados/02-barras.png",
+       "metadata": {
+        "altText": "Slide 2, gráfico de barras: gasto estadual com a função Trabalho por morador em 2025, de Roraima, R$ 160,10, a Amazonas, R$ 0,31; Santa Catarina, R$ 3,98, em 16º, abaixo da mediana de R$ 6,17."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2130-numeros-funcao-trabalho-estados/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, O que isso mostra: SC liquidou R$ 30,9 milhões; RS gastou R$ 10,45 e PR R$ 4,54 por morador; SC tem o menor desemprego do país, 2,2%."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2130-numeros-funcao-trabalho-estados/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, O que os dados não dizem: seguro-desemprego e abono são federais; a classificação varia entre estados; o valor não mede resultado."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2130-numeros-funcao-trabalho-estados/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, A leitura trabalhista: pleno emprego não dispensa política de trabalho."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/e58e30cf694385e950b49bd4837eed1c207dbf52/posts/2026-12-28/2130-numeros-funcao-trabalho-estados/06-fecho.png",
+       "metadata": {
+        "altText": "Slide final: Veja a tabela completa no site. Fontes: Siconfi DCA 2025, IBGE e PNAD Contínua."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
   }
  ]
 }
