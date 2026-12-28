@@ -1,0 +1,125 @@
+{
+ "data": "2026-12-28",
+ "atualizado": "2026-12-28T06:47:40-03:00",
+ "posts": [
+  {
+   "hora": "11:00",
+   "serie": "reel-corte",
+   "assunto": "Brizola: radical na educação",
+   "status": "agendado",
+   "buffer_id": "6b32302d292e10551fccdd65",
+   "site_post_id": null,
+   "obs": "corte brizola-mp-radical-educacao; vídeo na biblioteca do site",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-28T11:00:00-03:00",
+    "text": "\"Nesse sentido eu sou radical.\"\n\nBrizola, no curso Brasil: Memória Política, em Campinas: a chave do desenvolvimento é o ser humano, e ela passa pela educação.\n\nVocê concorda?\n\n📺 Fonte: curso Brasil: Memória Política, Campinas\n#Brizola #trabalhismo #PDT #BravoCidadao #educacao",
+    "assets": [
+     {
+      "video": {
+       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-28-1100-brizola-mp-radical-educacao.mp4",
+       "metadata": {
+        "title": "Brizola: radical na educação",
+        "thumbnailOffset": 1500
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "14:30",
+   "serie": "reel-corte",
+   "assunto": "Brizola: o exílio e 1964",
+   "status": "agendado",
+   "buffer_id": "6b3230375e47106afe5d3cee",
+   "site_post_id": null,
+   "obs": "corte brizola-mp-faria-de-novo; vídeo na biblioteca do site",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-28T14:30:00-03:00",
+    "text": "\"Se eu tivesse que proceder e fazer tudo de novo que eu fiz em 1964, eu faria\"\n\nBrizola, no curso Brasil: Memória Política, em Campinas, sobre o exílio depois do golpe.\n\nVocê concorda?\n\n📺 Fonte: curso Brasil: Memória Política, Campinas\n#Brizola #trabalhismo #PDT #BravoCidadao #1964 #exilio",
+    "assets": [
+     {
+      "video": {
+       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-28-1430-brizola-mp-faria-de-novo.mp4",
+       "metadata": {
+        "title": "Brizola: o exílio e 1964",
+        "thumbnailOffset": 1500
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "16:30",
+   "serie": "reel-corte",
+   "assunto": "Brizola: as escolas militares já são CIEPs",
+   "status": "agendado",
+   "buffer_id": "6b323037566862e1b5bd2353",
+   "site_post_id": null,
+   "obs": "corte brizola-mp-cieps-militares; vídeo na biblioteca do site",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-28T16:30:00-03:00",
+    "text": "\"Os militares há muito tempo que têm CIEPs.\"\n\nBrizola, no curso Brasil: Memória Política, em Campinas: escolas militares e seminários já funcionavam em tempo integral, com alimentação e assistência.\n\nVocê concorda?\n\n📺 Fonte: curso Brasil: Memória Política, Campinas\n#Brizola #trabalhismo #PDT #BravoCidadao #CIEP #educacaointegral",
+    "assets": [
+     {
+      "video": {
+       "url": "https://bravocidadao.com.br/wp-content/uploads/2026/12/reel-2026-12-28-1630-brizola-mp-cieps-militares.mp4",
+       "metadata": {
+        "title": "Brizola: as escolas militares já são CIEPs",
+        "thumbnailOffset": 1500
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "19:00",
+   "serie": "reel-corte",
+   "assunto": "(sem corte disponível)",
+   "status": "sem_corte",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "estoque de cortes aprovados esgotado",
+   "post": null
+  },
+  {
+   "hora": "21:00",
+   "serie": "reel-corte",
+   "assunto": "(sem corte disponível)",
+   "status": "sem_corte",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "estoque de cortes aprovados esgotado",
+   "post": null
+  }
+ ]
+}
