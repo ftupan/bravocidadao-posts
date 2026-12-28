@@ -7,7 +7,7 @@ posts.json = lista de objetos, cada um com "tipo" e os campos do modelo:
   data:     dia (ex. "1º de maio"), ano, titulo, texto
   artigo:   secao, titulo, autor, imagem (URL ou caminho, opcional)
   numeros:  rotulo, titulo (manchete com o número), texto, itens [{valor, destaque}] — capa da série Bravo em Números (mini-gráfico)
-  barras:   rotulo, titulo, subtitulo, itens [{nome, valor, destaque?, referencia?}], formato (reais|pct|dec1|int), fonte, pagina
+  barras:   rotulo, titulo, subtitulo, itens [{nome, valor, destaque?, referencia?}], formato (reais|reais2|pct|dec1|int), fonte, pagina
   memoria:  titulo, imagem (caminho/URL), data, credito, ajuste (contain|cover), serie (default "Memória de Criciúma") — capa com foto de arquivo
   foto:     imagem, legenda, credito, rotulo, pagina, ajuste (contain padrão | cover) — slide interno com foto
   noticia:  manchete, fonte, comentario
@@ -125,6 +125,7 @@ def foto(p):
 
 def _fmt(v, formato):
     if formato == "reais": return "R$\u00a0" + f"{v:,.0f}".replace(",", ".")
+    if formato == "reais2": return "R$\u00a0" + f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
     if formato == "pct": return f"{v:.1f}%".replace(".", ",")
     if formato == "dec1": return f"{v:.1f}".replace(".", ",")
     return f"{v:,.0f}".replace(",", ".")

@@ -1,7 +1,87 @@
 {
  "data": "2026-12-28",
- "atualizado": "2026-12-28T06:47:40-03:00",
+ "atualizado": "2026-12-28T06:52:47-03:00",
  "posts": [
+  {
+   "hora": "09:00",
+   "serie": "conteudo",
+   "assunto": "Data: Francisco Julião parte para o exílio (28/12/1965), 61 anos — Memórias Trabalhistas (FLB-AP)",
+   "status": "agendado",
+   "buffer_id": "6b32313e1ba997d5163c9141",
+   "site_post_id": 1127,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-28T09:00:00-03:00",
+    "text": "Há 61 anos, o líder das Ligas Camponesas partia para o exílio. 🌾\n\nEm 28 de dezembro de 1965, Francisco Julião deixou o Brasil rumo ao México. Cassado em abril de 1964, na mesma lista de Brizola, foi preso em junho, passou 40 dias em cela solitária e só saiu por habeas corpus em setembro de 1965.\n\nFilho de senhores de engenho, Julião escolheu o lado do camponês. Defendeu os foreiros do Engenho Galileia, onde em 1955 nasceu a Primeira Liga: 110 famílias que queriam uma escola e caixões para as crianças que morriam. Denunciou o \"cambão\", o dia de trabalho dado de graça ao dono da terra.\n\nVoltou com a anistia, em 1979, e reencontrou o trabalhismo de Brizola. A bandeira da terra para quem nela trabalha continua atual.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Memórias Trabalhistas – Francisco Julião (PDT / Biblioteca da Fundação Leonel Brizola – Alberto Pasqualini, FLB-AP).\n\n#FranciscoJuliao #LigasCamponesas #reformaagraria #trabalhismo #PDT #Brizola #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/79c5716f576c9c0a62b646f9779ce8fc67f58a4f/posts/2026-12-28/0900-juliao-exilio-1965/01-data.png",
+       "metadata": {
+        "altText": "Capa Neste dia: 28 de dezembro de 1965. Há 61 anos, Francisco Julião, o líder das Ligas Camponesas, partia para o exílio no México."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/79c5716f576c9c0a62b646f9779ce8fc67f58a4f/posts/2026-12-28/0900-juliao-exilio-1965/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, Quem foi: Francisco Julião, de família de senhores de engenho, foi advogado dos camponeses de 1940 a 1955 e deputado estadual pelo PSB em Pernambuco."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/79c5716f576c9c0a62b646f9779ce8fc67f58a4f/posts/2026-12-28/0900-juliao-exilio-1965/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, O Engenho Galileia: em 1º de janeiro de 1955 nasceu a Primeira Liga, de 110 famílias, que queria fundar uma escola e comprar caixões para as crianças."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/79c5716f576c9c0a62b646f9779ce8fc67f58a4f/posts/2026-12-28/0900-juliao-exilio-1965/04-citacao.png",
+       "metadata": {
+        "altText": "Slide 4, citação de Francisco Julião: a palavra cambão designa o dia de trabalho que o foreiro dá ao senhor da terra sem receber nada em troca."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/79c5716f576c9c0a62b646f9779ce8fc67f58a4f/posts/2026-12-28/0900-juliao-exilio-1965/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, 1964: Julião ficou na Câmara contra a deposição de Jango, foi cassado, preso em junho de 1964, solto em setembro de 1965 e partiu para o México em 28 de dezembro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/79c5716f576c9c0a62b646f9779ce8fc67f58a4f/posts/2026-12-28/0900-juliao-exilio-1965/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, A volta: Julião participou do encontro de Lisboa com Brizola em 1979, voltou com a anistia e morreu em 1999; as Ligas inspiraram o MST."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/79c5716f576c9c0a62b646f9779ce8fc67f58a4f/posts/2026-12-28/0900-juliao-exilio-1965/07-fecho.png",
+       "metadata": {
+        "altText": "Slide final: Terra para quem nela trabalha. Fonte: Memórias Trabalhistas – Francisco Julião, FLB-AP. Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
   {
    "hora": "11:00",
    "serie": "reel-corte",
