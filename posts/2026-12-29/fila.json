@@ -1,6 +1,6 @@
 {
  "data": "2026-12-29",
- "atualizado": "2026-12-29T07:02:17-03:00",
+ "atualizado": "2026-12-29T07:05:00-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -99,6 +99,86 @@
    "site_post_id": null,
    "obs": "Nenhum corte com status disponivel em cortes-aprovados/ (estoque 0)",
    "post": null
+  },
+  {
+   "hora": "12:30",
+   "serie": "conteudo",
+   "assunto": "Notícia: salário mínimo de R$ 1.743 em 2027 (+7,53%, decreto no DOU; Agência Senado e DGABC, 28/12) x mínimo necessário DIEESE",
+   "status": "agendado",
+   "buffer_id": "6b3385c97ea0379e2232c783",
+   "site_post_id": 1152,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-29T12:30:00-03:00",
+    "text": "Salário mínimo será de R$ 1.743 em 2027: R$ 122 a mais, alta de 7,53%. 💰\n\nO decreto foi publicado no Diário Oficial e vale a partir de 1º de janeiro, como noticiaram a Agência Senado e o Diário do Grande ABC. A conta: inflação pelo INPC (4,89%) mais ganho real, que desde o ajuste fiscal de 2024 tem teto de 2,5% ao ano.\n\nO novo valor mexe com salários, aposentadorias e pensões do INSS no piso, BPC, seguro-desemprego e abono salarial.\n\nMas a distância segue grande: pelo DIEESE, o salário mínimo necessário para uma família de quatro pessoas era de R$ 8.556,34 em novembro, 4,9 vezes o novo piso.\n\nO mínimo é obra do trabalhismo: criado por Vargas em 1940 e defendido por Jango, que propôs o reajuste de 100% em 1954. Ganho real é conquista; o teto não pode virar regra eterna.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Agência Senado e Diário do Grande ABC (28/12/2026); DIEESE, Pesquisa Nacional da Cesta Básica de Alimentos e salário mínimo necessário (nov/2026).\n\n#saláriomínimo #trabalhismo #CLT #DIEESE #direitostrabalhistas #PDT #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/ccd54090a0cd12faef5efa67f1cdc6281649b944/posts/2026-12-29/1230-salario-minimo-2027/01-noticia.png",
+       "metadata": {
+        "altText": "Capa notícia: salário mínimo sobe para R$ 1.743 em 2027, alta de 7,53%; fonte Agência Senado e Diário do Grande ABC; comentário sobre o mínimo necessário do DIEESE."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/ccd54090a0cd12faef5efa67f1cdc6281649b944/posts/2026-12-29/1230-salario-minimo-2027/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O fato: de R$ 1.621 para R$ 1.743 a partir de 1º de janeiro, aumento de R$ 122; diferença no pagamento de fevereiro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/ccd54090a0cd12faef5efa67f1cdc6281649b944/posts/2026-12-29/1230-salario-minimo-2027/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, A regra: INPC de 4,89% mais ganho real, com teto de 2,5% ao ano desde o ajuste fiscal de 2024."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/ccd54090a0cd12faef5efa67f1cdc6281649b944/posts/2026-12-29/1230-salario-minimo-2027/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, Quem sente no bolso: trabalhadores no piso, aposentados do INSS, BPC, seguro-desemprego, abono salarial e contribuição do MEI."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/ccd54090a0cd12faef5efa67f1cdc6281649b944/posts/2026-12-29/1230-salario-minimo-2027/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, O tamanho da distância: salário mínimo necessário do DIEESE de R$ 8.556,34 em novembro de 2026, 4,9 vezes o novo mínimo."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/ccd54090a0cd12faef5efa67f1cdc6281649b944/posts/2026-12-29/1230-salario-minimo-2027/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, A leitura trabalhista: o mínimo foi criado por Vargas em 1940 e defendido por Jango em 1954; o teto de 2,5% não pode virar âncora permanente."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/ccd54090a0cd12faef5efa67f1cdc6281649b944/posts/2026-12-29/1230-salario-minimo-2027/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Salário digno é direito, com as fontes e a chamada Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
   },
   {
    "hora": "14:30",
