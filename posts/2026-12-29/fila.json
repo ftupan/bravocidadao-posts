@@ -1,6 +1,6 @@
 {
  "data": "2026-12-29",
- "atualizado": "2026-12-29T06:55:30-03:00",
+ "atualizado": "2026-12-29T06:58:38-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -119,6 +119,86 @@
    "site_post_id": null,
    "obs": "Nenhum corte com status disponivel em cortes-aprovados/ (estoque 0)",
    "post": null
+  },
+  {
+   "hora": "17:30",
+   "serie": "memoria",
+   "assunto": "Memória de Criciúma: 80 anos do Monumento ao Mineiro (29/12/1946), modelo Manoel Costa, e a crise do carvão do pós-guerra — fotos Fototeca 985 e 984",
+   "status": "agendado",
+   "buffer_id": "6b33844a5a6ad1030a3b9b31",
+   "site_post_id": 1147,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-29T17:30:00-03:00",
+    "text": "Há 80 anos, Criciúma erguia um monumento \"aos homens do carvão\". ⛏️\n\nEm 29 de dezembro de 1946, foi inaugurado na Praça Nereu Ramos o Monumento ao Mineiro. A inscrição dizia: \"Cresciuma aos homens do carvão – 1913-1946\", marcando os 33 anos da indústria carbonífera no Sul de SC.\n\nO mineiro de bronze tem rosto e nome: o modelo foi Manoel Costa, operário da Companhia Brasileira Carbonífera Araranguá (CBCA). Hoje a estátua está na Avenida Getúlio Vargas.\n\nA homenagem veio num momento de crise: com o fim da guerra, o carvão perdia mercado, e nas negociações da \"Batalha do Carvão\" (1947 e 1949) os donos das minas misturavam soberania com ataques à legislação trabalhista. Em 1949, cerca de 4 mil dos 10 mil operários das minas já tinham sido dispensados.\n\nO bronze não paga o pão. Os direitos vieram com o sindicato e a força do trabalhismo do PTB na Cidade do Carvão. Oitenta anos depois, a melhor homenagem é lembrar essas lutas.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Prefeitura de Criciúma, portal Viva Criciúma (Patrimônio Histórico: Monumento ao Mineiro); Gustavo Perez Lemos, Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964 (UFSC, 2008).\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #mineiros #carvão #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4964a8f5a1fa423ec91f8ee9f0604d995216ff3d/posts/2026-12-29/1730-criciuma-monumento-ao-mineiro-80-anos/01-memoria.png",
+       "metadata": {
+        "altText": "Capa Memória de Criciúma: foto do Monumento ao Mineiro, 1948–1949, com a inscrição Cresciuma aos homens do carvão 1913-1946; título: Há 80 anos, Criciúma erguia um monumento aos homens do carvão."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4964a8f5a1fa423ec91f8ee9f0604d995216ff3d/posts/2026-12-29/1730-criciuma-monumento-ao-mineiro-80-anos/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, Há 80 anos: o Monumento ao Mineiro foi inaugurado em 29/12/1946 na Praça Nereu Ramos, marcando os 33 anos da indústria carbonífera; hoje está na Avenida Getúlio Vargas."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4964a8f5a1fa423ec91f8ee9f0604d995216ff3d/posts/2026-12-29/1730-criciuma-monumento-ao-mineiro-80-anos/03-foto.png",
+       "metadata": {
+        "altText": "Slide 3, foto: Sr. Manoel Costa, operário da CBCA e modelo da escultura, ao lado do mineiro de bronze. Acervo Fototeca Viva Criciúma."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4964a8f5a1fa423ec91f8ee9f0604d995216ff3d/posts/2026-12-29/1730-criciuma-monumento-ao-mineiro-80-anos/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, O carvão em 1946: onze anos de crescimento até 1949, quando SC respondia por 52,88% do carvão do país; depois veio a crise e cerca de 4 mil de 10 mil operários foram dispensados."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4964a8f5a1fa423ec91f8ee9f0604d995216ff3d/posts/2026-12-29/1730-criciuma-monumento-ao-mineiro-80-anos/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, A Batalha do Carvão: nas negociações de 1947 e 1949, discursos de soberania nacional misturados a tentativas de ataque à legislação trabalhista."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4964a8f5a1fa423ec91f8ee9f0604d995216ff3d/posts/2026-12-29/1730-criciuma-monumento-ao-mineiro-80-anos/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, Da homenagem aos direitos: o bronze não paga o pão; com o sindicato e o trabalhismo do PTB, os mineiros conquistaram direitos."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4964a8f5a1fa423ec91f8ee9f0604d995216ff3d/posts/2026-12-29/1730-criciuma-monumento-ao-mineiro-80-anos/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Aos homens do carvão, com as fontes (portal Viva Criciúma e Gustavo Perez Lemos, UFSC 2008) e a chamada Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
   },
   {
    "hora": "19:00",
