@@ -1,6 +1,6 @@
 {
  "data": "2026-12-29",
- "atualizado": "2026-12-29T06:58:38-03:00",
+ "atualizado": "2026-12-29T07:02:17-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -219,6 +219,78 @@
    "site_post_id": null,
    "obs": "Nenhum corte com status disponivel em cortes-aprovados/ (estoque 0)",
    "post": null
+  },
+  {
+   "hora": "21:30",
+   "serie": "numeros",
+   "assunto": "Bravo em Números: Ideb 2025 anos iniciais, rede pública, 12 cidades da AMREC x SC (6,5) e Brasil (6,1) — INEP",
+   "status": "agendado",
+   "buffer_id": "6b338525f01cea63a0efe89d",
+   "site_post_id": 1150,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-29T21:30:00-03:00",
+    "text": "Treviso tirou 7,2 no Ideb 2025 da rede pública (1º ao 5º ano), a maior nota da região de Criciúma. Criciúma ficou com 6,7. 📊\n\nAs 12 cidades da AMREC superaram a média nacional da rede pública (6,1), e 11 ficaram no nível de Santa Catarina (6,5) ou acima. De 2023 para 2025, 11 melhoraram: Balneário Rincão saltou de 5,8 para 6,8. Só Cocal do Sul recuou (7,0 → 6,6).\n\nRessalvas: o Ideb mede aprovação e nota do Saeb, não tudo o que uma escola faz; e em cidades pequenas a nota oscila bastante.\n\nNa leitura trabalhista, a escola pública avançou e merece o próximo passo: educação integral, como nos CIEPs de Brizola e Darcy, com professor valorizado.\n\nArraste para o lado 👉 e veja a sua cidade.\n\nLeia no link da bio.\n\n📚 Fontes: INEP, Índice de Desenvolvimento da Educação Básica (Ideb) 2025, resultados por município, UF e Brasil (anos iniciais, rede pública). Cálculo do ranking: Bravo Cidadão.\n\n#BravoEmNúmeros #SantaCatarina #Criciúma #Ideb #educação #escolapública #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2e62e33b67702fc3a4414be939c61822cea72f2f/posts/2026-12-29/2130-numeros-ideb-anos-iniciais-amrec/01-numeros.png",
+       "metadata": {
+        "altText": "Capa Bravo em Números: Treviso lidera o Ideb 2025 da rede pública na AMREC, 7,2; Criciúma tem 6,7; média de SC 6,5 e do Brasil 6,1. Mini-gráfico de barras com Criciúma destacada."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2e62e33b67702fc3a4414be939c61822cea72f2f/posts/2026-12-29/2130-numeros-ideb-anos-iniciais-amrec/02-barras.png",
+       "metadata": {
+        "altText": "Slide 2, gráfico de barras: Ideb 2025 anos iniciais na rede pública das 12 cidades da AMREC, de Treviso, 7,2, a Lauro Müller, 6,4; Criciúma 6,7 em destaque; Santa Catarina 6,5 e Brasil 6,1 como referência."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2e62e33b67702fc3a4414be939c61822cea72f2f/posts/2026-12-29/2130-numeros-ideb-anos-iniciais-amrec/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, O que isso mostra: todas as 12 cidades acima da média nacional; 11 subiram de 2023 para 2025; Criciúma foi de 4,4 em 2005 a 6,7 em 2025."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2e62e33b67702fc3a4414be939c61822cea72f2f/posts/2026-12-29/2130-numeros-ideb-anos-iniciais-amrec/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, O que os dados não dizem: o Ideb combina aprovação e nota do Saeb; em cidades pequenas a nota oscila; rede pública soma municipal e estadual."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2e62e33b67702fc3a4414be939c61822cea72f2f/posts/2026-12-29/2130-numeros-ideb-anos-iniciais-amrec/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, A leitura trabalhista: escola pública é direito, não favor; o próximo passo é a educação integral dos CIEPs de Brizola e Darcy Ribeiro."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2e62e33b67702fc3a4414be939c61822cea72f2f/posts/2026-12-29/2130-numeros-ideb-anos-iniciais-amrec/06-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Veja a sua cidade, com fonte INEP Ideb 2025 e método, e a chamada Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
   }
  ]
 }
