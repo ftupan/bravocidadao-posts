@@ -1,6 +1,6 @@
 {
  "data": "2026-12-29",
- "atualizado": "2026-12-29T07:05:00-03:00",
+ "atualizado": "2026-12-29T07:12:52-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -289,6 +289,94 @@
    "site_post_id": null,
    "obs": "Post já existia no Buffer para 19:00 de hoje; não criado outro. Estoque de cortes disponíveis: 0",
    "post": null
+  },
+  {
+   "hora": "20:00",
+   "serie": "conteudo",
+   "assunto": "Indicação de leitura: Legados Trabalhistas – Sambódromo 40 anos, Passarela Professor Darcy Ribeiro (FLB-AP/PDT, 2024)",
+   "status": "agendado",
+   "buffer_id": "6b3387a013c76ae0623916e3",
+   "site_post_id": 1154,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-29T20:00:00-03:00",
+    "text": "\"Seria um Maracanã de uma semana.\" Por isso o Sambódromo nasceu também como escola. 🥁📚\n\nIndicação de leitura: a cartilha \"Sambódromo 40 anos – Passarela Professor Darcy Ribeiro\", da coleção Legados Trabalhistas (FLB-AP e PDT, 2024).\n\nEla conta como Brizola, Darcy Ribeiro e Oscar Niemeyer deram ao Carnaval carioca seu primeiro palco permanente, em cerca de quatro meses, a tempo do Carnaval de 1984. E acabaram com o desperdício do monta-desmonta das arquibancadas de ferro.\n\nO melhor está na entrevista de Darcy, em fevereiro de 1984: debaixo das arquibancadas, o governo pôs 260 salas de aula, uma escola para 15 mil crianças. \"É uma escola todo dia, a maior escola que já se teve neste País.\"\n\nTem ainda o boicote da Globo, a transmissão pela Manchete e a ideia de Darcy que ficou para sempre: o desfile em duas noites.\n\nSamba e sala de aula, para o trabalhismo, nunca foram coisas separadas.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Legados Trabalhistas – Sambódromo 40 anos (FLB-AP/PDT, fev. 2024), com entrevista de Darcy Ribeiro ao Jornal Espaço Democrático (10/02/1984), Biblioteca da Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP).\n\n#Sambódromo #Carnaval #DarcyRibeiro #Brizola #Niemeyer #trabalhismo #PDT #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/66a55f3d4613e1399a2f2d3ef9710f3ad07cf668/posts/2026-12-29/2000-leitura-sambodromo-40-anos/01-artigo.png",
+       "metadata": {
+        "altText": "Capa indicação de leitura: Sambódromo 40 anos, a passarela do samba que também era escola, coleção Legados Trabalhistas, FLB-AP e PDT, 2024."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/66a55f3d4613e1399a2f2d3ef9710f3ad07cf668/posts/2026-12-29/2000-leitura-sambodromo-40-anos/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2, O que é: cartilha sobre o primeiro palco permanente do Carnaval carioca, construído no governo Brizola, idealizado por Darcy Ribeiro e projetado por Niemeyer, pronto para o Carnaval de 1984."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/66a55f3d4613e1399a2f2d3ef9710f3ad07cf668/posts/2026-12-29/2000-leitura-sambodromo-40-anos/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3, Por que um sambódromo: valorizar o samba e acabar com o desperdício do monta-desmonta das arquibancadas de ferro, oito meses por ano."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/66a55f3d4613e1399a2f2d3ef9710f3ad07cf668/posts/2026-12-29/2000-leitura-sambodromo-40-anos/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4, trecho de Darcy Ribeiro, fevereiro de 1984: o carnaval é uma semana por ano; seria um Maracanã de uma semana; 260 salas de aula debaixo das arquibancadas para 15 mil crianças."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/66a55f3d4613e1399a2f2d3ef9710f3ad07cf668/posts/2026-12-29/2000-leitura-sambodromo-40-anos/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5, Escola de samba e escola de ensino: é uma escola todo dia, a maior escola que já se teve neste País; escola noturna, bailes e museu do Carnaval."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/66a55f3d4613e1399a2f2d3ef9710f3ad07cf668/posts/2026-12-29/2000-leitura-sambodromo-40-anos/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6, Contra o boicote: oposição da Globo, transmissão pela Manchete em 1984 e o desfile dividido em duas noites, com Portela e Mangueira campeãs."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/66a55f3d4613e1399a2f2d3ef9710f3ad07cf668/posts/2026-12-29/2000-leitura-sambodromo-40-anos/07-slide.png",
+       "metadata": {
+        "altText": "Slide 7, Por que ler: cultura do povo é política pública; samba e sala de aula nunca foram coisas separadas."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/66a55f3d4613e1399a2f2d3ef9710f3ad07cf668/posts/2026-12-29/2000-leitura-sambodromo-40-anos/08-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Samba e escola, com a fonte da cartilha na Biblioteca da FLB-AP e a chamada Leia no link da bio."
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
   },
   {
    "hora": "21:00",
