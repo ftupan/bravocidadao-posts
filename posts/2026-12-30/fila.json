@@ -1,6 +1,6 @@
 {
  "data": "2026-12-30",
- "atualizado": "2026-12-30T06:55:47-03:00",
+ "atualizado": "2026-12-30T07:00:22-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -195,71 +195,79 @@
   {
    "hora": "17:30",
    "serie": "memoria",
-   "assunto": "Memória de Criciúma: a formação étnica dos mineiros do carvão (Lemos 2008, dados de Goularti Filho e Livramento) — fotos Fototeca 976 e 966",
+   "assunto": "Memória de Criciúma: a eleição de 1960 — Lott 7.378 x Jânio 3.746, vilas mineiras, \"bater lata\" e o prefeito Néri Gesuíno da Rosa (PTB) (Lemos 2008) — foto Fototeca 962",
    "status": "agendado",
-   "buffer_id": "6b34d4ee83506ddadd32d8fd",
+   "buffer_id": "6b34d630f4fbbd13cc3e1e12",
    "site_post_id": null,
-   "obs": "",
+   "obs": "Tema trocado: o primeiro rascunho (formação étnica dos mineiros) repetia dados do post de 25/12.",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
     "schedulingType": "automatic",
     "mode": "customScheduled",
     "dueAt": "2026-12-30T17:30:00-03:00",
-    "text": "Quem desceu às minas de Criciúma? Gente de muitos povos. ⛏️\n\nComparando folhas de pagamento das minas Rio América, Rio Salto e Rio Caeté, da Companhia Carbonífera Urussanga, com o Dicionário das Famílias Brasileiras, os pesquisadores Alcides Goularti Filho e Ângela Maria Antunes do Livramento traçaram a origem dos mineiros: 39,6% luso-brasileiros (brancos, africanos e indígenas), 27,3% italianos, 8,3% alemães, 2,7% poloneses e 1,4% espanhóis.\n\nQuanto mais o país pedia carvão, mais o litoral sul-catarinense, de origem predominantemente africana e portuguesa, trocava a pesca e a roça pelo subsolo. Nas minas, todos dividiram as mesmas galerias e os mesmos riscos.\n\nDessa mistura nasceu uma classe operária que se organizou no Sindicato dos Mineiros e deu ao trabalhismo a sua força na Cidade do Carvão.\n\nArraste para o lado 👉 e leia no link da bio.\n\n📚 Fontes: Gustavo Perez Lemos, \"Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964\" (UFSC, 2008), com dados de Goularti Filho e Livramento.\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #mineiros #trabalhismo #BravoCidadao",
+    "text": "Em 1960, Jânio ganhou no Brasil. Na Cidade do Carvão, não. ⛏️\n\nEm 3 de outubro de 1960, Criciúma deu 7.378 votos ao marechal Henrique Lott, nacionalista aliado do trabalhismo, contra 3.746 de Jânio Quadros. João Goulart, candidato a vice, teve ainda cerca de 600 votos a mais que Lott. Nas vilas mineiras, a vitória foi esmagadora: na Mineração de Içara, 336 a 46.\n\nFoi a campanha em que a vila da Mineração respondeu à carreata janista batendo lata e soltando foguetes. \"A gurizada com lata!\", lembrou o militante Adílio da Silveira.\n\nNas mesmas urnas, os trabalhistas, aliados ao PCB e ao PSD, elegeram o prefeito Néri Gesuíno da Rosa, do PTB, que no ano seguinte assinaria a mensagem de Criciúma em defesa da Legalidade.\n\nArraste para o lado 👉 e leia no link da bio.\n\n📚 Fonte: Gustavo Perez Lemos, \"Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964\" (UFSC, 2008), com dados da Tribuna Criciumense (10/10/1960).\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #trabalhismo #PTB #Jango #BravoCidadao",
     "assets": [
      {
       "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2397da3e879d3a26f8e98cd86a51358d9864eca5/posts/2026-12-30/1730-criciuma-mineiros-muitos-povos/01-memoria.png",
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4c9f5b41d28ac426e4651659804de0cfa41c3c0b/posts/2026-12-30/1730-criciuma-eleicao-1960-lott-jango-prefeito-ptb/01-memoria.png",
        "metadata": {
-        "altText": "Capa com foto de arquivo: Foto da Festa das Etnias na Praça Nereu Ramos, com pessoas em trajes típicos — Quem desceu às minas: a mistura de povos que formou os mineiros do carvão"
+        "altText": "Capa com foto de arquivo: Foto antiga do centro de Criciúma, com a praça e uma multidão — 1960: a Cidade do Carvão votou em Lott e Jango e elegeu um prefeito do PTB"
        }
       }
      },
      {
       "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2397da3e879d3a26f8e98cd86a51358d9864eca5/posts/2026-12-30/1730-criciuma-mineiros-muitos-povos/02-slide.png",
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4c9f5b41d28ac426e4651659804de0cfa41c3c0b/posts/2026-12-30/1730-criciuma-eleicao-1960-lott-jango-prefeito-ptb/02-slide.png",
        "metadata": {
-        "altText": "Slide de texto: A pesquisa — A folha de pagamento conta a história — Para saber de onde vinham os mineiros, os pesquisadores Alcides Goularti Filho e Ângela Maria Antunes do Livramento compararam folhas de pagamento das minas com o Dicionário das Famílias Brasileiras. Nas minas Rio América, Rio Salto e Rio Caeté, da Companhia Carbonífera Urussanga, apareceu uma classe operária de muitas origens."
+        "altText": "Slide de texto: A eleição — Jânio ganhou no país. Não em Criciúma. — Em 3 de outubro de 1960, Jânio Quadros venceu a eleição para presidente. Mas não na Cidade do Carvão. Em Criciúma, o marechal Henrique Lott, nacionalista aliado do trabalhismo de Vargas, teve 7.378 votos, quase o dobro dos 3.746 de Jânio. João Goulart, candidato a vice, fez cerca de 600 votos a mais que o marechal."
        }
       }
      },
      {
       "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2397da3e879d3a26f8e98cd86a51358d9864eca5/posts/2026-12-30/1730-criciuma-mineiros-muitos-povos/03-slide.png",
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4c9f5b41d28ac426e4651659804de0cfa41c3c0b/posts/2026-12-30/1730-criciuma-eleicao-1960-lott-jango-prefeito-ptb/03-slide.png",
        "metadata": {
-        "altText": "Slide de texto: As origens — Quem eram os mineiros — Luso-brasileiros: 39,6% (grupo que reúne brancos, africanos e indígenas) Italianos: 27,3% Alemães: 8,3% Poloneses: 2,7% Espanhóis: 1,4% Dados citados por Gustavo Perez Lemos (UFSC, 2008)."
+        "altText": "Slide de texto: Nas vilas mineiras — Lott venceu em todas — Votos para presidente, Lott x Jânio: CBCA: 491 x 164 Próspera: 351 x 135 Mina do Mato: 258 x 106 Boa Vista: 321 x 113 Metropolitana: 357 x 132 União: 227 x 64 Mineração de Içara: 336 x 46"
        }
       }
      },
      {
       "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2397da3e879d3a26f8e98cd86a51358d9864eca5/posts/2026-12-30/1730-criciuma-mineiros-muitos-povos/04-slide.png",
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4c9f5b41d28ac426e4651659804de0cfa41c3c0b/posts/2026-12-30/1730-criciuma-eleicao-1960-lott-jango-prefeito-ptb/04-slide.png",
        "metadata": {
-        "altText": "Slide de texto: Do mar para a mina — O litoral desce ao subsolo — Quanto mais o país pedia carvão, mais luso-brasileiros entravam nas minas. O que acontecia já nos anos 1920 virou padrão: as populações do litoral sul-catarinense, de origem predominantemente africana e portuguesa, deixaram a pesca e a agricultura para reforçar o contingente mineiro."
+        "altText": "Slide de texto: A vila bate lata — Foguete contra a carreata — Na vila da Mineração, um protesto conhecido era bater lata. Quando uma carreata de apoiadores de Jânio chegou para um comício, o udenista Antônio Colonetti passou de jipe e desafiou: “Vamo bate lata agora!”. O militante Adílio da Silveira correu à bodega de Jorge Feliciano, pegou uma caixa de foguetes, e a vila respondeu."
        }
       }
      },
      {
       "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2397da3e879d3a26f8e98cd86a51358d9864eca5/posts/2026-12-30/1730-criciuma-mineiros-muitos-povos/05-foto.png",
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4c9f5b41d28ac426e4651659804de0cfa41c3c0b/posts/2026-12-30/1730-criciuma-eleicao-1960-lott-jango-prefeito-ptb/05-citacao.png",
        "metadata": {
-        "altText": "Foto de arquivo: Foto em preto e branco de quatro mulheres escolhedeiras de carvão diante de um monte de carvão — Trabalho de todos — Escolhedeiras de carvão, décadas de 1940 e 1950: com pequenas picaretas, mulheres separavam à mão as pedras e impurezas do carvão extraído."
+        "altText": "Card de citação: Aquele foguete chamou a atenção. Não levou cinco minutos parece que tava tudo ali, o pessoal. A gurizada com lata! — Adílio Melo da Silveira, militante da vila da Mineração, em entrevista a Gustavo Perez Lemos (2005)"
        }
       }
      },
      {
       "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2397da3e879d3a26f8e98cd86a51358d9864eca5/posts/2026-12-30/1730-criciuma-mineiros-muitos-povos/06-slide.png",
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4c9f5b41d28ac426e4651659804de0cfa41c3c0b/posts/2026-12-30/1730-criciuma-eleicao-1960-lott-jango-prefeito-ptb/06-slide.png",
        "metadata": {
-        "altText": "Slide de texto: Uma só classe — Da mistura nasceu a organização — Descendentes de colonos italianos, alemães e poloneses, de africanos, portugueses e indígenas dividiram as mesmas galerias e os mesmos riscos. Foi essa classe trabalhadora que ergueu o Sindicato dos Mineiros e, nos anos 1950 e 1960, fez do PTB a força do voto operário na Cidade do Carvão. A Festa das Etnias celebra hoje essa diversidade."
+        "altText": "Slide de texto: O prefeito — Néri Gesuíno da Rosa, do PTB — Os trabalhistas, aliados ao PCB e ao PSD, elegeram também o prefeito: Néri Gesuíno da Rosa, natural de Imbituba, havia só sete meses em Criciúma. Seu maior feito até ali era ter reaparelhado a agência do IAPETEC, o instituto que atendia mineiros e ferroviários. Em 1961, na Legalidade, assinou a mensagem de Criciúma em apoio à posse de Jango."
        }
       }
      },
      {
       "image": {
-       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/2397da3e879d3a26f8e98cd86a51358d9864eca5/posts/2026-12-30/1730-criciuma-mineiros-muitos-povos/07-fecho.png",
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4c9f5b41d28ac426e4651659804de0cfa41c3c0b/posts/2026-12-30/1730-criciuma-eleicao-1960-lott-jango-prefeito-ptb/07-slide.png",
        "metadata": {
-        "altText": "Slide final: Criciúma é obra de muitos povos — Fontes: Gustavo Perez Lemos, “Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964” (dissertação, UFSC, 2008), com dados de Goularti Filho e Livramento, “Relações de Trabalho e Formação da Mão-de-Obra Mineira em Santa Catarina”. Fotos: Acervo Fototeca Viva Criciúma / Fundação Cultural de Criciúma. — Leia no link da bio"
+        "altText": "Slide de texto: O que a eleição mostra — A força do trabalhismo — “O caso de Neri é mais sintomático da força eleitoral do partido na cidade”, escreve Lemos: bastava a indicação do PTB. A candidatura nasceu de um acordo com o PSD, e houve tensões com a esquerda sindical, que o autor também registra. Mas a mensagem das urnas foi clara: a Cidade do Carvão era trabalhista."
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/4c9f5b41d28ac426e4651659804de0cfa41c3c0b/posts/2026-12-30/1730-criciuma-eleicao-1960-lott-jango-prefeito-ptb/08-fecho.png",
+       "metadata": {
+        "altText": "Slide final: Voto operário, voto trabalhista — Fonte: Gustavo Perez Lemos, “Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964” (dissertação, UFSC, 2008), com dados da Tribuna Criciumense (10/10/1960) e entrevistas de Adílio Melo da Silveira e Néri Gesuíno da Rosa. Foto: Acervo Fototeca Viva Criciúma / Fundação Cultural de Criciúma. — Leia no link da bio"
        }
       }
      }
