@@ -1,6 +1,6 @@
 {
  "data": "2026-12-30",
- "atualizado": "2026-12-30T07:00:22-03:00",
+ "atualizado": "2026-12-30T07:03:43-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -8,7 +8,7 @@
    "assunto": "Data: Plano Trienal de Jango e Celso Furtado (30/12/1962), 64 anos — Caó (FLB-AP) e Brava Gente 60 anos do golpe (FLB-AP)",
    "status": "agendado",
    "buffer_id": "6b34d4bf929979eff7b67a40",
-   "site_post_id": null,
+   "site_post_id": 1168,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -98,7 +98,7 @@
    "assunto": "Notícia: PNAD Contínua set-nov/2026 — desemprego de 5,0%, recorde, e informalidade de 37,4% (IBGE, 29/12) + jornada de 42h",
    "status": "agendado",
    "buffer_id": "6b34d4d5f4fbbd13cc3dc00f",
-   "site_post_id": null,
+   "site_post_id": 1169,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -198,7 +198,7 @@
    "assunto": "Memória de Criciúma: a eleição de 1960 — Lott 7.378 x Jânio 3.746, vilas mineiras, \"bater lata\" e o prefeito Néri Gesuíno da Rosa (PTB) (Lemos 2008) — foto Fototeca 962",
    "status": "agendado",
    "buffer_id": "6b34d630f4fbbd13cc3e1e12",
-   "site_post_id": null,
+   "site_post_id": 1170,
    "obs": "Tema trocado: o primeiro rascunho (formação étnica dos mineiros) repetia dados do post de 25/12.",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -296,7 +296,7 @@
    "assunto": "Citação: Getúlio Vargas, discurso de posse na Presidência, 31/01/1951 (Grandes Discursos Trabalhistas, FLB-AP)",
    "status": "agendado",
    "buffer_id": "6b34d51eea7c68aecb0f8ade",
-   "site_post_id": null,
+   "site_post_id": 1171,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -386,7 +386,7 @@
    "assunto": "Bravo em Números: analfabetismo (15 anos ou mais) nas 12 cidades da AMREC x SC (2,7%) e Brasil (7,0%) — Censo 2022, SIDRA 9543",
    "status": "agendado",
    "buffer_id": "6b34d51fea7c68aecb0f8ae6",
-   "site_post_id": null,
+   "site_post_id": 1172,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
