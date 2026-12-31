@@ -1,0 +1,176 @@
+{
+ "data": "2026-12-31",
+ "atualizado": "2026-12-31T06:57:04-03:00",
+ "posts": [
+  {
+   "hora": "09:00",
+   "serie": "conteudo",
+   "assunto": "Data: Jango anuncia a primeira usina nuclear do Brasil (31/12/1963), 63 anos — Mensagem ao Congresso Nacional de 1964 (FLB-AP)",
+   "status": "agendado",
+   "buffer_id": "6b3626e56fcef7f14c75d886",
+   "site_post_id": 1182,
+   "obs": "",
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T09:00:00-03:00",
+    "text": "Em 31 de dezembro de 1963, Jango decidiu: o Brasil teria sua primeira usina nuclear, movida a urânio brasileiro. ⚛️\n\nHá 63 anos, o governo João Goulart adotou e anunciou a construção da nossa primeira central nuclear como meta para 1964. O combustível seria o urânio natural, \"para o qual conta o País com suprimento próprio\", como registrou a Mensagem ao Congresso Nacional de 1964.\n\nNão era sonho solto. Em 1963 ficou pronto, no Rio, um reator de pesquisas com 93% de componentes da indústria nacional. A prospecção revelou uma extensa zona de urânio no Nordeste. A meta era o \"domínio completo da tecnologia nuclear\".\n\nE com um compromisso: átomo para a paz. O mesmo governo defendia a América Latina livre de armas nucleares.\n\nRiqueza no chão só vira desenvolvimento quando o país domina a tecnologia. Foi assim com o petróleo, com a energia elétrica, e era assim com o átomo. Soberania também é energia.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: João Goulart, Mensagem ao Congresso Nacional (1964) – Biblioteca Digital da Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP).\n\n#trabalhismo #Jango #JoãoGoulart #soberania #energia #PDT #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/bb266d303b4e1071dd77c1db017d176a0d2fe544/posts/2026-12-31/0900-jango-primeira-usina-nuclear/01-data.png",
+       "metadata": {
+        "altText": "Capa: 31 de dezembro de 1963, Jango anuncia a primeira usina nuclear do Brasil, movida a urânio brasileiro"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/bb266d303b4e1071dd77c1db017d176a0d2fe544/posts/2026-12-31/0900-jango-primeira-usina-nuclear/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2: O anúncio, meta de governo para 1964, trecho da Mensagem ao Congresso"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/bb266d303b4e1071dd77c1db017d176a0d2fe544/posts/2026-12-31/0900-jango-primeira-usina-nuclear/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3: Por que nuclear, reservas de minérios e carência de combustíveis fósseis"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/bb266d303b4e1071dd77c1db017d176a0d2fe544/posts/2026-12-31/0900-jango-primeira-usina-nuclear/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: Ciência nacional, reator Argonauta com 93% de componentes nacionais e urânio no Nordeste"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/bb266d303b4e1071dd77c1db017d176a0d2fe544/posts/2026-12-31/0900-jango-primeira-usina-nuclear/05-citacao.png",
+       "metadata": {
+        "altText": "Slide 5: Citação de João Goulart sobre o domínio completo da tecnologia nuclear"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/bb266d303b4e1071dd77c1db017d176a0d2fe544/posts/2026-12-31/0900-jango-primeira-usina-nuclear/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6: Átomo para a paz, América Latina desnuclearizada, Declaração de 29/04/1963"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/bb266d303b4e1071dd77c1db017d176a0d2fe544/posts/2026-12-31/0900-jango-primeira-usina-nuclear/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Soberania também é energia, fonte Mensagem ao Congresso Nacional de 1964, FLB-AP"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "hora": "11:00",
+   "serie": "reel-corte",
+   "assunto": "Reel de corte de vídeo",
+   "status": "sem_corte",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "Nenhum corte com status disponivel em cortes-aprovados/ (estoque zerado).",
+   "post": null
+  },
+  {
+   "hora": "12:30",
+   "serie": "conteudo",
+   "assunto": "",
+   "status": "pronto",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "",
+   "post": null
+  },
+  {
+   "hora": "14:30",
+   "serie": "reel-corte",
+   "assunto": "Reel de corte de vídeo",
+   "status": "sem_corte",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "Nenhum corte com status disponivel em cortes-aprovados/ (estoque zerado).",
+   "post": null
+  },
+  {
+   "hora": "16:30",
+   "serie": "reel-corte",
+   "assunto": "Reel de corte de vídeo",
+   "status": "sem_corte",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "Nenhum corte com status disponivel em cortes-aprovados/ (estoque zerado).",
+   "post": null
+  },
+  {
+   "hora": "17:30",
+   "serie": "memoria",
+   "assunto": "",
+   "status": "pronto",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "",
+   "post": null
+  },
+  {
+   "hora": "19:00",
+   "serie": "reel-corte",
+   "assunto": "Reel de corte de vídeo",
+   "status": "sem_corte",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "Nenhum corte com status disponivel em cortes-aprovados/ (estoque zerado).",
+   "post": null
+  },
+  {
+   "hora": "20:00",
+   "serie": "conteudo",
+   "assunto": "",
+   "status": "pronto",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "",
+   "post": null
+  },
+  {
+   "hora": "21:00",
+   "serie": "reel-corte",
+   "assunto": "Reel de corte de vídeo",
+   "status": "sem_corte",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "Nenhum corte com status disponivel em cortes-aprovados/ (estoque zerado).",
+   "post": null
+  },
+  {
+   "hora": "21:30",
+   "serie": "numeros",
+   "assunto": "",
+   "status": "pronto",
+   "buffer_id": null,
+   "site_post_id": null,
+   "obs": "",
+   "post": null
+  }
+ ]
+}
