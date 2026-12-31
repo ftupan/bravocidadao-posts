@@ -1,6 +1,6 @@
 {
  "data": "2026-12-31",
- "atualizado": "2026-12-31T06:57:04-03:00",
+ "atualizado": "2026-12-31T07:02:09-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -95,12 +95,82 @@
   {
    "hora": "12:30",
    "serie": "conteudo",
-   "assunto": "",
-   "status": "pronto",
-   "buffer_id": null,
+   "assunto": "Notícia: Lei 15.601 do primeiro emprego em vigor (veto derrubado) — FGTS de 2% a 6% e INSS patronal de 10% (Migalhas, 30/12)",
+   "status": "agendado",
+   "buffer_id": "6b3627d42d966fc1e31cdf77",
    "site_post_id": null,
    "obs": "",
-   "post": null
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T12:30:00-03:00",
+    "text": "Primeiro emprego, sim. Com metade do FGTS, não.\n\nA Lei 15.601, promulgada pelo presidente do Senado depois que o Congresso derrubou o veto, já está em vigor. Ela cria um contrato especial para jovens de 18 a 29 anos sem emprego formal anterior, estudando ou com estudos concluídos, por 6 a 24 meses.\n\nO que muda: o depósito do FGTS cai de 8% para 2%, 4% ou 6%, conforme o porte da empresa. A contribuição patronal ao INSS cai de 20% para 10%. A lei tem travas: só para vagas novas e até 10% do quadro.\n\nAbrir a porta para a juventude é urgente. Mas o FGTS é a poupança de quem trabalha, e cortar o depósito do jovem é tirar dele logo no começo da vida. No veto, o próprio governo alertou para o \"padrão protetivo inferior\" e para o risco à Previdência.\n\nEmprego se cria com crescimento, crédito e investimento, não com um trabalhador de segunda classe dentro da CLT. 💼\n\nArraste para o lado 👉\n\nE você: o jovem precisa abrir mão de direitos para conseguir o primeiro emprego? Comente.\n\nLeia a análise completa no link da bio.\n\n📚 Fontes: Migalhas (30/12/2026); Lei nº 15.601, de 28 de dezembro de 2026 (DOU de 29/12/2026).\n\n#trabalhismo #CLT #FGTS #primeiroemprego #juventude #direitostrabalhistas #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1230-lei-primeiro-emprego-fgts/01-noticia.png",
+       "metadata": {
+        "altText": "Capa: Lei do primeiro emprego entra em vigor com FGTS menor e INSS patronal pela metade, fonte Migalhas"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1230-lei-primeiro-emprego-fgts/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2: O fato, veto derrubado e Lei 15.601 promulgada em 28 de dezembro"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1230-lei-primeiro-emprego-fgts/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3: Como funciona, jovens de 18 a 29 anos, contrato de 6 a 24 meses"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1230-lei-primeiro-emprego-fgts/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: O que muda no bolso, FGTS de 2% a 6% e INSS patronal de 10%"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1230-lei-primeiro-emprego-fgts/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: Os limites da lei, só vagas novas e até 10% do quadro"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1230-lei-primeiro-emprego-fgts/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6: A leitura trabalhista, emprego sim, direito pela metade não"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1230-lei-primeiro-emprego-fgts/07-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Primeiro emprego com direitos inteiros, fontes Migalhas e Lei 15.601"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
   },
   {
    "hora": "14:30",
@@ -125,12 +195,90 @@
   {
    "hora": "17:30",
    "serie": "memoria",
-   "assunto": "",
-   "status": "pronto",
-   "buffer_id": null,
+   "assunto": "Memória de Criciúma: a Comarca de Criciúma (Decreto-Lei 941, 31/12/1943), 83 anos, e a luta dos mineiros pela Justiça do Trabalho (Junta de 1960) — foto Caixa de embarque, Laranjinha, 1950",
+   "status": "agendado",
+   "buffer_id": "6b3627ec897ea29066fe78a1",
    "site_post_id": null,
    "obs": "",
-   "post": null
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T17:30:00-03:00",
+    "text": "Há 83 anos, Criciúma ganhava sua comarca. ⚖️\n\nEm 31 de dezembro de 1943, o Decreto-Lei estadual nº 941 criou a Comarca de Criciúma. O mesmo decreto deu o nome de Içara ao antigo distrito de Aliatar. A comarca foi instalada em março de 1944, e o primeiro Fórum funcionou no prédio da Praça Nereu Ramos que hoje é a Casa da Cultura Neusa Nunes Vieira.\n\nEra o ano da CLT de Getúlio Vargas. Mas, nas minas, a lei precisava chegar até quem trabalhava. Em 1953, o sindicato dos mineiros cobrava a criação de uma Junta de Conciliação e Julgamento. Em 1958, denunciava que o despacho do dissídio, saído de Porto Alegre, não chegava à comarca.\n\nA Junta só foi instalada em 27 de janeiro de 1960, em plena greve dos mineiros. Direito no papel vira direito de verdade quando o povo se organiza, no sindicato e no voto, que em Criciúma era trabalhista.\n\nArraste para o lado 👉\n\nLeia no link da bio.\n\n📚 Fontes: Revista HC (Efemérides de SC – Dezembro); IBGE, Divisão Territorial; TJSC; Viva Criciúma; Gustavo Perez Lemos, \"Mineiros e Sindicalistas na Cidade do Carvão: Criciúma, 1952-1964\" (UFSC, 2008).\n📷 Acervo: Fototeca Viva Criciúma / Fundação Cultural de Criciúma\n\n#Criciúma #MemóriaDeCriciúma #SantaCatarina #mineiros #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1730-criciuma-comarca-1943-justica-do-trabalho/01-memoria.png",
+       "metadata": {
+        "altText": "Capa: foto da caixa de embarque de carvão no bairro Laranjinha, 1950, e o título: há 83 anos Criciúma ganhava sua comarca"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1730-criciuma-comarca-1943-justica-do-trabalho/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2: 31 de dezembro de 1943, Decreto-Lei 941 cria a Comarca de Criciúma"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1730-criciuma-comarca-1943-justica-do-trabalho/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3: 1944, o primeiro Fórum na Praça Nereu Ramos, hoje Casa da Cultura"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1730-criciuma-comarca-1943-justica-do-trabalho/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: 1943, o ano da CLT de Getúlio Vargas"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1730-criciuma-comarca-1943-justica-do-trabalho/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: 1953 e 1958, os mineiros cobram a Justiça do Trabalho"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1730-criciuma-comarca-1943-justica-do-trabalho/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6: 27 de janeiro de 1960, instalada a Junta de Conciliação e Julgamento em meio à greve"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1730-criciuma-comarca-1943-justica-do-trabalho/07-slide.png",
+       "metadata": {
+        "altText": "Slide 7: A leitura trabalhista, direito se conquista, citação de Gustavo Perez Lemos"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/1730-criciuma-comarca-1943-justica-do-trabalho/08-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Memória de Criciúma, fontes e crédito da Fototeca Viva Criciúma"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
   },
   {
    "hora": "19:00",
@@ -145,12 +293,90 @@
   {
    "hora": "20:00",
    "serie": "conteudo",
-   "assunto": "",
-   "status": "pronto",
-   "buffer_id": null,
+   "assunto": "Indicação de leitura: Revista Embaúba nº 5, Em busca de rumos nacionais (FLB-AP/RJ, jan. 2025)",
+   "status": "agendado",
+   "buffer_id": "6b362802897ea29066fe8ad7",
    "site_post_id": null,
    "obs": "",
-   "post": null
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T20:00:00-03:00",
+    "text": "Para virar o ano com boas ideias: Revista Embaúba nº 5, \"Em busca de rumos nacionais\". 📖\n\nA Embaúba é a revista da Fundação Leonel Brizola – Alberto Pasqualini do Rio de Janeiro. O nome vem de uma árvore pioneira: quando se abre uma clareira, é a primeira a nascer.\n\nNesta edição, o editorial defende Reformas de Base para proteger a democracia e lembra que \"o povo não é passivo, são as elites que o querem pacificado\". Lucas Alvares mostra por que Getúlio Vargas continua atual. Frederico Krepe desmonta a ideia de que o orçamento público funciona como o de uma família. E Durval Peçanha refaz a trilha da industrialização brasileira.\n\nUm ponto de partida trabalhista para pensar o Brasil de 2027.\n\nArraste para o lado 👉\n\nLeia no link da bio. Feliz ano novo, Bravo Cidadão!\n\n📚 Fontes: Revista Embaúba nº 05 (jan. 2025), FLB-AP/RJ – Biblioteca Digital da Fundação Leonel Brizola – Alberto Pasqualini.\n\n#trabalhismo #PDT #Vargas #Brizola #leitura #soberania #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2000-revista-embauba-rumos-nacionais/01-artigo.png",
+       "metadata": {
+        "altText": "Capa: Indicação de leitura, Revista Embaúba nº 5, Em busca de rumos nacionais, FLB-AP Rio de Janeiro, janeiro de 2025"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2000-revista-embauba-rumos-nacionais/02-slide.png",
+       "metadata": {
+        "altText": "Slide 2: A revista, a embaúba como árvore pioneira"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2000-revista-embauba-rumos-nacionais/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3: Editorial, o povo não é passivo, Reformas de Base"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2000-revista-embauba-rumos-nacionais/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: Getúlio Vargas continua atual, artigo de Lucas Alvares"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2000-revista-embauba-rumos-nacionais/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: A falácia da dívida pública, artigo de Frederico Krepe"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2000-revista-embauba-rumos-nacionais/06-slide.png",
+       "metadata": {
+        "altText": "Slide 6: Na trilha da industrialização, artigo de Durval Peçanha"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2000-revista-embauba-rumos-nacionais/07-slide.png",
+       "metadata": {
+        "altText": "Slide 7: Por que ler, rumos para 2027"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2000-revista-embauba-rumos-nacionais/08-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Boa leitura e feliz 2027, fonte Revista Embaúba nº 05"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
   },
   {
    "hora": "21:00",
@@ -165,12 +391,74 @@
   {
    "hora": "21:30",
    "serie": "numeros",
-   "assunto": "",
-   "status": "pronto",
-   "buffer_id": null,
+   "assunto": "Bravo em Números: peso da indústria no valor adicionado das 12 cidades da AMREC (33,0%) x SC (27,5%) e Brasil (25,8%) — IBGE, PIB dos Municípios 2021",
+   "status": "agendado",
+   "buffer_id": "6b362818bb0f54f22dcb039e",
    "site_post_id": null,
    "obs": "",
-   "post": null
+   "post": {
+    "channelId": "6b15bace5ead0a865d3785f0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-31T21:30:00-03:00",
+    "text": "Na região de Criciúma, a indústria gera 33,0% da riqueza produzida. Em SC, 27,5%. No Brasil, 25,8%.\n\nÉ a fatia da indústria no valor adicionado bruto das 12 cidades da AMREC em 2021, último ano com os setores na base do IBGE usada pelo Bravo. Treviso lidera, com 54,1%, e é a 9ª cidade mais industrial de Santa Catarina. Em 9 das 12 cidades, a indústria pesa mais que a média do estado.\n\nCriciúma tem 26,7%, abaixo da região, porque na cidade-polo comércio e serviços pesam mais. Mesmo assim, responde sozinha por 36,7% de todo o valor industrial da AMREC.\n\nDo carvão à cerâmica, o Sul catarinense mostra que indústria é emprego com carteira, salário e sindicato. Defender a indústria é defender o futuro da região.\n\nArraste para o lado 👉 e veja a sua cidade.\n\n📚 Fontes: IBGE – Produto Interno Bruto dos Municípios 2021 e Contas Regionais (tabela 5938, SIDRA). Cálculo do Bravo: VAB da indústria ÷ VAB total.\n\n#BravoEmNúmeros #SantaCatarina #Criciúma #indústria #economia #trabalhismo #BravoCidadao",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2130-numeros-industria-pib-amrec/01-numeros.png",
+       "metadata": {
+        "altText": "Capa Bravo em Números: na região de Criciúma a indústria gera 33,0% da riqueza produzida, com mini gráfico das 12 cidades"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2130-numeros-industria-pib-amrec/02-barras.png",
+       "metadata": {
+        "altText": "Gráfico de barras: participação da indústria no valor adicionado de cada cidade da AMREC em 2021, de Treviso 54,1% a Balneário Rincão 9,1%, com Região 33,0%, Santa Catarina 27,5% e Brasil 25,8%"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2130-numeros-industria-pib-amrec/03-slide.png",
+       "metadata": {
+        "altText": "Slide 3: O que isso mostra, 9 das 12 cidades acima da média de SC; Criciúma concentra 36,7% do valor industrial da região"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2130-numeros-industria-pib-amrec/04-slide.png",
+       "metadata": {
+        "altText": "Slide 4: O que os dados não dizem, três ressalvas"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2130-numeros-industria-pib-amrec/05-slide.png",
+       "metadata": {
+        "altText": "Slide 5: A leitura trabalhista, indústria é emprego com carteira"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/ftupan/bravocidadao-posts/eee9526a2b57a6379d85ec6b2fe885050808ac8c/posts/2026-12-31/2130-numeros-industria-pib-amrec/06-fecho.png",
+       "metadata": {
+        "altText": "Fecho: Bravo em Números, fonte IBGE PIB dos Municípios 2021 e método"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
   }
  ]
 }
