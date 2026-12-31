@@ -1,6 +1,6 @@
 {
  "data": "2026-12-31",
- "atualizado": "2026-12-31T07:02:09-03:00",
+ "atualizado": "2026-12-31T07:05:00-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -98,7 +98,7 @@
    "assunto": "Notícia: Lei 15.601 do primeiro emprego em vigor (veto derrubado) — FGTS de 2% a 6% e INSS patronal de 10% (Migalhas, 30/12)",
    "status": "agendado",
    "buffer_id": "6b3627d42d966fc1e31cdf77",
-   "site_post_id": null,
+   "site_post_id": 1188,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -198,7 +198,7 @@
    "assunto": "Memória de Criciúma: a Comarca de Criciúma (Decreto-Lei 941, 31/12/1943), 83 anos, e a luta dos mineiros pela Justiça do Trabalho (Junta de 1960) — foto Caixa de embarque, Laranjinha, 1950",
    "status": "agendado",
    "buffer_id": "6b3627ec897ea29066fe78a1",
-   "site_post_id": null,
+   "site_post_id": 1189,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -296,7 +296,7 @@
    "assunto": "Indicação de leitura: Revista Embaúba nº 5, Em busca de rumos nacionais (FLB-AP/RJ, jan. 2025)",
    "status": "agendado",
    "buffer_id": "6b362802897ea29066fe8ad7",
-   "site_post_id": null,
+   "site_post_id": 1190,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -394,7 +394,7 @@
    "assunto": "Bravo em Números: peso da indústria no valor adicionado das 12 cidades da AMREC (33,0%) x SC (27,5%) e Brasil (25,8%) — IBGE, PIB dos Municípios 2021",
    "status": "agendado",
    "buffer_id": "6b362818bb0f54f22dcb039e",
-   "site_post_id": null,
+   "site_post_id": 1191,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
