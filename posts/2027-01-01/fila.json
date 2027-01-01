@@ -1,6 +1,6 @@
 {
  "data": "2027-01-01",
- "atualizado": "2027-01-01T07:03:26-03:00",
+ "atualizado": "2027-01-01T07:08:24-03:00",
  "posts": [
   {
    "hora": "09:00",
@@ -8,7 +8,7 @@
    "assunto": "Data: Brizola toma posse como prefeito de Porto Alegre (1º/1/1956), 71 anos — Grandes Discursos Trabalhistas (FLB-AP)",
    "status": "agendado",
    "buffer_id": "6b3779e685d68a419c20dd9d",
-   "site_post_id": null,
+   "site_post_id": 1204,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -98,7 +98,7 @@
    "assunto": "Notícia: LDO 2027 sancionada (Lei 15.623, 31/12) — meta de superávit de R$ 73,2 bi e vetos a exceções do limite de gastos (Atlas Público/DOU)",
    "status": "agendado",
    "buffer_id": "6b377a3057624d7ef7aadae7",
-   "site_post_id": null,
+   "site_post_id": 1205,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -190,7 +190,7 @@
    "assunto": "Memória de Criciúma: instalação do município em 1º/1/1926 (101 anos), primeiros prefeitos e o carvão dos anos 1920 — fotos Fototeca 954 e 964",
    "status": "agendado",
    "buffer_id": "6b377a314ded4d9c91df4fea",
-   "site_post_id": null,
+   "site_post_id": 1206,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -280,7 +280,7 @@
    "assunto": "Citação: Josué de Castro, discurso sobre a questão do petróleo no Brasil, Câmara, 21/05/1958 (Grandes Discursos Trabalhistas, FLB-AP)",
    "status": "agendado",
    "buffer_id": "6b377a31bb0f54f22d5ad578",
-   "site_post_id": null,
+   "site_post_id": 1207,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
@@ -370,7 +370,7 @@
    "assunto": "Bravo em Números: gasto estadual com saúde por morador, SC (R$ 1.072, 13º) x estados, mediana R$ 993 (Siconfi, DCA 2025)",
    "status": "agendado",
    "buffer_id": "6b377a3257624d7ef7aadaec",
-   "site_post_id": null,
+   "site_post_id": 1208,
    "obs": "",
    "post": {
     "channelId": "6b15bace5ead0a865d3785f0",
