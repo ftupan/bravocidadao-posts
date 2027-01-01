@@ -1,13 +1,13 @@
 {
  "data": "2027-01-01",
- "atualizado": "2027-01-01T07:02:44-03:00",
+ "atualizado": "2027-01-01T07:03:26-03:00",
  "posts": [
   {
    "hora": "09:00",
    "serie": "conteudo",
    "assunto": "Data: Brizola toma posse como prefeito de Porto Alegre (1º/1/1956), 71 anos — Grandes Discursos Trabalhistas (FLB-AP)",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b3779e685d68a419c20dd9d",
    "site_post_id": null,
    "obs": "",
    "post": {
@@ -15,7 +15,7 @@
     "schedulingType": "automatic",
     "mode": "customScheduled",
     "dueAt": "2027-01-01T09:00:00-03:00",
-    "text": "“O povo não necessita mais de novos esclarecimentos. Precisa que seus administradores façam poucos discursos e ajam.” 🏛️\n\nHá exatos 71 anos, em 1º de janeiro de 1956, o engenheiro Leonel Brizola, do PTB, tomava posse como prefeito de Porto Alegre.\n\nNa Câmara Municipal, ele avisou que não faria o discurso da praxe: o povo estava cansado de palavras e esperava “atos concretos e medidas objetivas”. E ofereceu aos vereadores uma colaboração franca, inclusive para rejeitar suas propostas quando ele estivesse errado.\n\nA posse veio semanas depois da crise de novembro de 1955, quando a reação do marechal Lott garantiu a posse de JK e Jango. Brizola saudou Lott e Flores da Cunha e lembrou que a disputa tinha terminado nas urnas: começava o dever de governar.\n\nArraste para o lado 👉\n\nLeia o texto completo no link da bio.\n\n📚 Fontes: Leonel Brizola, discurso de posse como prefeito de Porto Alegre, 1º/1/1956 (Anais da Câmara Municipal de Porto Alegre, 1956), coleção Grandes Discursos Trabalhistas, Centro de Memória Trabalhista / Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP).\n\n#Brizola #trabalhismo #PDT #PortoAlegre #PTB #históriadoBrasil #BravoCidadao",
+    "text": "“O que o povo realmente espera de nós são atos concretos e medidas objetivas para solução dos seus problemas.” 🏛️\n\nHá exatos 71 anos, em 1º de janeiro de 1956, o engenheiro Leonel Brizola, do PTB, tomava posse como prefeito de Porto Alegre.\n\nNa Câmara Municipal, ele avisou que não faria o discurso da praxe: o povo estava cansado de tantos discursos e precisava que seus administradores “façam poucos discursos e ajam e providenciem muito”. E ofereceu aos vereadores uma colaboração franca, inclusive para rejeitar suas propostas quando ele estivesse errado.\n\nA posse veio semanas depois da crise de novembro de 1955, quando a reação do marechal Lott garantiu a posse de JK e Jango. Brizola saudou Lott e Flores da Cunha e lembrou que a disputa tinha terminado nas urnas: começava o dever de governar.\n\nArraste para o lado 👉\n\nLeia o texto completo no link da bio.\n\n📚 Fontes: Leonel Brizola, discurso de posse como prefeito de Porto Alegre, 1º/1/1956 (Anais da Câmara Municipal de Porto Alegre, 1956), coleção Grandes Discursos Trabalhistas, Centro de Memória Trabalhista / Fundação Leonel Brizola – Alberto Pasqualini (FLB-AP).\n\n#Brizola #trabalhismo #PDT #PortoAlegre #PTB #históriadoBrasil #BravoCidadao",
     "assets": [
      {
       "image": {
@@ -96,8 +96,8 @@
    "hora": "12:30",
    "serie": "conteudo",
    "assunto": "Notícia: LDO 2027 sancionada (Lei 15.623, 31/12) — meta de superávit de R$ 73,2 bi e vetos a exceções do limite de gastos (Atlas Público/DOU)",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b377a3057624d7ef7aadae7",
    "site_post_id": null,
    "obs": "",
    "post": {
@@ -188,8 +188,8 @@
    "hora": "17:30",
    "serie": "memoria",
    "assunto": "Memória de Criciúma: instalação do município em 1º/1/1926 (101 anos), primeiros prefeitos e o carvão dos anos 1920 — fotos Fototeca 954 e 964",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b377a314ded4d9c91df4fea",
    "site_post_id": null,
    "obs": "",
    "post": {
@@ -278,8 +278,8 @@
    "hora": "20:00",
    "serie": "conteudo",
    "assunto": "Citação: Josué de Castro, discurso sobre a questão do petróleo no Brasil, Câmara, 21/05/1958 (Grandes Discursos Trabalhistas, FLB-AP)",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b377a31bb0f54f22d5ad578",
    "site_post_id": null,
    "obs": "",
    "post": {
@@ -368,8 +368,8 @@
    "hora": "21:30",
    "serie": "numeros",
    "assunto": "Bravo em Números: gasto estadual com saúde por morador, SC (R$ 1.072, 13º) x estados, mediana R$ 993 (Siconfi, DCA 2025)",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b377a3257624d7ef7aadaec",
    "site_post_id": null,
    "obs": "",
    "post": {
