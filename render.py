@@ -134,8 +134,13 @@ def numeros(p):
     """Capa da série Bravo em Números: manchete com o número, texto curto e mini-gráfico de barras."""
     vals = [float(x["valor"]) for x in p.get("itens", [])][:16]
     mx = max(vals) if vals else 1
-    bars = "".join(f'<div style="flex:1;height:{max(6, v / mx * 260):.0f}px;background:{"#FFC72C" if x.get("destaque") else "rgba(255,255,255,.35)"}"></div>'
-                   for v, x in zip(vals, p.get("itens", [])[:16]))
+    if vals and min(vals) < 0:
+        top = max(0.0, mx); mn = min(vals); sc = 250 / ((top - mn) or 1)
+        bars = "".join(f'<div style="flex:1;align-self:flex-start;margin-top:{(top - max(v, 0)) * sc:.0f}px;height:{max(6, abs(v) * sc):.0f}px;background:{"#FFC72C" if x.get("destaque") else "rgba(255,255,255,.35)"}"></div>'
+                       for v, x in zip(vals, p.get("itens", [])[:16]))
+    else:
+        bars = "".join(f'<div style="flex:1;height:{max(6, v / mx * 260):.0f}px;background:{"#FFC72C" if x.get("destaque") else "rgba(255,255,255,.35)"}"></div>'
+                       for v, x in zip(vals, p.get("itens", [])[:16]))
     return f'''<div class="card pad" style="background:#0B1E3F;color:#fff">{header("Bravo em Números","background:#FFC72C;color:#0B1E3F")}
 <div class="col" style="gap:30px"><div class="label" style="color:#9DB8E8">{e(p.get("rotulo",""))}</div>
 <h1 style="font-size:{fit(p["titulo"], [(70,66),(110,56),(999,48)])}px;line-height:1.06;letter-spacing:-1px">{e(p["titulo"])}</h1>
@@ -146,14 +151,21 @@ def numeros(p):
 def barras(p):
     """Ranking em barras horizontais. itens: [{nome, valor, destaque?, referencia?}]; formato: reais|pct|dec1|int."""
     its = p["itens"]; mx = max(float(x["valor"]) for x in its); fm = p.get("formato", "reais")
-    n = len(its); fs = 30 if n <= 8 else 26 if n <= 11 else 23; gap = 22 if n <= 8 else 14 if n <= 11 else 9
+    mn = min(0.0, min(float(x["valor"]) for x in its)); top = max(0.0, mx); span = (top - mn) or 1
+    n = len(its); fs = 30 if n <= 8 else 26 if n <= 11 else 23 if n <= 16 else 21; gap = 22 if n <= 8 else 14 if n <= 11 else 9 if n <= 16 else 4
     rows = ""
     for x in its:
         v = float(x["valor"]); cor = "#FFC72C" if x.get("destaque") else "#0B1E3F" if x.get("referencia") else "#0754c6"
         nome = f'<b>{e(x["nome"])}</b>' if x.get("destaque") or x.get("referencia") else e(x["nome"])
+        bh = 12 if n <= 11 else 9 if n <= 16 else 7
+        if mn >= 0:
+            bar = f'<div style="height:100%;width:{v / mx * 100:.1f}%;background:{cor}"></div>'
+        else:
+            bar = (f'<div style="position:absolute;top:0;height:100%;left:{(min(v, 0) - mn) / span * 100:.1f}%;width:{abs(v) / span * 100:.1f}%;background:{cor}"></div>'
+                   f'<div style="position:absolute;top:-3px;height:{bh + 6}px;left:{-mn / span * 100:.1f}%;width:3px;background:#0B1E3F"></div>')
         rows += (f'<div class="col" style="gap:6px"><div class="row" style="font-size:{fs}px;font-weight:500;color:#0B1E3F"><div>{nome}</div>'
-                 f'<div style="font-weight:900">{e(_fmt(v, fm))}</div></div><div style="height:{12 if n<=11 else 9}px;background:#E4E0D6">'
-                 f'<div style="height:100%;width:{v / mx * 100:.1f}%;background:{cor}"></div></div></div>')
+                 f'<div style="font-weight:900">{e(_fmt(v, fm))}</div></div><div style="position:relative;height:{bh}px;background:#E4E0D6">'
+                 f'{bar}</div></div>')
     return f'''<div class="card pad" style="background:#F6F4EF;color:#0B1E3F">{header(e(p.get("pagina","")),"border:2px solid #0B1E3F;color:#0B1E3F")}
 <div class="col" style="gap:14px"><div class="label" style="color:#0754c6">{e(p.get("rotulo",""))}</div>
 <h1 style="font-size:{fit(p.get("titulo",""), [(40,58),(70,48),(999,42)])}px;line-height:1.05">{e(p.get("titulo",""))}</h1>
