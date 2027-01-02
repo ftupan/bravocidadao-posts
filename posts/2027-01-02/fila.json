@@ -1,13 +1,13 @@
 {
  "data": "2027-01-02",
- "atualizado": "2027-01-02T07:00:13-03:00",
+ "atualizado": "2027-01-02T07:02:01-03:00",
  "posts": [
   {
    "hora": "09:00",
    "serie": "conteudo",
    "assunto": "Data: Getúlio lê a plataforma da Aliança Liberal na Esplanada do Castelo (2/1/1930), 97 anos — cartilha Revolução de 1930 (FLB-AP) e José Augusto Ribeiro",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b38cacb5491fab350a4ceaa",
    "site_post_id": null,
    "obs": "",
    "post": {
@@ -104,8 +104,8 @@
    "hora": "12:30",
    "serie": "conteudo",
    "assunto": "Notícia: tarifa zero nos fins de semana — promessa de Lula para 2027 e a PEC 18/2026 parada na Câmara (Times Brasil, Diário do Transporte, A Tarde)",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b38cade6f411e80c7fa7dad",
    "site_post_id": null,
    "obs": "",
    "post": {
@@ -196,8 +196,8 @@
    "hora": "17:30",
    "serie": "memoria",
    "assunto": "Memória de Criciúma: Auzenir Carvalho, vereador do PTB e presidente do sindicato dos mineiros (1953-1956), \"Carvalho, não larga!\" (Lemos 2008) — foto Hospital São José, 1936",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b38caf34ded4d9c9172402a",
    "site_post_id": null,
    "obs": "",
    "post": {
@@ -294,8 +294,8 @@
    "hora": "20:00",
    "serie": "conteudo",
    "assunto": "Indicação de leitura: Sistema Único de Educação – Rede Federal de CIEPs (MTPE/PDT/FLB-AP, 2024)",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b38cb13392b2fb2d333a59c",
    "site_post_id": null,
    "obs": "",
    "post": {
@@ -384,8 +384,8 @@
    "hora": "21:30",
    "serie": "numeros",
    "assunto": "Bravo em Números: produção industrial jan–out 2026, SC −2,5% (11º de 17 estados) x Brasil +0,1% (IBGE, PIM-PF Regional)",
-   "status": "pronto",
-   "buffer_id": null,
+   "status": "agendado",
+   "buffer_id": "6b38cb1485d68a419cb57600",
    "site_post_id": null,
    "obs": "",
    "post": {
